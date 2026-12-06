@@ -4,6 +4,8 @@ Luyao Zhang · Institute for Global Higher Education · December 2026
 
 How can institutions sustain the reuse of multimedia open educational resources (OER) across disciplines and borders as generative AI changes how lessons are made? Follow a public plotting lesson from the original text, code and data to another organization’s adaptation. The report uses that case to connect the history of open education, the permissions a lesson requires and the evidence needed to assess learning.
 
+The faculty and student briefings connect the economics of innovation with the history of the open Web. They close with Confucius and John Dewey, whose ideas give each class a reason to pair a fresh task with reflection. [Read the argument and reproduce the four illustrations](briefings/README.md)
+
 ![From public source records through three research questions to the paper, editable graphics and 3D explorer](docs/reproduction-pipeline.svg)
 
 [Edit the pipeline in diagrams.net](docs/reproduction-pipeline.drawio) · [Open the 24-page report drawing](docs/published-visuals.drawio) · [Look up a specific result](docs/results-index.csv)
