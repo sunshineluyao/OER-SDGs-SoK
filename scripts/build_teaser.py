@@ -20,7 +20,7 @@ def main():
     for i,(num,title,sub) in enumerate([("01","OER ecosystem history","Four periods"),("02","Multimedia lifecycle","Eight handoffs · three axes"),("03","Open questions","18 works · six proposed tests")]):
         y=289+79*i;s.oval(455,y,13,"#283B59",violet,1.5);s.text(455,y+4,num,12,True,violet,"middle");s.text(479,y,title,21,True,bright);s.text(479,y+23,sub,16,False,muted)
         if i!=2:s.line([(444,y+42),(704,y+42)],"#405071",1)
-    for i,(title,sub) in enumerate([("Publication","Word, PDF and source registers"),("Vector graphics","9 figures · 15 tables · draw.io"),("Public demonstration","Interactive 3D atlas · 30 s film")]):
+    for i,(title,sub) in enumerate([("Publication","Word, PDF and source registers"),("Vector graphics","9 figures · 21 tables · draw.io"),("Public demonstration","Interactive 3D atlas · 30 s film")]):
         y=248+i*96;s.rect(811,y,298,78,panel,"#817455",1.5,8);s.text(831,y+32,title,21,True,bright);s.text(831,y+56,sub,16,False,muted)
     for y in (287,383,479):
         s.line([(340,y),(367,y),(367,383)],teal,1.5)

@@ -1,7 +1,7 @@
 [
   {
     "page": "Table-1",
-    "labels": 38,
+    "labels": 48,
     "paths": 6,
     "modelCells": 26
   },
@@ -88,5 +88,41 @@
     "labels": 25,
     "paths": 6,
     "modelCells": 26
+  },
+  {
+    "page": "Table-H1",
+    "labels": 43,
+    "paths": 9,
+    "modelCells": 38
+  },
+  {
+    "page": "Table-H2",
+    "labels": 41,
+    "paths": 9,
+    "modelCells": 38
+  },
+  {
+    "page": "Table-H3",
+    "labels": 58,
+    "paths": 11,
+    "modelCells": 46
+  },
+  {
+    "page": "Table-H4",
+    "labels": 51,
+    "paths": 10,
+    "modelCells": 42
+  },
+  {
+    "page": "Table-H5",
+    "labels": 44,
+    "paths": 10,
+    "modelCells": 42
+  },
+  {
+    "page": "Table-H6",
+    "labels": 54,
+    "paths": 11,
+    "modelCells": 46
   }
 ]

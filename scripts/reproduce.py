@@ -30,8 +30,8 @@ def main():
     for line in (ROOT/"INPUTS.sha256").read_text().splitlines():
         h,relative=line.split("  ",1);require(sha((ROOT/relative).read_bytes())==h,"Input checksum: "+relative)
     refs=read_json(data/"references_numbered.json")
-    require(len(refs)==len({r["key"] for r in refs})==191,"Reference identity")
-    require([r["number"] for r in refs]==list(range(1,192)),"Reference sequence")
+    require(len(refs)==len({r["key"] for r in refs})==194,"Reference identity")
+    require([r["number"] for r in refs]==list(range(1,195)),"Reference sequence")
     subprocess.run([sys.executable,str(analysis/"reproduce_mappings.py"),"--out",str(derived)],check=True)
     reconcile(data/"queried",derived/"ighe_doi_comparison.csv")
     csv_file(derived/"rights_taxonomy.csv",read_json(data/"rights-taxonomy.json"))
@@ -47,10 +47,20 @@ def main():
     require(Counter(r["axis"] for r in rights)=={"Media":12,"Discipline":4,"Jurisdiction":4},"Taxonomy axes")
     require({r["media"] for r in venues}=={r["category"] for r in rights if r["axis"]=="Media"},"Venue coverage")
     labs=read_csv(derived/"ighe_doi_comparison.csv");require(Counter(r["agreement"] for r in labs)=={"matches":4,"title and author conflict":2},"DOI concordance")
-    require(len(tables)==15,"Native tables")
+    require(len(tables)==21,"Native tables")
     for table in tables:
         with (ROOT/"visuals/table-data"/("Table-"+table["id"]+".csv")).open(newline="") as f:
             require(list(csv.reader(f))==table["rows"],"Table "+table["id"])
+    from glossary import generate
+    glossary_specs, glossary_markdown, glossary_html = generate(ROOT)
+    require(tables[-len(glossary_specs):] == glossary_specs, "Glossary tables disagree with their sources")
+    require(len(read_csv(data/"glossary.csv")) == 42 and len(glossary_specs) == 6, "Glossary coverage")
+    require((ROOT/"docs/GLOSSARY.md").read_text() == glossary_markdown and (ROOT/"space/glossary.html").read_text() == glossary_html, "Glossary display")
+    estimates = read_csv(data/"reported_effect_estimates.csv")
+    require([(e["source_key"], e["outcome"], e["estimate"]) for e in estimates] == [
+        ("CK19","Learning performance","0.01"), ("CK19","Course withdrawal","0.71"),
+        ("TL23","Learning achievement","0.07"), ("TL25","Learning performance","0.10"),
+        ("CP24","Course grade","0.17")], "Transcribed educational estimates")
     for row in read_csv(data/"asset_credits.csv"):
         collection=row["collection"];slug=row["asset"]
         if collection.startswith("3dicons"):
@@ -61,7 +71,7 @@ def main():
             paths=("icon-originals/"+slug+".svg","icon-vectors/"+slug+".json")
         for field,path in zip(("original_sha256","vector_sha256"),paths):
             require(sha((ROOT/"visuals"/path).read_bytes())==row[field],"Asset "+path)
-    print("Verified 191 reference identities, 8 derived CSVs, 16 cases, 18 mapped works, 12 venue examples, 6 IGHE titles, 15 tables and 40 credited icons.")
+    print("Verified 194 reference identities, 8 derived CSVs, 16 cases, 18 mapped works, 12 venue examples, 6 IGHE titles, 21 tables and 40 credited icons.")
     from check_map import verify as verify_map
     verify_map(ROOT)
     from check_citations import audit
@@ -77,7 +87,7 @@ def main():
         path=art/rel;require(sha(path.read_bytes())==expected,"Vector regression: "+rel)
         if path.suffix==".svg":
             doc=ET.parse(path);require(not any(x.tag.rsplit("}",1)[-1] in ("image","foreignObject") for x in doc.iter()),"Raster element: "+rel)
-    require(len(ET.parse(art/"IGHE-OER-Visuals.drawio").getroot().findall("diagram"))==24,"Combined drawing pages")
+    require(len(ET.parse(art/"IGHE-OER-Visuals.drawio").getroot().findall("diagram"))==30,"Combined drawing pages")
     package(pub,art,derived);report(pub,art)
     site=out/"space";shutil.copytree(ROOT/"space",site,dirs_exist_ok=True);build_space(site,art/"figures");identical(site/"atlas-data.js",ROOT/"space/atlas-data.js")
     cname="IGHE-OER-Companion.zip"
@@ -95,5 +105,5 @@ def main():
             differences=[i+1 for i,(a,b) in enumerate(zip(actual,expected)) if a!=b]
             raise ValueError("Text or pagination differs on printed PDF pages "+str(differences)+". Check the release's renderer and fonts.")
         require(not any(pg.get_images() for pg in pdf),"PDF contains unexpected raster graphics")
-    print("Rebuilt 9 figures, 15 tables, 24 diagrams.net pages, a report with its embedded companion, and the interactive Space. All page-text fingerprints match.")
+    print("Rebuilt 9 figures, 21 tables, 30 diagrams.net pages, a report with its embedded companion, and the interactive Space. All page-text fingerprints match.")
 if __name__=="__main__":main()

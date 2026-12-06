@@ -1,0 +1,7 @@
+Term,What it means,How to use it in this report
+Multimedia resource,"A resource that brings together more than one form of communication, such as words, sound, images or an interactive activity.","List the parts separately so the next team can locate, edit and credit each one. [1, 51]"
+Dataset,"An organized collection of observations. A codebook explains what its fields, units and values mean.","Check the country, year and income measure before redrawing the Oceania chart. [63, 68]"
+Computational notebook,A document that places explanations alongside executable code and its output.,"An instructor can inspect a calculation and rerun it with the supplied data. [1, 66]"
+Metadata,"Information that describes an item, such as its creator, edition, format and terms of use.","Record enough detail for another person to identify the same item. [53, 54, 101]"
+Accessibility and alternative text,Accessibility is the ability of people with disabilities to use materials. Alternative text conveys an image’s purpose or information in words.,"Check whether a learner can interpret a chart when the image is unavailable. [52, 80, 111]"
+Dataset and model cards,"Structured descriptions of a dataset or a computational model, including intended uses, limits and relevant conditions.","Read the appropriate card before incorporating a dataset or model into a lesson. [63, 65, 81, 82]"

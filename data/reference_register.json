@@ -810,7 +810,7 @@
     "year": "2010",
     "title": "Ethical Principles for Sound and Audiovisual Archives",
     "venue": "IASA",
-    "url": "https://www.iasa-web.org/ethical-principles",
+    "url": "https://www.iasa-web.org/Ethical-Principles-for-Sound-and-Audiovisual-Archives",
     "kind": "documentary standard or exemplar",
     "locator": "Duties towards depositors, contributors and users.",
     "interpretation_limit": "Use within the scope of the named source.",
@@ -1259,6 +1259,18 @@
     "accessed": "2026-11-06"
   },
   {
+    "key": "NAS19",
+    "author": "National Academies of Sciences, Engineering, and Medicine",
+    "year": "2019",
+    "title": "Reproducibility and Replicability in Science",
+    "venue": "National Academies Press",
+    "url": "https://doi.org/10.17226/25303",
+    "kind": "research standard",
+    "locator": "Summary, definitions of reproducibility and replicability",
+    "interpretation_limit": "Defines the terms. An independent study with new observations is outside this review.",
+    "accessed": "2026-12-06"
+  },
+  {
     "key": "NEOREV",
     "author": "NeoVand",
     "year": "2026",
@@ -1281,6 +1293,18 @@
     "locator": "Iterative conceptual and empirical taxonomy development",
     "interpretation_limit": "Taxonomy is provisional and needs testing on a larger corpus.",
     "accessed": "2026-11-06"
+  },
+  {
+    "key": "NISTS",
+    "author": "National Institute of Standards and Technology",
+    "year": "2015",
+    "title": "Secure Hash Standard (SHS)",
+    "venue": "Federal Information Processing Standards Publication 180-4 (August 2015)",
+    "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+    "kind": "technical standard",
+    "locator": "2015 edition, abstract and SHA-256 specification",
+    "interpretation_limit": "Defines the hash algorithm. An identical file can still contain an analytical error.",
+    "accessed": "2026-12-06"
   },
   {
     "key": "NOBEL25",
@@ -1497,6 +1521,18 @@
     "locator": "Simulation file and source-code license sections",
     "interpretation_limit": "Lists distinct terms for simulation files and source code.",
     "accessed": "2026-11-08"
+  },
+  {
+    "key": "PNASCORR",
+    "author": "Proceedings of the National Academy of Sciences",
+    "year": "2025",
+    "title": "Correction for Bastani et al., Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+    "venue": "Proceedings of the National Academy of Sciences, 122(34), e2518204122",
+    "url": "https://doi.org/10.1073/pnas.2518204122",
+    "kind": "publisher correction",
+    "locator": "Correction notice, 20 August 2025, affiliation for Osbert Bastani",
+    "interpretation_limit": "Corrects an author affiliation. The notice does not revise the reported learning results.",
+    "accessed": "2026-12-06"
   },
   {
     "key": "PORTALDB",

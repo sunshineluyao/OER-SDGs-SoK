@@ -1,0 +1,9 @@
+Term,What it means,How to use it in this report
+Generative artificial intelligence (AI),"Computational systems that generate text, images, audio or other material from prompts or other inputs.","A person must still check a proposed translation for meaning, permissions and fit. [139, 140]"
+AI agent,Software that uses a model to choose intermediate steps and use tools in pursuit of a given task.,"In the proposed workflow, a named person approves an action that changes a public release. [127, 138]"
+Repository and version,A repository stores files and their history. A version identifies a particular state of those files.,"Record the release or revision used for a figure so another team can find it. [67, 125, 126]"
+Digital object identifier (DOI),"A persistent identifier for a registered research object, such as an article, dataset or archived release.","Check the title, authors and destination as well as the identifier. [67, 161]"
+Provenance,"A record of where an item came from, who changed it and how it became the current output.","Follow a chart from the published figure to the files and observations used to make it. [51, 67]"
+Checksum (SHA-256),A value computed from a file’s bytes. Matching values provide strong evidence that two copies contain the same bytes.,Compare the archived data with a fresh download before running the plotting code. [194]
+Computational reproducibility,"Obtaining consistent computational results using the same inputs, code and procedures.","Rerun the published analysis and compare the tables, figure sources and report text. [192]"
+Independent replicability,Obtaining consistent findings in independent studies that use new data to address the same question.,A study with new learners and partners could test whether the proposed relationships hold. [192]

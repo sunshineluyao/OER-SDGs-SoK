@@ -1,6 +1,6 @@
 # IGHE OER figures reproduction
 
-The report has nine figures and fifteen native Word tables. Open a .drawio file in diagrams.net to edit its elements. SVG and PDF preserve the vector geometry. Each table also has a UTF-8 CSV. The full library of source assets has per-file creator, source, transformation and terms.
+The report has nine figures and 21 native Word tables. Open a .drawio file in diagrams.net to edit its elements. SVG and PDF preserve the vector geometry. Each table also has a UTF-8 CSV. The full library of source assets has per-file creator, source, transformation and terms.
 
 With Python 3, install the pinned packages and rebuild from this directory. Inkscape is required for the PDF flag.
 

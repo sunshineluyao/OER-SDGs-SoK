@@ -12,6 +12,9 @@ This systematization of knowledge uses a purposive documentary corpus. The input
 | reported_effect_estimates.csv | Estimates as reported in identified prior studies | Consult each source for its population, design and unit. The SoK does not pool these estimates. |
 | gapminder_gdp_oceania.csv | Two country rows × 12 years in the archived teaching extract | Only this public teaching extract is used in the worked plotting example. |
 
+| glossary.csv | 42 terms, their definitions, uses and source keys | Six categories appear in Appendix H and the public Atlas. |
+| source-route-observations.json | Cited and evidence addresses, response observations, DOI metadata and claim checks | A working address and an identified publication answer different questions from a reading of the source passage. |
+
 ### Collection and access
 
 The original discovery used purposive seeds, citation tracing and targeted verification. The retained query log is partial. Replaying the complete historical discovery and screening process is therefore unavailable. The included code exactly replays the frozen analyses and provides fresh retrieval of the DOI, publisher and teaching-data sources. No private course artifact, student data or third-party journal or IGHE report full text is included.
@@ -22,7 +25,7 @@ The root code license, scholarly publication terms, source links and individual 
 
 ### Checking citation sources today
 
-To request the evidence URL recorded for one item, run `python scripts/refresh_citations.py --key CU25 --out build/live-citation.json`. The `--all` option requests all 191 records with four parallel requests. The output records response status, final URL, available title, date and a checksum of the complete response or a labeled four-megabyte prefix. Inspect the cited passage before revising an interpretation. An HTTP response alone does not establish that a claim is supported.
+To request the evidence URL recorded for one item, run `python scripts/refresh_citations.py --key CU25 --out build/live-citation.json`. The `--all` option requests all 194 records with four parallel requests. The output records response status, final URL, available title, date and a checksum of the complete response or a labeled four-megabyte prefix. Inspect the cited passage before revising an interpretation. An HTTP response alone does not establish that a claim is supported.
 
 ### City examples in the Atlas
 

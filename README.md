@@ -2,17 +2,17 @@
 
 Luyao Zhang · Institute for Global Higher Education · December 2026
 
-How can communities draw on the history of open education to share, adapt and sustain resources that support learning across disciplines and countries in the age of generative AI? The review answers this question in three steps. It traces how open sharing developed, examines how teams combine and adapt publications, software, data and audiovisual materials in a lesson, and identifies what remains to be learned about educational value, local decisions and long-term support.
+This project asks how people in different disciplines and countries can build on one another’s teaching as generative artificial intelligence (AI) makes materials quicker to produce. Open educational resources (OER) are teaching, learning or research materials that anyone can access at no charge, reuse, adapt and share under an open license or because they are in the public domain. The report follows how sharing evolved, how teams combine publications, code, data, sound and images, and what evidence would show whether the result serves learners and their communities. [Read the report (PDF)](release-assets/IGHE-OER-Ecosystem-Publication.pdf) · [Open the editable report (Word)](release-assets/IGHE-OER-Ecosystem-Publication.docx) · [Look up a term](docs/GLOSSARY.md)
 
-**Intellectual merits.** Following one open lesson across classrooms connects the economics of innovation with research on the quality of educational resources and on what students learn. A researcher can trace an edit into the version a class used, identify who authorized it and compare it with what learners later do on their own. [Read the graphical abstract and its sources](space/figures/Graphical-abstract.svg)
+**Intellectual merits.** When a resource crosses a border, permission to publish it, power to change it and evidence that students learned from it can arrive at different times. The study brings innovation economics and organizational history together with computer and information science, comparative law, public governance and education research. Following versions of the same resource makes it possible to test whose proposals reached learners, who paid for upkeep and what students could do later without assistance. [Read the graphical abstract and its sources](space/figures/Graphical-abstract.svg)
 
-**Practical impacts.** Teachers can check which parts of a lesson they may adapt and assess what students learn. Partners can document whose proposals they adopted. Education bureaus can use those records and the costs of upkeep to plan support.
+**Practical impacts.** Scholars can compare how a resource changes across subjects, languages and legal settings. Policymakers can identify which communities bear the cost of translation and maintenance. Practitioners can decide what they may adapt and how to assess learning. Students can test a claim as scientists, build something useful as entrepreneurs and ask who benefits as philanthropists. These are educational aims under the United Nations Sustainable Development Goals for quality education (Goal 4) and partnerships (Goal 17). [Goals and terms](docs/GLOSSARY.md)
 
 The faculty and student briefings connect the economics of innovation with the history of the open Web. They close with Confucius and John Dewey, whose ideas give each class a reason to pair a fresh task with reflection. [Read the argument and reproduce the four illustrations](briefings/README.md)
 
 ![From public source records through three research questions to the paper, editable graphics and 3D explorer](docs/reproduction-pipeline.svg)
 
-[Edit the pipeline in diagrams.net](docs/reproduction-pipeline.drawio) · [Open the 24-page report drawing](docs/published-visuals.drawio) · [Look up a specific result](docs/results-index.csv)
+[Edit the pipeline in diagrams.net](docs/reproduction-pipeline.drawio) · [Open the 30-page report drawing](docs/published-visuals.drawio) · [Look up a specific result](docs/results-index.csv)
 
 ## Watch the 30-second film
 
@@ -24,11 +24,13 @@ The faculty and student briefings connect the economics of innovation with the h
 
 Select the preview to watch the film. The live Atlas includes a narrated film with English captions and five chapter controls. Its graphical abstract and world map connect each teaching practice to the evidence behind it. Both the film and the evidence explorer run from the downloaded files.
 
-## Contribute a classroom case
+## Contribute evidence from your community
 
-Faculty can propose an open lesson to teach with a colleague in another discipline or country. Students can contribute a local example, a translation or an alternative explanation. In a public GitHub issue, link to the lesson, describe one change and tell us what another learner could try. If you have taught it, share an observation in your own words. [Propose a classroom case](https://github.com/sunshineluyao/OER-SDGs-SoK/issues/new)
+The public can help answer questions the historical record leaves open. Which practice from a field, country or language community would help others share a publication, dataset, program or recording? Who decided what could change, and what evidence shows whom it helped? A useful contribution names the community, links the public source and distinguishes observations from questions still to test. [Contribute an example or research question](https://github.com/sunshineluyao/OER-SDGs-SoK/issues/new)
 
 ## Reproduce a result
+
+A repository stores the project files and their history. To read the results without installing software, start with the [result index](docs/results-index.csv) or the [public Atlas](https://huggingface.co/spaces/zlysunshine/oer-sdgs-sok). To check a calculation, use the steps below. A terminal is the application where you type commands. A CSV file is a plain-text table that opens in a spreadsheet.
 
 1. **Get the files.** Choose Code → Download ZIP, extract the archive and open a terminal in the extracted folder. The first check needs Python 3.
 2. **Rebuild the findings.** Run `python scripts/reproduce.py` to check the frozen inputs and regenerate eight result tables in `build/analysis/`. The command also verifies citation links and the 40 credited icons against the release records.
@@ -45,7 +47,7 @@ python -m pip install -r requirements.txt
 python scripts/reproduce.py --full
 ```
 
-Open `build/publication/` for the Word and PDF report, the companion and the three editable reproduction packs. `build/visuals/` contains native diagrams.net, SVG and vector PDF for all 24 exhibits. `build/space/` is ready to deploy. Rebuild the movie separately with `cd film && npm ci && npm run render`. It needs Node, Chromium, FFmpeg and Python. [Rendering details](film/README.md)
+Open `build/publication/` for the Word and PDF report, the companion and the three editable reproduction packs. `build/visuals/` contains native diagrams.net, SVG and vector PDF for all 30 exhibits. `build/space/` is ready to deploy. Rebuild the movie separately with `cd film && npm ci && npm run render`. It needs Node, Chromium, FFmpeg and Python. [Rendering details](film/README.md)
 
 The final PDF was checked with LibreOffice 26.8.0.0.alpha0 (build 2c87e51e), Inkscape 1.4 and Liberation fonts. SVG and diagrams.net checks use deterministic geometry. Other office versions may paginate differently. When a check identifies a page difference, the report and its component outputs remain in build/publication for inspection.
 
@@ -59,11 +61,11 @@ The final PDF was checked with LibreOffice 26.8.0.0.alpha0 (build 2c87e51e), Ink
 
 The venue register gives an example for each media type. A reader can look to Scientific Data for repository guidance, NeurIPS for artifact documentation or Europeana for rights statements on individual objects. The geographical labels identify where a practice is documented. Appendix G connects six IGHE reports to proposed observations and records two discrepancies between publisher and registry titles. [Compare the IGHE records](analysis/ighe_doi_comparison.csv)
 
-The citation audit lists all 191 sources, where each appears in the manuscript and tables, what it supports, and how its identity was checked. [Read the audit](docs/CITATION-AUDIT.md) · [Download the source-by-source register](docs/citation-audit.csv)
+Readers can trace every numbered citation to its bibliography entry and source address. The audit records the page or registry consulted, the location in the source, restrictions on access and which central claims received an additional content check. The five educational effect estimates are transcribed from published reviews. Rebuilding this report does not recalculate those studies from participant data. [Read the audit](docs/CITATION-AUDIT.md) · [Download the source-by-source register](docs/citation-audit.csv)
 
 ## Source, rights and standards
 
-The [data card](docs/DATA.md) describes selection, query history, treatment of missing observations and the limits of replay. To inspect a source, run `python scripts/query_sources.py --key MDL`. To refresh the six IGHE pages, Crossref and the archived public teaching extract, use `python scripts/query_sources.py --refresh build/live-check`. A refresh writes new observations separately from the frozen edition. To check the current source URL for one citation, run `python scripts/refresh_citations.py --key CU25 --out build/citation-check.json`. Use `--all` in place of `--key CU25` to check all 191 evidence URLs.
+The [data card](docs/DATA.md) describes selection, query history, treatment of missing observations and the limits of replay. To inspect a source, run `python scripts/query_sources.py --key MDL`. To refresh the six IGHE pages, Crossref and the archived public teaching extract, use `python scripts/query_sources.py --refresh build/live-check`. A refresh writes new observations separately from the frozen edition. To check the current source URL for one citation, run `python scripts/refresh_citations.py --key CU25 --out build/citation-check.json`. To test the cited destinations and DOI metadata as well, run `python scripts/check_source_routes.py --out build/cited-address-check.json`. A DOI is a persistent identifier registered for a work. Use `--all` in place of `--key CU25` to check all 194 evidence URLs.
 
 Original reproduction code uses MIT. The report and published works retain their publication terms. All icons, font files and the teaching dataset have component-specific notices. [Rights and upstream credits](THIRD_PARTY.md) · [Structured dataset metadata](dataset-metadata.jsonld) · [Citation record](CITATION.cff)
 

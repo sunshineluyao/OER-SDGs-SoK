@@ -2,6 +2,10 @@
 
 Research companion to Luyao Zhang’s IGHE report, 6 December 2026.
 
+## Read the evidence
+
+This companion lets a reader trace a claim from the report to its sources, repeat a calculation or inspect how a visual was constructed. Appendix H defines 42 terms across six categories. Its source data are in data/glossary.csv. The source-access register records which addresses returned a response and which central claims received a content check.
+
 ## Inspect the published case
 
 Software Carpentry publishes the plotting episode examined in the report. Its 2023.05 archive identifies the edition and the two country series used to reproduce Figure 2. The repository records a later accessibility edit. Innovations for Poverty Action documents an independent adaptation for its research context. Tables 3a and D2 distinguish these sources and explain what each establishes.
@@ -29,7 +33,7 @@ The references and milestone registers, 18-work evidence matrix, reported effect
 
 ## Edit the report visuals
 
-Open visual-reproduction/IGHE-OER-Visuals.drawio for all nine figures and fifteen tables. The three archives beside it contain separate figure and table reproduction packages and the complete visual sources. Each package has its own rebuilding instructions and checksum list. The figures/ folder contains the nine report SVGs, and credits/ and data/asset_credits.csv identify the icon sources and terms.
+Open visual-reproduction/IGHE-OER-Visuals.drawio for all nine figures and 21 tables. The three archives beside it contain separate figure and table reproduction packages and the complete visual sources. Each package has its own rebuilding instructions and checksum list. The figures/ folder contains the nine report SVGs, and credits/ and data/asset_credits.csv identify the icon sources and terms.
 
 SHA256SUMS.txt covers all other files in this archive. The PDF includes the same ZIP as an attachment.
 

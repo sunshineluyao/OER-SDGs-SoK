@@ -12,9 +12,9 @@
   const anchor = (label, url) => { const a=create('a',label); a.href=url; return a; };
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   const stages = [
-    ['Ecosystem history', 'Qualitative history · Management and organizational history', 'How did the OER ecosystem evolve?', 'Universities made course materials public. UNESCO later placed OER alongside publications, software and data in its open science policy. The next question asks what it takes to combine different materials in one lesson.', 'notebook'],
+    ['Ecosystem history', 'Qualitative history · Management and organizational history', 'How did institutions and communities come to share publications, software and data across borders?', 'Universities made course materials public. UNESCO later placed OER alongside publications, software and data in its open science policy. The next question asks what it takes to combine different materials in one lesson.', 'notebook'],
     ['Multimedia lifecycle', 'Qualitative comparison · Evidence synthesis, information systems and law', 'How are multimedia OER made and sustained?', 'Eight handoffs link design, rights checks, production, review, teaching and maintenance. The comparison covers 12 types of material, four disciplines and four legal settings. These records show what teams released. The next question asks what evidence would show who benefited.', 'folder'],
-    ['Open questions', 'Qualitative coding and descriptive counts · Clinical epidemiology and policy evaluation', 'What should future OER research investigate?', 'Six priorities concern successful adaptation, lasting learning, decision-making authority, cultural representation, full costs and reliable signs of quality. The report proposes a study for each.', 'chart']
+    ['Open questions', 'Qualitative coding and descriptive counts · Clinical epidemiology and policy evaluation', 'Who shapes an AI-assisted resource, who sustains it and what can learners later do independently?', 'Six priorities concern successful adaptation, lasting learning, decision-making authority, cultural representation, full costs and reliable signs of quality. The report proposes a study for each.', 'chart']
   ];
   let stageIndex=0;
   function showStage(index) {

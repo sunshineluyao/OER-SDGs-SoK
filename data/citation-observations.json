@@ -1173,7 +1173,7 @@
     "key": "IASA",
     "verification_route": "Indexed issuing-body publication",
     "observed_title": "Ethical Principles for Sound and Audiovisual Archives",
-    "evidence_url": "https://www.iasa-web.org/ethical-principles",
+    "evidence_url": "https://www.iasa-web.org/Ethical-Principles-for-Sound-and-Audiovisual-Archives",
     "observed_year": "",
     "first_registered_author": "",
     "retrieval": "Alternative evidence route",
@@ -1908,5 +1908,35 @@
     "first_registered_author": "Kozakiewicz",
     "retrieval": "Recorded",
     "verification_note": "Study of 44 digital map interfaces and their documentation examines update schedules, status and automation."
+  },
+  {
+    "key": "NAS19",
+    "verification_route": "Issuing institution or publisher",
+    "observed_title": "Reproducibility and Replicability in Science",
+    "evidence_url": "https://www.nationalacademies.org/read/25303/chapter/2",
+    "observed_year": "2019",
+    "first_registered_author": "",
+    "retrieval": "Source content reviewed",
+    "verification_note": "Defines the terms. An independent study with new observations is outside this review."
+  },
+  {
+    "key": "PNASCORR",
+    "verification_route": "Issuing institution or publisher",
+    "observed_title": "Correction for Bastani et al., Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+    "evidence_url": "https://www.pnas.org/doi/10.1073/pnas.2518204122",
+    "observed_year": "2025",
+    "first_registered_author": "",
+    "retrieval": "Source content reviewed",
+    "verification_note": "Corrects an author affiliation. The notice does not revise the reported learning results."
+  },
+  {
+    "key": "NISTS",
+    "verification_route": "Issuing institution or publisher",
+    "observed_title": "Secure Hash Standard (SHS)",
+    "evidence_url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+    "observed_year": "2015",
+    "first_registered_author": "",
+    "retrieval": "Source content reviewed",
+    "verification_note": "Defines the hash algorithm. An identical file can still contain an analytical error."
   }
 ]

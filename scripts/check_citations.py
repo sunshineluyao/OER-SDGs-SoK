@@ -20,6 +20,8 @@ def audit(root, output):
     observations = {row["key"]: row for row in json.loads((root/"data/citation-observations.json").read_text())}
     if len(sources) != len(observations) or set(observations) != {row["key"] for row in sources}:
         raise ValueError("The bibliography and frozen source observations differ")
+    routes = {row["key"]: row for row in json.loads((root/"data/source-route-observations.json").read_text())}
+    if set(routes) != set(observations): raise ValueError("Source-access records and bibliography differ")
     body = ET.parse(root/"manuscript/word/document.xml").getroot().find(W+"body")
     rels = {el.get("Id"):el.get("Target") for el in ET.parse(root/"manuscript/word/_rels/document.xml.rels").getroot()}
     occurrences = Counter()
@@ -54,7 +56,7 @@ def audit(root, output):
             continue
         if any(name.startswith("section_") or name=="ighe_appendix" for name in identifiers):
             heading = value
-        if value.startswith("Table ") and re.match(r"^Table [A-G]?\d+[a-z]?\s",value) and len(value)<135:
+        if value.startswith("Table ") and re.match(r"^Table [A-H]?\d+[a-z]?\s",value) and len(value)<135:
             caption=value.split(" ",2)[0]+" "+value.split(" ",2)[1]
         where = caption if block.tag==W+"tbl" and caption else heading
         for par in ([block] if block.tag==W+"p" else list(block.iter(W+"p"))):
@@ -79,6 +81,15 @@ def audit(root, output):
     rows=[]
     for s in sources:
         n=s["number"];o=observations[s["key"]]
+        route=routes[s["key"]]
+        if route["cited_address"]["evidence_url"] != s["url"] or route["evidence_address"]["evidence_url"] != o["evidence_url"]:
+            raise ValueError(f"Source route differs from the citation or evidence record for {n}")
+        registration=route.get("identifier_metadata",{})
+        if s["url"].startswith("https://doi.org/"):
+            identifier=s["url"].removeprefix("https://doi.org/").casefold()
+            allowed={registration.get("doi","").casefold(),registration.get("equivalent_publisher_identifier","").casefold()}
+            if identifier not in allowed or not registration.get("title"):
+                raise ValueError(f"Missing or inconsistent DOI identity for {n}")
         destinations=bibliography.get(n,[])
         if not destinations or destinations[0]!=s["url"]:
             raise ValueError(f"Bibliography destination differs for reference {n}")
@@ -90,7 +101,12 @@ def audit(root, output):
             cited_occurrences=occurrences[n],locations=" | ".join(locations[n]),evidence_locator=s["locator"],
             interpretation_limit=s["interpretation_limit"],cited_url=s["url"],verification_route=o["verification_route"],
             observed_title=o["observed_title"],evidence_url=o["evidence_url"],registered_year=o["observed_year"],
-            first_registered_author=o["first_registered_author"],retrieval=o["retrieval"],verification_note=o["verification_note"],checked="2026-12-06"))
+            first_registered_author=o["first_registered_author"],retrieval=o["retrieval"],verification_note=o["verification_note"],checked="2026-12-06",
+            cited_http=route["cited_address"]["status"],evidence_http=route["evidence_address"]["status"],
+            live_evidence_title=route["evidence_address"].get("observed_title",""),identifier_route=route.get("identifier_metadata",{}).get("route",""),
+            registered_identifier=route.get("identifier_metadata",{}).get("doi",""),registration_title=route.get("identifier_metadata",{}).get("title",""),
+            source_check=route.get("claim_check","Source identity and locator recorded. No separate claim-level check in this pass."),
+            record_note=route.get("date_note",route.get("identity_note",""))))
     output.parent.mkdir(parents=True,exist_ok=True)
     with output.open("w",newline="",encoding="utf-8") as f:
         writer=csv.DictWriter(f,fieldnames=rows[0].keys());writer.writeheader();writer.writerows(rows)

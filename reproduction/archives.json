@@ -177,7 +177,13 @@
     "source/fluent-vectors/microscope.json": "root/visuals/fluent-vectors/microscope.json",
     "source/fluent-vectors/key.json": "root/visuals/fluent-vectors/key.json",
     "source/fluent.py": "root/visuals/fluent.py",
-    "source/licenses/Fluent-Emoji-MIT.txt": "root/visuals/licenses/Fluent-Emoji-MIT.txt"
+    "source/licenses/Fluent-Emoji-MIT.txt": "root/visuals/licenses/Fluent-Emoji-MIT.txt",
+    "source/table-data/Table-H1.csv": "root/visuals/table-data/Table-H1.csv",
+    "source/table-data/Table-H2.csv": "root/visuals/table-data/Table-H2.csv",
+    "source/table-data/Table-H3.csv": "root/visuals/table-data/Table-H3.csv",
+    "source/table-data/Table-H4.csv": "root/visuals/table-data/Table-H4.csv",
+    "source/table-data/Table-H5.csv": "root/visuals/table-data/Table-H5.csv",
+    "source/table-data/Table-H6.csv": "root/visuals/table-data/Table-H6.csv"
   },
   "IGHE-OER-Table-Reproduction.zip": {
     "IGHE-OER-Tables.drawio": "art/IGHE-OER-Tables.drawio",
@@ -273,7 +279,40 @@
     "tables/Table-D2.drawio": "art/tables/Table-D2.drawio",
     "tables/Table-D2.pdf": "art/tables/Table-D2.pdf",
     "tables/Table-D2.svg": "art/tables/Table-D2.svg",
-    "source/licenses/Fluent-Emoji-MIT.txt": "root/visuals/licenses/Fluent-Emoji-MIT.txt"
+    "source/licenses/Fluent-Emoji-MIT.txt": "root/visuals/licenses/Fluent-Emoji-MIT.txt",
+    "data/Table-H1.csv": "root/visuals/table-data/Table-H1.csv",
+    "data/Table-H2.csv": "root/visuals/table-data/Table-H2.csv",
+    "data/Table-H3.csv": "root/visuals/table-data/Table-H3.csv",
+    "data/Table-H4.csv": "root/visuals/table-data/Table-H4.csv",
+    "data/Table-H5.csv": "root/visuals/table-data/Table-H5.csv",
+    "data/Table-H6.csv": "root/visuals/table-data/Table-H6.csv",
+    "source/table-data/Table-H1.csv": "root/visuals/table-data/Table-H1.csv",
+    "source/table-data/Table-H2.csv": "root/visuals/table-data/Table-H2.csv",
+    "source/table-data/Table-H3.csv": "root/visuals/table-data/Table-H3.csv",
+    "source/table-data/Table-H4.csv": "root/visuals/table-data/Table-H4.csv",
+    "source/table-data/Table-H5.csv": "root/visuals/table-data/Table-H5.csv",
+    "source/table-data/Table-H6.csv": "root/visuals/table-data/Table-H6.csv",
+    "tables/Table-H1.drawio": "art/tables/Table-H1.drawio",
+    "tables/Table-H2.drawio": "art/tables/Table-H2.drawio",
+    "tables/Table-H3.drawio": "art/tables/Table-H3.drawio",
+    "tables/Table-H4.drawio": "art/tables/Table-H4.drawio",
+    "tables/Table-H5.drawio": "art/tables/Table-H5.drawio",
+    "tables/Table-H6.drawio": "art/tables/Table-H6.drawio",
+    "tables/Table-H1.pdf": "art/tables/Table-H1.pdf",
+    "tables/Table-H2.pdf": "art/tables/Table-H2.pdf",
+    "tables/Table-H3.pdf": "art/tables/Table-H3.pdf",
+    "tables/Table-H4.pdf": "art/tables/Table-H4.pdf",
+    "tables/Table-H5.pdf": "art/tables/Table-H5.pdf",
+    "tables/Table-H6.pdf": "art/tables/Table-H6.pdf",
+    "tables/Table-H1.svg": "art/tables/Table-H1.svg",
+    "tables/Table-H2.svg": "art/tables/Table-H2.svg",
+    "tables/Table-H3.svg": "art/tables/Table-H3.svg",
+    "tables/Table-H4.svg": "art/tables/Table-H4.svg",
+    "tables/Table-H5.svg": "art/tables/Table-H5.svg",
+    "tables/Table-H6.svg": "art/tables/Table-H6.svg",
+    "data/glossary.csv": "root/data/glossary.csv",
+    "data/references_numbered.json": "root/data/references_numbered.json",
+    "scripts/glossary.py": "root/scripts/glossary.py"
   },
   "IGHE-OER-Visual-Sources.zip": {
     "README.md": "root/reproduction/Visual-Sources/README.md",
@@ -425,7 +464,16 @@
     "source/fluent-vectors/microscope.json": "root/visuals/fluent-vectors/microscope.json",
     "source/fluent-vectors/key.json": "root/visuals/fluent-vectors/key.json",
     "source/fluent.py": "root/visuals/fluent.py",
-    "source/licenses/Fluent-Emoji-MIT.txt": "root/visuals/licenses/Fluent-Emoji-MIT.txt"
+    "source/licenses/Fluent-Emoji-MIT.txt": "root/visuals/licenses/Fluent-Emoji-MIT.txt",
+    "source/table-data/Table-H1.csv": "root/visuals/table-data/Table-H1.csv",
+    "source/table-data/Table-H2.csv": "root/visuals/table-data/Table-H2.csv",
+    "source/table-data/Table-H3.csv": "root/visuals/table-data/Table-H3.csv",
+    "source/table-data/Table-H4.csv": "root/visuals/table-data/Table-H4.csv",
+    "source/table-data/Table-H5.csv": "root/visuals/table-data/Table-H5.csv",
+    "source/table-data/Table-H6.csv": "root/visuals/table-data/Table-H6.csv",
+    "data/glossary.csv": "root/data/glossary.csv",
+    "data/references_numbered.json": "root/data/references_numbered.json",
+    "scripts/glossary.py": "root/scripts/glossary.py"
   },
   "IGHE-OER-Companion.zip": {
     "README.md": "root/reproduction/Companion/README.md",
@@ -493,6 +541,12 @@
     "data/citation-observations.json": "root/data/citation-observations.json",
     "data/atlas-locations.json": "root/data/atlas-locations.json",
     "data/map-basemap.json": "root/data/map-basemap.json",
-    "scripts/check_map.py": "root/scripts/check_map.py"
+    "scripts/check_map.py": "root/scripts/check_map.py",
+    "data/glossary.csv": "root/data/glossary.csv",
+    "docs/GLOSSARY.md": "root/docs/GLOSSARY.md",
+    "data/source-route-observations.json": "root/data/source-route-observations.json",
+    "scripts/glossary.py": "root/scripts/glossary.py",
+    "scripts/check_source_routes.py": "root/scripts/check_source_routes.py",
+    "scripts/refresh_citations.py": "root/scripts/refresh_citations.py"
   }
 }

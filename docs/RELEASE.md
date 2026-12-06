@@ -1,10 +1,10 @@
-# OER for the SDGs · v1.2.0
+# Open education across disciplines and borders · reader edition 1.3.0
 
-The report follows the people who make a lesson useful. Readers meet the teacher translating the text, the partner checking its components and the learner asked to plot fresh data. The opening brings Aghion and Howitt, Berners-Lee, Confucius and Dewey into the argument where their work helps explain a decision. The executive summary ends with the GitHub research materials and the public OER Atlas.
+This edition follows how an open resource moves from an institution that publishes it to a community that decides what to teach. The three parts connect historical change, multimedia production and the questions about learning, local control and upkeep that remain open in the age of generative AI.
 
-- The report retains the four-period historical comparison, 16 production records and 18-work educational evidence map. The current bibliography has 191 entries, including eight recent methods sources. The educational evidence map counts 18 works.
-- The graphical abstract is interactive in the Space. The OpenStreetMap view locates eight institutions in seven countries. Five international examples remain available without city markers. Each location links to its source and teaching practice.
-- A five-scene film follows the graphical abstract in 30 seconds, with English narration, a musical score, captions and chapter controls. Wanim, Remotion and FFmpeg reproduce the animation.
-- Run `python scripts/reproduce.py` for the offline evidence checks. Run `python scripts/reproduce.py --full` for all 24 exhibits, the manuscript and the Space. The release code uses MIT terms; the publication and outside components retain their respective terms.
+- Read the Word or PDF report. Appendix H explains 42 terms in six categories. Every row gives a definition, its use in the study and the relevant source.
+- Inspect the citation audit. It links each of 194 references to its appearances in the report, records independent checks of central claims and discloses access limits and two conflicting IGHE identifiers.
+- Rebuild the eight result tables, nine figures and 21 report tables. The Space presents the same cases, research questions, evidence limits and glossary.
+- Inspect a film chapter or a geographic example in the Atlas, or download the upload-ready Space. The original reproduction code uses the MIT License. The publication, data and other components have their own terms.
 
-[Explore the OER Atlas](https://huggingface.co/spaces/zlysunshine/oer-sdgs-sok) · [Film and model credits](../film/README.md) · [Map and component credits](../space/CREDITS.md)
+[Reader guide and reproduction commands](https://github.com/sunshineluyao/OER-SDGs-SoK/tree/v1.3.0) · [Public OER Atlas](https://huggingface.co/spaces/zlysunshine/oer-sdgs-sok)

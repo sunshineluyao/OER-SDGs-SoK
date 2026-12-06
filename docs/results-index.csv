@@ -32,3 +32,9 @@ Table-D2,visuals/data/tables.json + visuals/table-data/Table-D2.csv,visuals/buil
 Film,film/Film.jsx + film/build-wanim.mjs + film/score.py,film/render.mjs,space/media/oer-film.mp4,Five original six-second scenes; H.264 and AAC.
 Explorer,analysis/rights_taxonomy.csv + analysis/venue_clusters.csv + analysis/question_method_results.csv,scripts/build_space_data.py,space/atlas-data.js,"Text, icons and primary-source links share the frozen report data."
 Manuscript,manuscript/ + visuals/data/tables.json + build/visuals/figures/,scripts/build_report.py,build/publication/IGHE-OER-Ecosystem-Publication.pdf,"Editable DOCX, searchable PDF and exact companion attachment."
+Table H1,data/glossary.csv + data/references_numbered.json,scripts/glossary.py,visuals/table-data/Table-H1.csv,Plain-language definitions and their sources for open education and public purpose.
+Table H2,data/glossary.csv + data/references_numbered.json,scripts/glossary.py,visuals/table-data/Table-H2.csv,"Plain-language definitions and their sources for media, data and accessibility."
+Table H3,data/glossary.csv + data/references_numbered.json,scripts/glossary.py,visuals/table-data/Table-H3.csv,Plain-language definitions and their sources for rights and community decisions.
+Table H4,data/glossary.csv + data/references_numbered.json,scripts/glossary.py,visuals/table-data/Table-H4.csv,Plain-language definitions and their sources for research methods and evidence.
+Table H5,data/glossary.csv + data/references_numbered.json,scripts/glossary.py,visuals/table-data/Table-H5.csv,Plain-language definitions and their sources for learning and evaluation.
+Table H6,data/glossary.csv + data/references_numbered.json,scripts/glossary.py,visuals/table-data/Table-H6.csv,Plain-language definitions and their sources for generative ai and open research tools.
