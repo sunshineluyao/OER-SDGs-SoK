@@ -1,0 +1,146 @@
+[
+  {
+    "page": "Figure-1",
+    "labels": 53,
+    "paths": 28,
+    "modelCells": 95
+  },
+  {
+    "page": "Figure-2",
+    "labels": 37,
+    "paths": 40,
+    "modelCells": 115
+  },
+  {
+    "page": "Figure-2a",
+    "labels": 42,
+    "paths": 23,
+    "modelCells": 112
+  },
+  {
+    "page": "Figure-3",
+    "labels": 47,
+    "paths": 37,
+    "modelCells": 105
+  },
+  {
+    "page": "Figure-4",
+    "labels": 114,
+    "paths": 1,
+    "modelCells": 163
+  },
+  {
+    "page": "Figure-5",
+    "labels": 17,
+    "paths": 24,
+    "modelCells": 56
+  },
+  {
+    "page": "Figure-G1",
+    "labels": 30,
+    "paths": 8,
+    "modelCells": 52
+  },
+  {
+    "page": "Figure-G2",
+    "labels": 43,
+    "paths": 6,
+    "modelCells": 61
+  },
+  {
+    "page": "Graphical-abstract",
+    "labels": 45,
+    "paths": 13,
+    "modelCells": 75
+  },
+  {
+    "page": "Table-1",
+    "labels": 38,
+    "paths": 6,
+    "modelCells": 26
+  },
+  {
+    "page": "Table-1a",
+    "labels": 73,
+    "paths": 9,
+    "modelCells": 45
+  },
+  {
+    "page": "Table-2",
+    "labels": 46,
+    "paths": 11,
+    "modelCells": 46
+  },
+  {
+    "page": "Table-3",
+    "labels": 84,
+    "paths": 11,
+    "modelCells": 55
+  },
+  {
+    "page": "Table-3a",
+    "labels": 16,
+    "paths": 7,
+    "modelCells": 25
+  },
+  {
+    "page": "Table-3b",
+    "labels": 77,
+    "paths": 15,
+    "modelCells": 62
+  },
+  {
+    "page": "Table-3c",
+    "labels": 30,
+    "paths": 7,
+    "modelCells": 30
+  },
+  {
+    "page": "Table-3d",
+    "labels": 39,
+    "paths": 7,
+    "modelCells": 30
+  },
+  {
+    "page": "Table-3e",
+    "labels": 95,
+    "paths": 15,
+    "modelCells": 62
+  },
+  {
+    "page": "Table-4",
+    "labels": 63,
+    "paths": 9,
+    "modelCells": 45
+  },
+  {
+    "page": "Table-A1",
+    "labels": 83,
+    "paths": 17,
+    "modelCells": 85
+  },
+  {
+    "page": "Table-B1",
+    "labels": 82,
+    "paths": 18,
+    "modelCells": 74
+  },
+  {
+    "page": "Table-C1",
+    "labels": 55,
+    "paths": 15,
+    "modelCells": 62
+  },
+  {
+    "page": "Table-D1",
+    "labels": 50,
+    "paths": 11,
+    "modelCells": 46
+  },
+  {
+    "page": "Table-D2",
+    "labels": 25,
+    "paths": 6,
+    "modelCells": 26
+  }
+]

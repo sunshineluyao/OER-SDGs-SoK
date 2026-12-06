@@ -1,0 +1,20 @@
+claim_id,claim,sources,interpretation_boundary
+C1,OER scope can include multiple media and executable objects,U19;U21;W18,"Definition and scope, not measured educational effectiveness"
+C2,"History involves overlapping resources, rights and institutional coordination",RICE;MIT;CCED;UOER;UDC,"Interpretive synthesis of selected events, not a global census or unique origin claim"
+C3,UNESCO-linked institutions and DPG recognition have distinct roles,UCH;ICHEI;IRCAI;DPG,Programme records document institutional roles. Resource review uses the item and intended learning context.
+C4,Resource types require component-specific documentation and rights,MC19;DS21;CCFAQ;HF,"Documentation supports scrutiny, not proof of fitness"
+C5,A reference OER life cycle specifies eight handoffs from learning need to stewardship,JRC14;U19;public_case_register.csv;life_cycle_stages.csv,The life cycle is the synthesis. Public documentation supports the listed case observations.
+C6,"TapNow documents parts of media planning, generation, editing and distribution",TAPAG;TAPVID;TAPMCP;TAPPUB;TAPTERMS,Not account-tested; MCP scope is narrower than all UI operations; no educational effect inferred
+C7,Textbook syntheses do not directly estimate complete multimedia pipeline effects,CK19;TL23;TL25;CP24,Related reviews can overlap; no new pooling
+C8,Assisted performance and learning require different outcomes,BA25;KE25;YA25;VA24,Bounded study populations and different comparators
+C9,Agent and interdisciplinary research motivates questions without establishing OER benefits,RE23;ST24;SW25;AB11;UZ13;HA26,"Technical demonstrations, conceptual lenses and associations retain their own scope"
+C10,"Future research questions follow from practical reuse, learning, authority, diversity, costs and quality signals",AS11;RO11;CR17;AN26;DS21;DPG,"Prospective agenda, not evaluated interventions"
+C11,The plotting activity traces published data through code to a chart,CARPPLOT;CARPREL;GAPDATA;figure_2_provenance.json,The chart redraws the archived teaching data using the original values.
+C12,Proposed reuse studies connect to SDG targets 4.3 and 17.16,SDG4;SDG17,Policy motivation for education access and collaboration measures.
+C13,"Local recommendations motivate feedback, asynchronous activities, authentic assessment and metacognitive reflection in the proposed design",IGHEFEED;IGHEASYNC;IGHEAUTH;IGHEMETA,Design rationale from IGHE reports. The pilot is a proposal.
+C14,Cross-cultural curricular work at DKU can inform local adaptation decisions,DKUGP;IGHECULT;IGHETANCI,Institutional context and one humanities reading. The bilingual activity is an illustration.
+C15,"Drafting, observing independent learning and maintaining a resource operate on different timescales.",AH92;NZ23;BA25,Creative destruction provides the theoretical lens. Writing and mathematics are distinct empirical settings. Neither establishes the effects of AI-generated OER.
+C16,Historical shifts in the selected evidence can be compared across four periods.,LANG99;RH14;CR17;milestone_register.csv,Period boundaries organize dated milestones. They do not identify causes of adoption.
+C17,Records across eight formats inform the production framework and locate format-specific checks.,CA13;JRC14;NI13;public_case_register.csv;life_cycle_stages.csv,Case records directly illustrate stages 2–8. The first stage draws on the initiating step in the published model.
+C18,The selected evidence map distinguishes direct OER support from adjacent contributions to four domains.,SN16;RO11;AS11;evidence_use_matrix.csv,Works may inform several domains. Empty cells concern this map and cannot establish absence in the literature.
+C19,"Six prospective designs would test questions about reuse, learning, authority, diversity, costs and quality signals.",NZ23;BA25;BC02;GALE13;HOLL14;HHPY14,Study designs are proposals. No corresponding study was conducted in this report.

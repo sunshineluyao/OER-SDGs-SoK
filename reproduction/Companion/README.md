@@ -1,0 +1,26 @@
+# The Open Educational Resources Ecosystem for the Sustainable Development Goals
+
+Research companion to Luyao Zhang’s IGHE report, 6 December 2026.
+
+## Inspect the published case
+
+Software Carpentry publishes the plotting episode examined in the report. Its 2023.05 archive identifies the edition and the two country series used to reproduce Figure 2. The repository records a later accessibility edit. Innovations for Poverty Action documents an independent adaptation for its research context. Tables 3a and D2 distinguish these sources and explain what each establishes.
+
+- Software Carpentry plotting episode — https://swcarpentry.github.io/python-novice-gapminder/09-plotting.html
+- Archived Software Carpentry release — https://doi.org/10.5281/zenodo.7886941
+- Plotting episode revision — https://github.com/swcarpentry/python-novice-gapminder/pull/675
+- Innovations for Poverty Action adaptation — https://data.poverty-action.org/data-science/data-analysis/
+
+## Research questions and methods
+
+The analysis/ folder connects each research question to its method, finding and underlying evidence. Start with analysis/question_method_results.csv for the publication’s Table 1 and analysis/README.md for the instructions to reproduce the historical register, multimedia framework comparison and evidence-map counts. The source inventory for completed analyses and proposed studies is in analysis/method_sources.csv.
+
+## Trace the report’s findings
+
+The references and milestone registers, 18-work evidence matrix, reported effect estimates, life-cycle stages and eight-format case register are in data/. The source notes record the November synthesis and the December reviews of IGHE work and methodological sources. For Figure 2, data/gapminder_gdp_oceania.csv contains the archived third-party observations, and data/figure_2_provenance.json identifies their source, terms and transformations.
+
+## Edit the report visuals
+
+Open visual-reproduction/IGHE-OER-Visuals.drawio for all nine figures and fifteen tables. The three archives beside it contain separate figure and table reproduction packages and the complete visual sources. Each package has its own rebuilding instructions and checksum list. The figures/ folder contains the nine report SVGs, and credits/ and data/asset_credits.csv identify the icon sources and terms.
+
+SHA256SUMS.txt covers all other files in this archive. The PDF includes the same ZIP as an attachment.

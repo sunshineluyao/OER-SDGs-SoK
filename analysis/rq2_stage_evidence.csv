@@ -1,0 +1,9 @@
+stage,proposed_activity,model_locator,prior_operation,synthesis_decision,documentary_records,source_keys,observable_handoff
+1,Define the need,JRC14 section 3.1.1,Initiate,Translate the learning goal into an explicit access and teaching brief.,0,,Learning brief and access needs
+2,Find and clear materials,JRC14 sections 3.1.3 and 3.1.7,Describe and discover,Separate locating a resource from documenting component rights before reuse.,2,PHETLIC | CARPLIC,Component rights and credits
+3,Design the lesson,JRC14 sections 3.1.1 and 3.1.2,Initiate and author,Specify the activity and review plan before assembling the formats.,4,H5PFILM | PHETDES | CARPPLOT | SMOLC,Activity and review plan
+4,Produce and assemble,JRC14 sections 3.1.2 and 3.1.3,Author and describe,Pair editable components with inspectable learner outputs.,5,OUETH | MITVIDEO | H5PFILM | CARPPLOT | PORTALDB,Editable sources and usable outputs
+5,Review and pilot,JRC14 sections 3.1.5 and 3.1.9,Check and evaluate,Record who reviewed or piloted the resource and what changed.,5,OPENSTAXSOC | PHETDES | PHETA11Y | CARPALT | SMOLM,Review record and corrections
+6,Release and preserve,JRC14 sections 3.1.4 and 3.1.6,Release and publish,Join publication to an identifiable version and preservation route.,11,OUETH | MITVIDEO | H5PFILM | PHETA11Y | PHETLIC | CARPPLOT | CARPLIC | CARPREL | PORTALDB | SMOLC | SMOLM,Versioned package and citation
+7,"Teach, adapt, evaluate",JRC14 sections 3.1.8 and 3.1.9,Use and evaluate,Distinguish documented adaptation from observations of learning.,2,IPAPY | DCECOL,Adaptation and learning records
+8,"Maintain, transfer, retire",JRC14 sections 3.1.5 and 3.1.9,Edit and evaluate,Extend recurring improvement to explicit responsibility for maintenance transfer or retirement.,3,OPENSTAXSOC | PHETDES | CARPALT,Supported version or archive

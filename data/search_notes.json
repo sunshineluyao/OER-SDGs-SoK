@@ -1,0 +1,85 @@
+{
+  "cutoff": "2026-11-06",
+  "method": "Purposive seeds, primary-source retrieval, citation tracing and targeted update searches",
+  "formal_database_search": false,
+  "independent_double_screening": false,
+  "screening_totals": null,
+  "policy_update": {
+    "date": "2026-11-08",
+    "sources": [
+      "SDG4",
+      "SDG17"
+    ],
+    "purpose": "Verify target wording for the proposed evaluation agenda"
+  },
+  "case_update": {
+    "date": "2026-11-08",
+    "framework": "JRC14",
+    "register": "public_case_register.csv",
+    "selection": "Purposive public examples with inspectable artifacts, procedures, or change records",
+    "citation_checks": "DataCite metadata verified the lesson release. The IPA page documents adaptation and points to an unrelated DOI."
+  },
+  "retained_update_queries": [
+    "site.link.springer.com \"Are open educational resources\" \"00424\"",
+    "site.opendoodles.com \"svg\" \"CC0\"",
+    "site.carbon-design-system.com pictograms library license",
+    "site.nature.com \"Gen-AI\" \"open educational resources\"",
+    "site.nature.com/articles/s41562-024-02024-1 \"106\"",
+    "site.nature.com/articles/s41586-025-09922-y \"41\"",
+    "site.unesco.org \"Generative AI\" \"OER\" \"2025\"",
+    "site.science.org/doi/10.1126/science.adh2586 \"453\""
+  ],
+  "citation_chains": [
+    {
+      "seed": "TL23",
+      "destination": "TL25",
+      "basis": "Publisher related-article link, followed and inspected"
+    }
+  ],
+  "proposed_future_queries_not_executed": [
+    "(\"open educational resource*\" OR \"open educational practice*\") AND (multimedia OR video OR audio OR interactive OR dataset* OR model*)",
+    "(\"open educational resource*\" OR \"open education\") AND (agent* OR \"generative AI\") AND (quality OR accessibility OR learning OR maintenance)",
+    "(\"open educational resource*\") AND (reuse OR adaptation OR localization OR sustainability OR governance)"
+  ],
+  "limitations": [
+    "Retained query log is partial, not a complete historic discovery log.",
+    "No counts suitable for a PRISMA flow are claimed.",
+    "English-language visibility and targeted retrieval limit coverage."
+  ],
+  "contextual_review": {
+    "date": "2026-12-06",
+    "collection": "https://ighe.dukekunshan.edu.cn/our-work/",
+    "purpose": "Identify local pedagogical design and institutional-context sources for adaptation and a proposed Duke–DKU pilot.",
+    "keys": [
+      "DKUGP",
+      "IGHECULT",
+      "IGHEASYNC",
+      "IGHEFEED",
+      "IGHEAUTH",
+      "IGHEMETA",
+      "IGHETANCI"
+    ],
+    "evidence_matrix": "The original 18-work coding was retained."
+  },
+  "methodological_update": {
+    "date": "2026-12-06",
+    "purpose": "Verify the theoretical framing, applied synthesis methods and proposed evaluation designs. Regroup the existing registers to make each analytical result traceable.",
+    "added_keys": [
+      "AH92",
+      "LANG99",
+      "SN16",
+      "BC02",
+      "GALE13",
+      "HOLL14",
+      "HHPY14"
+    ],
+    "source": "DOI records and publisher or author versions. Hollands and colleagues were checked against the journal record.",
+    "evidence_map": "The 18 works and their original contribution codes are unchanged. Methodological sources guide analysis and design, and do not add observations."
+  },
+  "rights_and_venues": {
+    "date": "2026-12-06",
+    "scope": "Twelve media types, four disciplines and four legal settings. Cross-disciplinary examples are purposive transfer candidates. Venue location does not measure comparative national maturity.",
+    "doi_reconciliation": "Six IGHE publisher records and Crossref registrations compared by title, author, URL and identifier; two title/author divergences.",
+    "references_used": "UNESCO-UNEVOC, Choose a License, Montreal Data License, and asset-specific official terms; NeoVand author-side review and NeurIPS 2026 release guidance."
+  }
+}

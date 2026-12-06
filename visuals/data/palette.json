@@ -1,0 +1,8 @@
+{
+  "direction": "E, Cobalt–Coral Editorial",
+  "source": "Author-supplied nature_dopamine_palettes_v7.png, row E",
+  "colors": {"background":"#FAFCFD","ink":"#102538","surface":"#EAF3F7","primary":"#006EB8","network":"#009E91","trust":"#8D5EAB","focal":"#FF5A54"},
+  "print_white":"#FFFFFF",
+  "derived": {"dark_teal_for_labels_and_lines":"#006D68","secondary_ink":"#405C6A","muted_rule":"#C0D2DB","subtle_row_tint":"#F3F7F9"},
+  "encoding":"Direct labels, circle/square point symbols, solid/dashed paths, letters and section titles preserve meaning without color."
+}

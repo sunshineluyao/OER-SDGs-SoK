@@ -1,0 +1,5 @@
+Source,What an educator can verify
+Plotting episode,The published lesson uses Python to plot changes in GDP per capita for Australia and New Zealand. Its examples show the code alongside the resulting chart. [1]
+Archived edition,Zenodo identifies version 2023.05 of Plotting and Programming in Python. A version-specific citation lets another instructor locate the same edition. [67]
+Data behind Figure 2,The Oceania CSV in the 2023.05 archive contains 12 observations for each country from 1952 to 2007. These are the values plotted in Figure 2. [68]
+Reuse terms,"The Carpentries lists terms for instructional content and example code separately. The dataset credits identify Gapminder as the data source. [4, 68]"

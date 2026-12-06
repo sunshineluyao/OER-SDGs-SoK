@@ -1,0 +1,16 @@
+Platform or community,Useful role,What an adopter should inspect
+MIT OpenCourseWare [33],Course materials and instructional examples,"Item-specific permissions, third-party exclusions and course context"
+"OpenStax [34, 93]",Textbook production and adoption,Book and edition license; current guidance differs from older summaries
+OER Commons and ISKME [32],"Discovery, authoring and community collections","Resource license, review information, accessibility and update date"
+"LibreTexts and its services [38, 165]",Collaborative books and linked learning tools,"Content provenance, service dependencies and the current AI policy"
+Pressbooks Directory [166],Discovery of openly published books,License filters; the directory includes differing rights and restrictions
+H5P [39],Reusable interactive content and platform integrations,"Software license, content license, accessibility and export compatibility"
+Kolibri and Learning Equality [167],Offline-first delivery and content channels,"Channel content rights, device constraints and local support"
+"Hugging Face Hub [81, 82]","Datasets, models, cards and demonstrations","Separate data, weights and code terms; revisions and evaluation limits"
+"GitHub and Zenodo [125, 126]",Collaborative source development and archival releases,"A real license, runnable instructions, tests, maintainer and release identity"
+Kaggle [83],"Datasets, notebooks and competition solutions","Competition-specific rules, data access, winning-code conditions and leakage"
+Devpost [84],Project prototypes and hackathon discovery,"Event rules, available source, buildability and evidence behind demo claims"
+"TapNow and TapTV [134, 135, 137]","Documented media generation, editing and sharing","Exportable source, rights, accessibility and documented versus tested features"
+"Ethereum and SpeedRunEthereum [85, 86]",Developer documentation and practical challenges,"Contribution and dependency rights, technical accuracy and pedagogical fit"
+Bankless Academy [87],Open-source educational platform example,"Repository license coverage, external assets and content claims"
+"The Carpentries and The Turing Way [58, 59]",Computational teaching and collaboration practices,"Lesson versions, contribution norms and local adaptation requirements"

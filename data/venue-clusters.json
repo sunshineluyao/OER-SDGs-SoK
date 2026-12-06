@@ -1,0 +1,98 @@
+[
+  {
+    "media": "Books and chapters",
+    "discipline": "Open education and instructional design",
+    "venue_and_region": "BCcampus · British Columbia, Canada",
+    "practice": "Use the Accessibility Toolkit to pair open-book permissions with checks for images, headings and alternative formats.",
+    "source_keys": "BCA11",
+    "source_urls": "https://opentextbc.ca/accessibilitytoolkit/"
+  },
+  {
+    "media": "Journal articles",
+    "discipline": "Scholarly publishing and open science",
+    "venue_and_region": "SciELO Brazil · Brazil",
+    "practice": "Use the journal collection’s open-science criteria and check the article-level license and third-party credits.",
+    "source_keys": "SPRING | SCIELO",
+    "source_urls": "https://www.springernature.com/gp/policies/editorial-policies/third-party-permissions | https://www.scielo.br/media/files/20240900-Criteria-SciELO-Brazil-en.pdf"
+  },
+  {
+    "media": "Conference papers",
+    "discipline": "Computer systems and engineering",
+    "venue_and_region": "IEEE/ACM CGO · international symposium",
+    "practice": "Distinguish availability from independent evaluation. Link the paper to the archived artifact, instructions and evaluation status.",
+    "source_keys": "ACMOA | CGO",
+    "source_urls": "https://prod-libraries.acm.bloomreach.cloud/acmopen/acmopen-faq | https://2025.cgo.org/track/cgo-2025-artifact-evaluation"
+  },
+  {
+    "media": "Software and notebooks",
+    "discipline": "Machine learning and computational science",
+    "venue_and_region": "NeurIPS · international conference",
+    "practice": "Supply the environment, commands, data access conditions and expected outputs. License code and retain component notices.",
+    "source_keys": "REUSE | NPHB | NPCODE | CHOOS",
+    "source_urls": "https://reuse.software/spec-3.3/ | https://neurips.cc/Conferences/2026/MainTrackHandbook | https://neurips.cc/public/guides/CodeSubmissionPolicy | https://choosealicense.com/"
+  },
+  {
+    "media": "Datasets and databases",
+    "discipline": "Data science and discipline-specific curation",
+    "venue_and_region": "Scientific Data · international journal. ScienceDB · China",
+    "practice": "Use a suitable repository, a persistent identifier, data citation and access terms. Distinguish access for training from permission to redistribute.",
+    "source_keys": "MDL | SDPOL | SDREP | SCIDB",
+    "source_urls": "https://arxiv.org/abs/1903.12262 | https://www.nature.com/sdata/policies/data-policies | https://www.nature.com/sdata/policies/repositories | https://www.scidb.cn/en"
+  },
+  {
+    "media": "AI models and weights",
+    "discipline": "Machine learning and model governance",
+    "venue_and_region": "Hugging Face Hub · international community",
+    "practice": "Provide a model card with intended uses, limitations and license links. Identify weights, code, source data and services separately.",
+    "source_keys": "HF | MC19 | NPHB",
+    "source_urls": "https://huggingface.co/docs/hub/main/model-cards | https://doi.org/10.1145/3287560.3287596 | https://neurips.cc/Conferences/2026/MainTrackHandbook"
+  },
+  {
+    "media": "Images and diagrams",
+    "discipline": "Cultural heritage and digital humanities",
+    "venue_and_region": "Europeana · European cultural institutions",
+    "practice": "Carry the item-level rights statement and the source institution’s credit through cropping, translation and republication.",
+    "source_keys": "EUROPEANA",
+    "source_urls": "https://pro.europeana.eu/page/available-rights-statements"
+  },
+  {
+    "media": "Audio and interviews",
+    "discipline": "Oral history and audiovisual archives",
+    "venue_and_region": "IASA · international professional association",
+    "practice": "Document rights, consent and access expectations with the recording. Recheck whether an editable or translated release is permitted.",
+    "source_keys": "CARE | IASA",
+    "source_urls": "https://doi.org/10.5334/dsj-2020-043 | https://www.iasa-web.org/ethical-principles"
+  },
+  {
+    "media": "Video and animation",
+    "discipline": "Computing education and distance learning",
+    "venue_and_region": "Spoken Tutorial · India. OpenLearn · United Kingdom",
+    "practice": "Learn from language-specific tutorial production, then check footage, soundtrack and embedded third-party items before reuse.",
+    "source_keys": "CCFAQ | IITVIDEO | OUCOPY",
+    "source_urls": "https://creativecommons.org/faq/ | https://www.it.iitb.ac.in/nmeict/pdfs/brouchure_5000031.pdf | https://about.open.ac.uk/strategy-and-policies/policies-and-statements/copyright-openlearn"
+  },
+  {
+    "media": "Interactive demos",
+    "discipline": "Physics education and simulation design",
+    "venue_and_region": "PhET · University of Colorado Boulder, US",
+    "practice": "Inspect the exact simulation and its source-code notice. Record the version, assets and offline or redistribution options.",
+    "source_keys": "PHETA11Y | PHETLIC",
+    "source_urls": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/1.2.3/circuit-construction-kit-dc_a11y_view.html | https://phet.colorado.edu/en/licensing"
+  },
+  {
+    "media": "Newsletters",
+    "discipline": "Museum, library and archive outreach",
+    "venue_and_region": "This Month in GLAM · international Wikimedia community",
+    "practice": "Use an issue archive that retains contributor and regional context. Follow each linked file to its own credit and terms.",
+    "source_keys": "GLAM",
+    "source_urls": "https://outreach.wikimedia.org/wiki/GLAM/Newsletter"
+  },
+  {
+    "media": "Public-facing articles",
+    "discipline": "Science communication and public engagement",
+    "venue_and_region": "MIT News · United States",
+    "practice": "Distinguish the outlet’s rules for syndicated text from the terms for downloadable images. Preserve bylines and credits.",
+    "source_keys": "MITNEWS",
+    "source_urls": "https://news.mit.edu/terms-of-use"
+  }
+]

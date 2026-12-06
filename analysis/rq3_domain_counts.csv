@@ -1,0 +1,9 @@
+relationship,domain,assigned_sources,empirical_human,research_synthesis,technical_evaluation,conceptual,source_keys
+Direct OER,learning,3,0,3,0,0,CK19 | TL23 | TL25
+Direct OER,task_performance,0,0,0,0,0,
+Direct OER,agency,3,1,0,0,2,CR17 | W18 | AN26
+Direct OER,boundary_work,2,0,0,0,2,W18 | AN26
+Adjacent,learning,5,2,0,0,3,MO22 | CU25 | BA25 | KE25 | YA24
+Adjacent,task_performance,6,2,1,3,0,VA24 | NZ23 | DH24 | RE23 | ST24 | SW25
+Adjacent,agency,3,0,0,0,3,MO22 | CU25 | YA24
+Adjacent,boundary_work,1,0,1,0,0,AB11
