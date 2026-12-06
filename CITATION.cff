@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the report and identify the code version used to reproduce it."
 type: software
 title: "The Open Educational Resources Ecosystem for the Sustainable Development Goals: Reproduction Code and Evidence Registers"
-version: 1.3.0
+version: 1.3.1
 date-released: 2026-12-06
 license: MIT
 authors:
@@ -11,6 +11,7 @@ authors:
 repository-code: "https://github.com/sunshineluyao/OER-SDGs-SoK"
 keywords:
   - open educational resources
-  - higher education
-  - component licensing
-  - open science
+  - multimedia learning
+  - interdisciplinary education
+  - generative artificial intelligence
+  - Sustainable Development Goals

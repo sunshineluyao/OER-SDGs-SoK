@@ -89,6 +89,8 @@ def main():
             doc=ET.parse(path);require(not any(x.tag.rsplit("}",1)[-1] in ("image","foreignObject") for x in doc.iter()),"Raster element: "+rel)
     require(len(ET.parse(art/"IGHE-OER-Visuals.drawio").getroot().findall("diagram"))==30,"Combined drawing pages")
     package(pub,art,derived);report(pub,art)
+    from build_reader_pdfs import build as reader_pdfs
+    reader_pdfs(pub)
     site=out/"space";shutil.copytree(ROOT/"space",site,dirs_exist_ok=True);build_space(site,art/"figures");identical(site/"atlas-data.js",ROOT/"space/atlas-data.js")
     cname="IGHE-OER-Companion.zip"
     for p in pub.glob("*.zip"):

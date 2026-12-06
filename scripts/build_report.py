@@ -89,5 +89,10 @@ def build(out,art):
                         pdf.xref_set_key(l["xref"],"A",f"<< /S /URI /URI ({COMP}) >>");found+=1
             if found!=1:raise ValueError("Companion link count "+str(found))
             add_graphical_abstract_links(pdf, art/"figures"/"Graphical-abstract.svg")
+            # Writer may split multiword index terms. Keep the five phrases supplied by the author.
+            properties = E.fromstring(parts["docProps/core.xml"])
+            metadata = pdf.metadata
+            metadata["keywords"] = properties.findtext("{http://schemas.openxmlformats.org/package/2006/metadata/core-properties}keywords")
+            pdf.set_metadata(metadata)
             pdf.embfile_add(COMP,(out/COMP).read_bytes(),filename=COMP,ufilename=COMP,desc="Evidence, editable vector diagrams and research reproduction code.")
             pdf.save(out/(STEM+".pdf"),garbage=4,deflate=True)

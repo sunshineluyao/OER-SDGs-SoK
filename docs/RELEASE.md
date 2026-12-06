@@ -1,10 +1,11 @@
-# Open education across disciplines and borders · reader edition 1.3.0
+# Open education across disciplines and borders · reader edition 1.3.1
 
-This edition follows how an open resource moves from an institution that publishes it to a community that decides what to teach. The three parts connect historical change, multimedia production and the questions about learning, local control and upkeep that remain open in the age of generative AI.
+The report follows how open educational resources evolved, how teams in different fields and legal settings share multimedia lessons, and which questions about learning and stewardship remain open in the age of generative artificial intelligence.
 
-- Read the Word or PDF report. Appendix H explains 42 terms in six categories. Every row gives a definition, its use in the study and the relevant source.
-- Inspect the citation audit. It links each of 194 references to its appearances in the report, records independent checks of central claims and discloses access limits and two conflicting IGHE identifiers.
-- Rebuild the eight result tables, nine figures and 21 report tables. The Space presents the same cases, research questions, evidence limits and glossary.
-- Inspect a film chapter or a geographic example in the Atlas, or download the upload-ready Space. The original reproduction code uses the MIT License. The publication, data and other components have their own terms.
+The report now flows continuously through the main text, tables, appendices and references. The cover gives Luyao Zhang’s institutional email. The executive summary closes with links to the research repository and interactive Atlas, followed by five keywords. A separate two-page PDF includes the executive summary and graphical abstract. Its citation numbers open the sources directly. A standalone glossary explains 42 terms in six categories.
 
-[Reader guide and reproduction commands](https://github.com/sunshineluyao/OER-SDGs-SoK/tree/v1.3.0) · [Public OER Atlas](https://huggingface.co/spaces/zlysunshine/oer-sdgs-sok)
+The layout follows the continuous section flow in [Tong Zhang’s published IGHE report](https://newstatic.dukekunshan.edu.cn/ighe/2026/08/25174539/IGHE-Report_Metacognition-in-HE_Tong.pdf).
+
+The editorial revision clarifies the difference between publishing a lesson, granting permission to adapt it and demonstrating that students learned from it. The full reproduction command regenerates the report, both reading copies and the research exhibits from the versioned sources.
+
+[Reader guide and reproduction instructions](https://github.com/sunshineluyao/OER-SDGs-SoK/tree/v1.3.1) · [Public OER Atlas](https://huggingface.co/spaces/zlysunshine/oer-sdgs-sok)
