@@ -11,11 +11,14 @@ short_description: Explore OER media, permissions and cross-border reuse in 3D.
 
 # OER Atlas
 
-This interactive companion to Luyao Zhang’s IGHE research report lets educators inspect a lesson by component, discipline and legal setting. Select any of 12 media types to see a source-linked venue practice. The three research questions, six future studies and IGHE contribution map use the same evidence registers as the report. Use the Research film tab for the 30-second animation, captions and transcript.
+A lesson can combine a text, a dataset and a program whose terms differ. This companion to Luyao Zhang’s IGHE report lets readers choose one component and examine the decisions involved in translating, teaching or sharing it in another setting.
 
-Use a pointer or the arrow keys to rotate the model. Click an orbit node or use the labeled selectors. Home resets the camera. Reduced-motion preferences pause the initial rotation.
+- **Explore permissions.** Select a media type, discipline and legal setting. The source links show where each decision comes from. The venue example identifies one practice a teaching team could adopt.
+- **Follow the research.** Open the three research questions to compare each method and finding, then inspect the six proposed studies. The IGHE map links six lab reports to observations a future study could collect.
+- **Watch the film.** The 30-second film has English captions and a transcript.
+- **Rotate the model.** Drag or press an arrow key. Press Home to reset the view. The labeled selectors provide access to the same evidence. Reduced-motion preferences pause automatic rotation.
 
-The reproduction code is under MIT. Scholarship, public records, icons and source holdings retain their stated terms. See [credits](CREDITS.md). Local data, icons and video ship with the Space. [Research code and deployment guide](https://github.com/sunshineluyao/OER-SDGs-SoK)
+Original application code uses the MIT license. Each component has its own rights record. [Credits and notices](CREDITS.md) · [GitHub reproduction repository](https://github.com/sunshineluyao/OER-SDGs-SoK) · [Citation audit](data/citation-audit.csv)
 
 ## Standards used
 
@@ -23,4 +26,4 @@ The report draws on [UNESCO-UNEVOC](https://connect.unevoc.unesco.org/home/Open+
 
 ## Local preview
 
-Extract the package and run `python -m http.server 8000` from the folder containing index.html. Open http://localhost:8000.
+Extract the package and run `python -m http.server 8000` from the folder containing `index.html`. Open http://localhost:8000.

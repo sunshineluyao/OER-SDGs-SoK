@@ -184,5 +184,113 @@
     "asset": "earth-asia",
     "encoding": "Editable vector contours",
     "component": "earth-asia"
+  },
+  {
+    "figure": "Graphical-abstract",
+    "asset": "books",
+    "transform": "translate(42 423) scale(0.53 0.53)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Graphical-abstract",
+    "asset": "key",
+    "transform": "translate(42 533) scale(0.53 0.53)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Graphical-abstract",
+    "asset": "magnifying-glass-tilted-left",
+    "transform": "translate(42 643) scale(0.53 0.53)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Graphical-abstract",
+    "asset": "microscope",
+    "transform": "translate(29 910) scale(0.51 0.51)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Graphical-abstract",
+    "asset": "classical-building",
+    "transform": "translate(314 910) scale(0.51 0.51)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Graphical-abstract",
+    "asset": "graduation-cap",
+    "transform": "translate(599 910) scale(0.51 0.51)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-3",
+    "asset": "bullseye",
+    "transform": "translate(94 203) scale(0.42 0.42)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-3",
+    "asset": "key",
+    "transform": "translate(94 281) scale(0.42 0.42)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-3",
+    "asset": "artist-palette",
+    "transform": "translate(94 359) scale(0.42 0.42)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-3",
+    "asset": "package",
+    "transform": "translate(94 437) scale(0.42 0.42)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-3",
+    "asset": "magnifying-glass-tilted-left",
+    "transform": "translate(94 515) scale(0.42 0.42)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-3",
+    "asset": "file-cabinet",
+    "transform": "translate(94 593) scale(0.42 0.42)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-3",
+    "asset": "open-book",
+    "transform": "translate(94 671) scale(0.42 0.42)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-3",
+    "asset": "hammer-and-wrench",
+    "transform": "translate(94 749) scale(0.42 0.42)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-G1",
+    "asset": "world-map",
+    "transform": "translate(41 175) scale(0.49 0.49)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-G1",
+    "asset": "clipboard",
+    "transform": "translate(41 318) scale(0.49 0.49)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-G1",
+    "asset": "artist-palette",
+    "transform": "translate(41 461) scale(0.49 0.49)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
+  },
+  {
+    "figure": "Figure-G1",
+    "asset": "microscope",
+    "transform": "translate(41 604) scale(0.49 0.49)",
+    "encoding": "Individually editable palette-matched path layers with offset depth; see native drawing."
   }
 ]

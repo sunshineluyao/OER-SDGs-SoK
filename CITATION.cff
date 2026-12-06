@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the report and identify the code version used to reproduce it."
 type: software
 title: "The Open Educational Resources Ecosystem for the Sustainable Development Goals: Reproduction Code and Evidence Registers"
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-06
 license: MIT
 authors:

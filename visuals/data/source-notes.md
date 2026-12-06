@@ -14,3 +14,5 @@ The figure-generating code uses Python, Pillow and the standard library. The opt
 The third-party icon renders in the separate source archive are from Vijay Verma’s 3dicons V1. The figures contain the projected contours in seven palette tones. The SVG icons contain vector paths. In diagrams.net each icon is a group of editable tone shapes. Source links, original hashes and the CC0 dedication accompany the assets.
 
 Graphical abstract: question-method-result synthesis. Figure 2a: documented media, disciplinary and legal axes in Tables 3b–3d. Figures G1 and G2: documented institutional catalogue links and the IGHE–Crossref title audit. Font Awesome Free 6.7.2 is credited in the figure, the component ledger and the original SVGs.
+
+The graphical abstract, Figure 3 and Figure G1 adapt 14 original Microsoft Fluent Emoji SVGs. The complete MIT notice, per-file links, original and derived hashes, and transformations are in the asset register and licenses directory. The illustrations identify roles and decisions. Quantitative values are encoded with text, points, lines or table entries.

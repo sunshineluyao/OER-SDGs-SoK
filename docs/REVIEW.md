@@ -30,3 +30,7 @@ The NeurIPS handbook encourages long-term dataset preservation, a persistent ide
 The new curated evidence registers have no assigned archive DOI. The archived Software Carpentry source has its own DOI, as do the six IGHE lab works. They identify those source works. A future deposit of this edition’s registers with an institutional archive or general-purpose research repository would provide a citable preservation record for this edition. GitHub and the packaged Space currently provide distribution.
 
 [Review workflow](https://github.com/NeoVand/nature-review-skill/blob/main/README.md) · [2026 handbook, Code and Data Submission and Data Guidelines](https://neurips.cc/Conferences/2026/MainTrackHandbook) · [NeurIPS checklist](https://neurips.cc/public/guides/PaperChecklist) · [Code submission guide](https://neurips.cc/public/guides/CodeSubmissionPolicy) · [Dataset metadata](https://schema.org/Dataset) · [Scientific Data repository guidance](https://www.nature.com/sdata/policies/repositories).
+
+## Final publication copyedit
+
+The argument now follows the documented lesson from release to adaptation and distinguishes that public handoff from a measured student outcome. The eight production steps use bold, short run-in titles with regular-weight explanations and citations. New editable illustrations identify research questions, practical users and production roles. The citation check covers each numbered reference and its uses in the narrative and tables. [Audit and corrections](CITATION-AUDIT.md) · [Text changes](copyedit-changes.csv)

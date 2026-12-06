@@ -19,9 +19,9 @@
   },
   {
     "page": "Figure-3",
-    "labels": 47,
-    "paths": 37,
-    "modelCells": 105
+    "labels": 49,
+    "paths": 117,
+    "modelCells": 195
   },
   {
     "page": "Figure-4",
@@ -37,9 +37,9 @@
   },
   {
     "page": "Figure-G1",
-    "labels": 30,
-    "paths": 8,
-    "modelCells": 52
+    "labels": 32,
+    "paths": 54,
+    "modelCells": 104
   },
   {
     "page": "Figure-G2",
@@ -49,9 +49,9 @@
   },
   {
     "page": "Graphical-abstract",
-    "labels": 45,
-    "paths": 13,
-    "modelCells": 75
+    "labels": 46,
+    "paths": 67,
+    "modelCells": 136
   },
   {
     "page": "Table-1",

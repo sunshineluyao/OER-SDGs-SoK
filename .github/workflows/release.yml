@@ -25,8 +25,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v1.0.0 >/dev/null 2>&1; then
-            echo "The immutable v1.0.0 edition is already available."
+          if gh release view v1.1.0 >/dev/null 2>&1; then
+            echo "The immutable v1.1.0 edition is already available."
           else
-            gh release create v1.0.0 --target "$GITHUB_SHA" --title "OER for the SDGs · research reproduction edition 1.0.0" --notes-file docs/RELEASE.md build/IGHE-OER-Hugging-Face-Space.zip release-assets/*.zip release-assets/*.pdf space/media/oer-film.mp4 docs/published-visuals.drawio
+            gh release create v1.1.0 --target "$GITHUB_SHA" --title "OER for the SDGs · research reproduction edition 1.1.0" --notes-file docs/RELEASE.md build/IGHE-OER-Hugging-Face-Space.zip release-assets/*.zip release-assets/*.pdf space/media/oer-film.mp4 docs/published-visuals.drawio
           fi

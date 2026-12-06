@@ -1,5 +1,6 @@
 """Layouts and data bindings for the report figures."""
 from scene import *
+from fluent import miniature
 import csv
 D=HERE/'data'
 def read(name):
@@ -79,7 +80,8 @@ def fig3():
         s.line([(87,y+76),(876,y+76)],RULE,.9)
         if i<7:s.line([(63,cy+15),(63,cy+62)],BLUE,2.3,arrow=True,key='Next stage')
         s.oval(63,cy,14,BLUE if i==2 else SURFACE,BLUE,2);s.text(63,cy+6,r['stage'],17,True,WHITE if i==2 else INK,'middle')
-        for j,(k,x,lim) in enumerate([('activity',96,238),('handoff',366,245),('responsible_people',636,235)]):
+        miniature(s,['bullseye','key','artist-palette','package','magnifying-glass-tilted-left','file-cabinet','open-book','hammer-and-wrench'][i],94,cy-21,42,[BLUE,DARK_TEAL,PURPLE][i%3])
+        for j,(k,x,lim) in enumerate([('activity',148,200),('handoff',366,245),('responsible_people',636,235)]):
             b=j==0;ls=wrap(r[k],lim,18,b);s.lines(x,cy+6-(len(ls)-1)*11,ls,18,b,INK,22)
     stage=lambda n:224+(n-1)*78
     for idx,via,offset in [(5,23,-5),(7,11,5)]:

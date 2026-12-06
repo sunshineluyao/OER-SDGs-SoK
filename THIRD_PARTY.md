@@ -16,3 +16,7 @@ The root MIT license covers original reproduction, visualization and explorer co
 Consult the applicable repository, agreement, version and intended act when preparing a translation, dataset deployment or public adaptation. The upstream software, scholarly works and incorporated data remain subject to component-specific terms.
 
 [3dicons](https://github.com/realvjy/3dicons) · [Font Awesome](https://fontawesome.com/license/free) · [Creative Commons attribution](https://creativecommons.org/licenses/by/4.0/) · [Gapminder](https://www.gapminder.org/data/) · [Software Carpentry archive](https://doi.org/10.5281/zenodo.7886941) · [Remotion terms](https://www.remotion.dev/docs/license).
+
+## Microsoft Fluent Emoji
+
+Fourteen Microsoft Fluent Emoji illustrations provide the history, permissions, evidence and audience symbols in the graphical abstract, the eight production stages in Figure 3 and the four IGHE source groups in Figure G1. The original flat SVG paths were recolored, given offset depth and converted to editable layers. The per-file register identifies each upstream file and its hashes. The project includes Microsoft’s MIT copyright and permission notice. [Upstream artwork](https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc) · [MIT notice](credits/Fluent-Emoji-MIT.txt)

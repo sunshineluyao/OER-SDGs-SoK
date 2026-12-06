@@ -1,5 +1,6 @@
 """The graphical abstract, component rights guide, and two institutional contribution maps."""
 from scene import *
+from fluent import miniature
 def fa(s,slug,x,y,size,color):
     rings=json.loads((HERE/'icon-vectors'/(slug+'.json')).read_text())
     group=el(s.svg,'g',**{'aria-label':slug,'data-asset':'fa-'+slug})
@@ -17,21 +18,22 @@ def hero():
     s.text(28,281,'How can institutions sustain multimedia OER reuse',27,True)
     s.text(28,315,'across disciplines and borders as generative AI changes production?',23,True)
     s.line([(28,345),(871,345)],RULE)
-    s.text(41,378,'Research question',19,True);s.text(313,378,'Method',19,True);s.text(546,378,'Finding and next decision',19,True)
+    s.text(41,378,'Research question',19,True);s.text(321,378,'Method',19,True);s.text(551,378,'Finding and next decision',19,True)
     cols=[BLUE,DARK_TEAL,PURPLE]
     items=[(['How did the conditions','for reuse change?'],['Four historical periods','Institutional records'],['Policy and practice widened the','range of resources that travel.','Examine their components.']),
-      (['Which permissions and','handoffs vary?'],['Framework synthesis','Rights comparison'],['Eight handoffs. A taxonomy of','12 media types, 4 disciplines','and 4 legal settings.']),
-      (['What is still untested','when a lesson travels?'],['Evidence-and-gap map','18 selected works'],['Learning has 3 direct syntheses.','All 6 task-performance sources','are adjacent. Design field tests.'])]
+      (['Which permissions','and handoffs vary?'],['Framework synthesis','Rights comparison'],['Eight handoffs. A taxonomy of','12 media types, 4 disciplines','and 4 legal settings.']),
+      (['What remains untested','when a lesson travels?'],['Evidence-and-gap map','18 selected works'],['Learning has 3 direct syntheses.','All 6 task-performance sources','are adjacent. Design field tests.'])]
     for i,((a,b,c),col) in enumerate(zip(items,cols)):
         y=399+i*110;s.rect(28,y,844,98,LIGHT if i%2==0 else WHITE);s.rect(28,y,5,98,col)
-        s.text(44,y+22,'RQ'+str(i+1),15.5,True,col);s.lines(44,y+49,a,18,True,step=21);s.lines(313,y+42,b,18,step=22);s.lines(546,y+30,c,17.7,step=22)
+        miniature(s,['books','key','magnifying-glass-tilted-left'][i],42,y+24,53,col)
+        s.text(108,y+22,'RQ'+str(i+1),15.5,True,col);s.lines(108,y+49,a,17.4,True,step=21);s.lines(321,y+42,b,17.4,step=22);s.lines(551,y+30,c,17.5,step=22)
         if i<2:s.line([(541,y+90),(541,y+107)],col,2,arrow=True)
     s.line([(28,735),(872,735)],RULE)
     s.text(29,774,'Intellectual contribution',23,True)
     s.lines(29,804,['Trace a reuse decision from historical precedent through component permissions','to an educational claim that can be tested.'],18.8,step=23)
     s.text(29,875,'Practical uses',23,True)
     for i,(lab,val,col) in enumerate([('Scholars','Design comparative studies',BLUE),('Policy teams','Set partnership criteria',DARK_TEAL),('Practitioners','Hand over a usable lesson',PURPLE)]):
-        x=29+i*285;s.rect(x,893,265,3,col);s.text(x,925,lab,18,True,col);s.text(x,949,val,17.2)
+        x=29+i*285;s.rect(x,893,265,3,col);miniature(s,['microscope','classical-building','graduation-cap'][i],x,910,51,col);s.text(x+59,924,lab,18,True,col);s.lines(x+59,948,wrap(val,200,16.8),16.8,step=19)
     return s
 def taxonomy():
     s=Scene('Figure-2a',900,777,'What changes the permissions for reuse?','Twelve media types, four disciplinary contexts and four jurisdictions form independent axes. For each component identify the action and decision holder.')
@@ -56,7 +58,8 @@ def ecosystem():
         ('Six pedagogical research reports','Pace, feedback, assessment and learning design','RQ3 · Specify what a new class could demonstrate.','Link a local evaluation to a documented decision.',BLUE)]
     for i,(a,b,c,d,col) in enumerate(items):
         y=148+i*143;s.rect(28,y,844,121,LIGHT if i%2==0 else WHITE);s.rect(28,y,4,121,col)
-        s.lines(43,y+35,wrap(a,360,20,True),20,True,col,22);s.lines(43,y+83,wrap(b,350,16.8),16.8,False,MUTE,20)
+        miniature(s,['world-map','clipboard','artist-palette','microscope'][i],41,y+27,49,col)
+        s.lines(102,y+35,wrap(a,297,19,True),19,True,col,21);s.lines(102,y+80,wrap(b,297,16.3),16.3,False,MUTE,19)
         s.line([(406,y+56),(445,y+56)],col,2,arrow=True)
         s.lines(465,y+31,wrap(c,383,19,True),19,True,INK,22);s.lines(465,y+81,wrap(d,380,17),17,False,MUTE,20)
     s.text(29,753,'A connection identifies a design rationale. Its educational effects require an evaluation.',17.4,False,MUTE)
