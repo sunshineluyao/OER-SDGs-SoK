@@ -2323,5 +2323,70 @@
     "interpretation_limit": "Informs the proposed design.",
     "accessed": "2026-12-06",
     "number": 178
+  },
+  {
+    "key": "NOBEL25",
+    "author": "Royal Swedish Academy of Sciences",
+    "year": "2025",
+    "title": "The Prize in Economic Sciences 2025",
+    "venue": "Press release, 13 October",
+    "url": "https://www.nobelprize.org/uploads/2025/10/press-economicsciencesprize2025.pdf",
+    "kind": "Award citation",
+    "locator": "Page 1 identifies the joint half awarded to Aghion and Howitt for the theory of sustained growth through creative destruction.",
+    "interpretation_limit": "The award concerns economic growth. Its application to teaching is the author’s interpretation.",
+    "accessed": "2026-12-06",
+    "number": 179
+  },
+  {
+    "key": "TURING16",
+    "author": "Association for Computing Machinery",
+    "year": "2017",
+    "title": "Inventor of World Wide Web Receives ACM A.M. Turing Award",
+    "venue": "ACM announcement of the 2016 award, 4 April",
+    "url": "https://awards.acm.org/binaries/content/assets/press-releases/2017/april/turing-award-2016.pdf",
+    "kind": "Award citation",
+    "locator": "Opening paragraphs distinguish the 2016 award from its announcement in 2017 and identify the Web invention.",
+    "interpretation_limit": "The award concerns the World Wide Web, a service built on the internet.",
+    "accessed": "2026-12-06",
+    "number": 180
+  },
+  {
+    "key": "CERN93",
+    "author": "CERN",
+    "year": "n.d.",
+    "title": "Licensing the Web",
+    "venue": "CERN history of the World Wide Web",
+    "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/",
+    "kind": "Institutional history",
+    "locator": "The passage dated 30 April 1993 identifies the line-mode client, server and common-code library.",
+    "interpretation_limit": "This is historical context before the coded OER chronology of 1999–2025.",
+    "accessed": "2026-12-06",
+    "number": 181
+  },
+  {
+    "key": "ANA215",
+    "author": "Confucius (trans. James Legge)",
+    "year": "n.d.",
+    "title": "Confucian Analects, Book II, chapter XV",
+    "venue": "The Chinese Classics, vol. 1, Wikisource transcription",
+    "url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/II",
+    "kind": "Primary philosophical text",
+    "locator": "Book II, chapter XV, first clause on learning and thought in the Legge translation.",
+    "interpretation_limit": "A philosophical point of departure, outside the educational evidence map.",
+    "accessed": "2026-12-06",
+    "number": 182
+  },
+  {
+    "key": "DEW16",
+    "author": "Dewey, J.",
+    "year": "1916",
+    "title": "Democracy and Education",
+    "venue": "Chapter XI, Experience and Thinking, section 1, The Nature of Experience",
+    "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+    "kind": "Primary philosophical text",
+    "locator": "Chapter XI contains the sentence beginning “An ounce of experience”.",
+    "interpretation_limit": "A rationale for connecting action and reflection, outside the educational evidence map.",
+    "accessed": "2026-12-06",
+    "number": 183
   }
 ]

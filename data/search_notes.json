@@ -81,5 +81,16 @@
     "scope": "Twelve media types, four disciplines and four legal settings. Cross-disciplinary examples are purposive transfer candidates. Venue location does not measure comparative national maturity.",
     "doi_reconciliation": "Six IGHE publisher records and Crossref registrations compared by title, author, URL and identifier; two title/author divergences.",
     "references_used": "UNESCO-UNEVOC, Choose a License, Montreal Data License, and asset-specific official terms; NeoVand author-side review and NeurIPS 2026 release guidance."
+  },
+  "interpretive_context_update": {
+    "date": "2026-12-06",
+    "new_reference_keys": [
+      "NOBEL25",
+      "TURING16",
+      "CERN93",
+      "ANA215",
+      "DEW16"
+    ],
+    "purpose": "Verify the historical contributions of Aghion, Howitt and Berners-Lee and the passages by Confucius and Dewey. These contextual sources are separate from the 18-work education evidence map and the 1999–2025 period counts."
   }
 }

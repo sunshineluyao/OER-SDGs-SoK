@@ -15,6 +15,6 @@ const composition=await selectComposition({serveUrl:uri,id:'OERAtlas',...chrome}
 const silent=output+'.silent.mp4',sound=output+'.wav';
 await renderMedia({composition,serveUrl:uri,codec:'h264',outputLocation:silent,concurrency:Number(process.env.OER_RENDER_WORKERS??3),crf:23,pixelFormat:'yuv420p',...chrome});
 execFileSync(process.env.OER_PYTHON||'python3',[path.join(dir,'score.py'),sound]);
-execFileSync('ffmpeg',['-hide_banner','-loglevel','error','-y','-i',silent,'-i',sound,'-map','0:v','-map','1:a','-t','30','-c:v','copy','-c:a','aac','-b:a','104k','-movflags','+faststart',output]);
+execFileSync('ffmpeg',['-hide_banner','-loglevel','error','-y','-i',silent,'-i',sound,'-i',path.join(dir,'narration.wav'),'-filter_complex','[1:a]volume=0.37[bed];[2:a]volume=0.92[voice];[bed][voice]amix=inputs=2:normalize=0,alimiter=limit=0.94[mix]','-map','0:v','-map','[mix]','-t','30','-c:v','copy','-c:a','aac','-b:a','104k','-movflags','+faststart',output]);
 rmSync(silent);rmSync(sound);
 console.log(output);

@@ -36,3 +36,7 @@ hf upload YOUR_ACCOUNT/YOUR_SPACE . . --repo-type space
 Run `python -m http.server 8000` inside the extracted folder and open http://localhost:8000. A white page generally means the HTML or JavaScript path is missing. If the app shows a Gradio build prompt, replace the root README with the packaged file and check that its YAML says `sdk: static` and `app_file: index.html`. If the film cannot play, verify that media/oer-film.mp4, media/film-poster.jpg and media/oer-film.vtt appear under the same names in Files.
 
 [Static HTML Spaces](https://huggingface.co/docs/hub/spaces-sdks-static) · [Space configuration reference](https://huggingface.co/docs/hub/spaces-config-reference) · [Upload files](https://huggingface.co/docs/hub/upload).
+
+### Check the story, map and film
+
+Open the graphical abstract and select **History**, **Permissions** and **Learning** to trace the three questions. In **World map**, choose **Datasets and databases** and **Asia**. The marker and accessible place list both lead to ScienceDB. The city locates a documented example and the source link explains the practice. Select **Software and notebooks** to see NeurIPS among the international venues. In **Research film**, select a chapter, turn on English captions and confirm that the complete film lasts 30 seconds. The bundled outline and place list remain available when street tiles cannot load.

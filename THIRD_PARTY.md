@@ -20,3 +20,5 @@ Consult the applicable repository, agreement, version and intended act when prep
 ## Microsoft Fluent Emoji
 
 Fourteen Microsoft Fluent Emoji illustrations provide the history, permissions, evidence and audience symbols in the graphical abstract, the eight production stages in Figure 3 and the four IGHE source groups in Figure G1. The original flat SVG paths were recolored, given offset depth and converted to editable layers. The per-file register identifies each upstream file and its hashes. The project includes Microsoft’s MIT copyright and permission notice. [Upstream artwork](https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc) · [MIT notice](credits/Fluent-Emoji-MIT.txt)
+
+The live map credits OpenStreetMap contributors, GeoNames city coordinates (CC BY 4.0), Natural Earth land outlines (public domain) and Leaflet 1.9.4 (BSD 2-Clause). The research-film narration uses a stock synthetic voice from the public-domain LJSpeech model and recordings. The notices link each component to its terms. [Space credits](space/CREDITS.md) · [Film sources and reproduction](film/README.md)

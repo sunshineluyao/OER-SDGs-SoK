@@ -490,6 +490,9 @@
     "editorial/copyedit-changes.csv": "root/docs/copyedit-changes.csv",
     "provenance/Fluent-Emoji-MIT.txt": "root/credits/Fluent-Emoji-MIT.txt",
     "code/check_citations.py": "root/scripts/check_citations.py",
-    "data/citation-observations.json": "root/data/citation-observations.json"
+    "data/citation-observations.json": "root/data/citation-observations.json",
+    "data/atlas-locations.json": "root/data/atlas-locations.json",
+    "data/map-basemap.json": "root/data/map-basemap.json",
+    "scripts/check_map.py": "root/scripts/check_map.py"
   }
 }

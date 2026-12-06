@@ -1,0 +1,139 @@
+{
+  "places": [
+    {
+      "name": "BCcampus",
+      "city": "Victoria",
+      "country": "Canada",
+      "region": "North America",
+      "lat": 48.44,
+      "lon": -123.35,
+      "media": "Books and chapters",
+      "discipline": "Social sciences and education",
+      "practice_url": "https://opentextbc.ca/accessibilitytoolkit/",
+      "location_url": "https://bccampus.ca/contact/",
+      "coordinate_url": "https://www.geonames.org/6174041/",
+      "geonames_updated": "2026-04-13"
+    },
+    {
+      "name": "SciELO Brazil",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "region": "South America",
+      "lat": -23.55,
+      "lon": -46.64,
+      "media": "Journal articles",
+      "discipline": "Social sciences and education",
+      "practice_url": "https://www.scielo.br/media/files/20240900-Criteria-SciELO-Brazil-en.pdf",
+      "location_url": "https://www.scielo.org/pt-br/sobre-o-scielo/contato/",
+      "coordinate_url": "https://www.geonames.org/3448439/",
+      "geonames_updated": "2026-04-13"
+    },
+    {
+      "name": "ScienceDB",
+      "city": "Beijing",
+      "country": "China",
+      "region": "Asia",
+      "lat": 39.91,
+      "lon": 116.4,
+      "media": "Datasets and databases",
+      "discipline": "Natural and health sciences",
+      "practice_url": "https://www.scidb.cn/en",
+      "location_url": "https://cnic.cas.cn/",
+      "coordinate_url": "https://www.geonames.org/1816670/",
+      "geonames_updated": "2025-12-15"
+    },
+    {
+      "name": "Europeana Foundation",
+      "city": "The Hague",
+      "country": "Netherlands",
+      "region": "Europe",
+      "lat": 52.08,
+      "lon": 4.3,
+      "media": "Images and diagrams",
+      "discipline": "Arts and humanities",
+      "practice_url": "https://pro.europeana.eu/index.php/page/available-rights-statements",
+      "location_url": "https://www.europeana.eu/en/contact-us",
+      "coordinate_url": "https://www.geonames.org/2747373/",
+      "geonames_updated": "2017-10-24"
+    },
+    {
+      "name": "Spoken Tutorial, IIT Bombay",
+      "city": "Mumbai",
+      "country": "India",
+      "region": "Asia",
+      "lat": 19.07,
+      "lon": 72.88,
+      "media": "Video and animation",
+      "discipline": "Computing and engineering",
+      "practice_url": "https://www.it.iitb.ac.in/nmeict/pdfs/brouchure_5000031.pdf",
+      "location_url": "https://www.iitb.ac.in/contact",
+      "coordinate_url": "https://www.geonames.org/1275339/",
+      "geonames_updated": "2024-09-05"
+    },
+    {
+      "name": "OpenLearn, The Open University",
+      "city": "Milton Keynes",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "lat": 52.04,
+      "lon": -0.76,
+      "media": "Video and animation",
+      "discipline": "Social sciences and education",
+      "practice_url": "https://about.open.ac.uk/strategy-and-policies/policies-and-statements/copyright-openlearn",
+      "location_url": "https://www.open.ac.uk/contact",
+      "coordinate_url": "https://www.geonames.org/2642465/",
+      "geonames_updated": "2023-12-06"
+    },
+    {
+      "name": "PhET Interactive Simulations",
+      "city": "Boulder",
+      "country": "United States",
+      "region": "North America",
+      "lat": 40.01,
+      "lon": -105.27,
+      "media": "Interactive demos",
+      "discipline": "Natural and health sciences",
+      "practice_url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/1.2.3/circuit-construction-kit-dc_a11y_view.html",
+      "location_url": "https://phet.colorado.edu/en/about/contact",
+      "coordinate_url": "https://www.geonames.org/5574991/",
+      "geonames_updated": "2025-06-26"
+    },
+    {
+      "name": "MIT News",
+      "city": "Cambridge",
+      "country": "United States",
+      "region": "North America",
+      "lat": 42.38,
+      "lon": -71.11,
+      "media": "Public-facing articles",
+      "discipline": "Social sciences and education",
+      "practice_url": "https://news.mit.edu/terms-of-use",
+      "location_url": "https://news.mit.edu/contact",
+      "coordinate_url": "https://www.geonames.org/4931972/",
+      "geonames_updated": "2019-09-05"
+    }
+  ],
+  "unlocated": [
+    {
+      "media": "Conference papers",
+      "discipline": "Computing and engineering"
+    },
+    {
+      "media": "Software and notebooks",
+      "discipline": "Computing and engineering"
+    },
+    {
+      "media": "AI models and weights",
+      "discipline": "Computing and engineering"
+    },
+    {
+      "media": "Audio and interviews",
+      "discipline": "Arts and humanities"
+    },
+    {
+      "media": "Newsletters",
+      "discipline": "Arts and humanities"
+    }
+  ],
+  "coordinate_basis": "City reference coordinates rounded to two decimals. Regional examples and discipline assignments describe this selection; they do not measure uptake or determine applicable law."
+}
