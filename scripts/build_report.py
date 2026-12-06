@@ -30,7 +30,7 @@ def update_cell(cell,value):
             run(para,"]")
 
 def add_graphical_abstract_links(pdf, figure_path):
-    """Preserve the seven SVG method citations when Writer exports the vector illustration."""
+    """Preserve the SVG method citations when Writer exports the vector illustration."""
     sources = E.parse(str(figure_path)).xpath("//*[local-name()='a' and @data-method-ref]")
     if not sources:
         return

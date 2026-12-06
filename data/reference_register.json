@@ -96,6 +96,18 @@
     "accessed": "2026-11-06"
   },
   {
+    "key": "BAR25",
+    "author": "Bartels, N., Koch, M., Heß, A., & Gordijn, J.",
+    "year": "2025",
+    "title": "Development and evaluation of a taxonomy for platform revenue models",
+    "venue": "Electronic Markets, 35, 88",
+    "url": "https://doi.org/10.1007/s12525-025-00841-4",
+    "kind": "Methodological research",
+    "locator": "Methods and evaluation illustrate how a classification can be tested on an actual task.",
+    "interpretation_limit": "The cited experiment tested a platform classification. Its findings about usability apply to that classification.",
+    "accessed": "2026-12-06"
+  },
+  {
     "key": "BC02",
     "author": "Barnett, S. M., and Ceci, S. J.",
     "year": "2002",
@@ -132,6 +144,18 @@
     "accessed": "2026-12-06"
   },
   {
+    "key": "BO24",
+    "author": "Booth, A., Sommer, I., Noyes, J., Houghton, C., & Campbell, F.",
+    "year": "2024",
+    "title": "Rapid reviews methods series: guidance on rapid qualitative evidence synthesis",
+    "venue": "BMJ Evidence-Based Medicine, 29(3), 194–200",
+    "url": "https://doi.org/10.1136/bmjebm-2023-112620",
+    "kind": "Methodological research",
+    "locator": "Section on synthesis and Table 2 discuss matching evidence to an existing framework.",
+    "interpretation_limit": "Supports the chosen framework comparison. This report used a targeted selection of public records.",
+    "accessed": "2026-12-06"
+  },
+  {
     "key": "CA13",
     "author": "Carroll, C., Booth, A., Leaviss, J., and Rick, J.",
     "year": "2013",
@@ -142,6 +166,18 @@
     "locator": "A priori framework and inductive additions",
     "interpretation_limit": "Adapted from evidence-synthesis practice; not a claim of a completed qualitative systematic review.",
     "accessed": "2026-11-06"
+  },
+  {
+    "key": "CAM25M",
+    "author": "Campbell, F., Sutton, A., Pollock, D., Garritty, C., Tricco, A. C., Schmidt, L., & Khalil, H.",
+    "year": "2025",
+    "title": "Rapid reviews methods series: guidance on rapid scoping, mapping and evidence and gap map (‘Big Picture Reviews’)",
+    "venue": "BMJ Evidence-Based Medicine, 30(4), 268–277",
+    "url": "https://doi.org/10.1136/bmjebm-2023-112389",
+    "kind": "Methodological research",
+    "locator": "Methods and discussion explain what a descriptive map can show and which review shortcuts must be reported.",
+    "interpretation_limit": "Helps readers interpret gaps in a targeted sample. It does not establish completeness.",
+    "accessed": "2026-12-06"
   },
   {
     "key": "CARE",
@@ -685,6 +721,18 @@
     "accessed": "2026-11-06"
   },
   {
+    "key": "HEL23",
+    "author": "Heller, M.",
+    "year": "2023",
+    "title": "Rethinking Historical Methods in Organization Studies: Organizational Source Criticism",
+    "venue": "Organization Studies, 44(6), 987–1002",
+    "url": "https://doi.org/10.1177/01708406231156978",
+    "kind": "Methodological research",
+    "locator": "Source criticism distinguishes the purpose, context and evidentiary value of institutional records.",
+    "interpretation_limit": "Supports reading policy commitments and records of action differently.",
+    "accessed": "2026-12-06"
+  },
+  {
     "key": "HF",
     "author": "Hugging Face",
     "year": "n.d.",
@@ -742,6 +790,18 @@
     "kind": "method",
     "locator": "Ingredients-based costing of educational interventions.",
     "interpretation_limit": "Method for a future study of OER production and maintenance costs.",
+    "accessed": "2026-12-06"
+  },
+  {
+    "key": "HU24",
+    "author": "Husa, J.",
+    "year": "2024",
+    "title": "Traditional Methods",
+    "venue": "In M. Siems & P. J. Yap (Eds.), The Cambridge Handbook of Comparative Law, pp. 15–31",
+    "url": "https://doi.org/10.1017/9781108914741.004",
+    "kind": "Methods handbook chapter",
+    "locator": "Chapter 2 examines functional comparison and its assumptions about comparable problems.",
+    "interpretation_limit": "Provides a method of comparing the same use in context. The applicable legal rule comes from the local source.",
     "accessed": "2026-12-06"
   },
   {
@@ -1019,6 +1079,18 @@
     "accessed": "2026-11-06"
   },
   {
+    "key": "KHA25",
+    "author": "Khalil, H., Welch, V., Grainger, M., & Campbell, F.",
+    "year": "2025",
+    "title": "Methodology for mapping reviews, evidence maps, and gap maps",
+    "venue": "Research Synthesis Methods, 16(5), 786–796",
+    "url": "https://doi.org/10.1017/rsm.2025.25",
+    "kind": "Methodological research",
+    "locator": "Mapping frameworks, coding, presentation and interpretation of study distributions.",
+    "interpretation_limit": "Supports descriptive mapping of the selected literature. Counts do not estimate effects on learners.",
+    "accessed": "2026-12-06"
+  },
+  {
     "key": "KOL",
     "author": "Learning Equality",
     "year": "n.d.",
@@ -1029,6 +1101,18 @@
     "locator": "Offline-first learning platform and content channels",
     "interpretation_limit": "Software capability and content licenses differ; deployment conditions affect access.",
     "accessed": "2026-11-06"
+  },
+  {
+    "key": "KOZ26",
+    "author": "Kozakiewicz, T., Wong, R., Ghouze, Z., Bond, M., & Campbell, F.",
+    "year": "2026",
+    "title": "Living evidence and gap maps: a scoping review of automation and living mode parameters reported in 44 digital interfaces and their documentation",
+    "venue": "Journal of Clinical Epidemiology, 194, 112211",
+    "url": "https://doi.org/10.1016/j.jclinepi.2026.112211",
+    "kind": "Methodological research",
+    "locator": "Study of 44 digital map interfaces and their documentation examines update schedules, status and automation.",
+    "interpretation_limit": "Informs disclosure of update status. The education map contains 18 selected works and changes only when its source data are revised.",
+    "accessed": "2026-12-06"
   },
   {
     "key": "LAI",
@@ -1545,6 +1629,18 @@
     "locator": "Search reporting requirements",
     "interpretation_limit": "No formal database exports or screening totals are invented here.",
     "accessed": "2026-11-06"
+  },
+  {
+    "key": "SA25",
+    "author": "Sadeghi, Y., Islam, G., & Van Lent, W.",
+    "year": "2025",
+    "title": "Practices of Periodization: Toward a Critical Perspective on Temporal Division in Organizations",
+    "venue": "Academy of Management Review, 50(1), 51–71",
+    "url": "https://doi.org/10.5465/amr.2022.0396",
+    "kind": "Methodological research",
+    "locator": "Period boundaries reflect a researcher’s question and choices.",
+    "interpretation_limit": "Conceptual account of periodization. The four OER periods are this report’s interpretation.",
+    "accessed": "2026-12-06"
   },
   {
     "key": "SCHDATA",

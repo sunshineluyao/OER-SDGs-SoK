@@ -1828,5 +1828,85 @@
     "first_registered_author": "",
     "retrieval": "Recorded",
     "verification_note": "Chapter XI contains the sentence beginning “An ounce of experience”."
+  },
+  {
+    "key": "SA25",
+    "verification_route": "Registration metadata and published source",
+    "observed_title": "Practices of Periodization: Toward a Critical Perspective on Temporal Division in Organizations",
+    "evidence_url": "https://api.crossref.org/works/10.5465/amr.2022.0396",
+    "observed_year": "2025",
+    "first_registered_author": "Sadeghi",
+    "retrieval": "Recorded",
+    "verification_note": "Period boundaries reflect a researcher’s question and choices."
+  },
+  {
+    "key": "HEL23",
+    "verification_route": "Registration metadata and published source",
+    "observed_title": "Rethinking Historical Methods in Organization Studies: Organizational Source Criticism",
+    "evidence_url": "https://api.openalex.org/works/https://doi.org/10.1177/01708406231156978",
+    "observed_year": "2023",
+    "first_registered_author": "Heller",
+    "retrieval": "Recorded",
+    "verification_note": "Source criticism distinguishes the purpose, context and evidentiary value of institutional records."
+  },
+  {
+    "key": "BO24",
+    "verification_route": "Registration metadata and published source",
+    "observed_title": "Rapid reviews methods series: guidance on rapid qualitative evidence synthesis",
+    "evidence_url": "https://api.crossref.org/works/10.1136/bmjebm-2023-112620",
+    "observed_year": "2024",
+    "first_registered_author": "Booth",
+    "retrieval": "Recorded",
+    "verification_note": "Section on synthesis and Table 2 discuss matching evidence to an existing framework."
+  },
+  {
+    "key": "BAR25",
+    "verification_route": "Registration metadata and published source",
+    "observed_title": "Development and evaluation of a taxonomy for platform revenue models",
+    "evidence_url": "https://api.crossref.org/works/10.1007/s12525-025-00841-4",
+    "observed_year": "2025",
+    "first_registered_author": "Bartels",
+    "retrieval": "Recorded",
+    "verification_note": "Methods and evaluation illustrate how a classification can be tested on an actual task."
+  },
+  {
+    "key": "HU24",
+    "verification_route": "Registration metadata and published source",
+    "observed_title": "Traditional Methods",
+    "evidence_url": "https://api.crossref.org/works/10.1017/9781108914741.004",
+    "observed_year": "2024",
+    "first_registered_author": "Husa",
+    "retrieval": "Recorded",
+    "verification_note": "Chapter 2 examines functional comparison and its assumptions about comparable problems."
+  },
+  {
+    "key": "KHA25",
+    "verification_route": "Registration metadata and published source",
+    "observed_title": "Methodology for mapping reviews, evidence maps, and gap maps",
+    "evidence_url": "https://api.openalex.org/works/https://doi.org/10.1017/rsm.2025.25",
+    "observed_year": "2025",
+    "first_registered_author": "Khalil",
+    "retrieval": "Recorded",
+    "verification_note": "Mapping frameworks, coding, presentation and interpretation of study distributions."
+  },
+  {
+    "key": "CAM25M",
+    "verification_route": "Registration metadata and published source",
+    "observed_title": "Rapid reviews methods series: guidance on rapid scoping, mapping and evidence and gap map (‘Big Picture Reviews’)",
+    "evidence_url": "https://api.crossref.org/works/10.1136/bmjebm-2023-112389",
+    "observed_year": "2025",
+    "first_registered_author": "Campbell",
+    "retrieval": "Recorded",
+    "verification_note": "Methods and discussion explain what a descriptive map can show and which review shortcuts must be reported."
+  },
+  {
+    "key": "KOZ26",
+    "verification_route": "Registration metadata and published source",
+    "observed_title": "Living evidence and gap maps: a scoping review of automation and living mode parameters reported in 44 digital interfaces and their documentation",
+    "evidence_url": "https://api.crossref.org/works/10.1016/j.jclinepi.2026.112211",
+    "observed_year": "2026",
+    "first_registered_author": "Kozakiewicz",
+    "retrieval": "Recorded",
+    "verification_note": "Study of 44 digital map interfaces and their documentation examines update schedules, status and automation."
   }
 ]

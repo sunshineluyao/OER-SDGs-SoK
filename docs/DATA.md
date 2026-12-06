@@ -22,7 +22,7 @@ The root code license, scholarly publication terms, source links and individual 
 
 ### Checking citation sources today
 
-To request the evidence URL recorded for one item, run `python scripts/refresh_citations.py --key CU25 --out build/live-citation.json`. The `--all` option requests all 183 records with four parallel requests. The output records response status, final URL, available title, date and a checksum of the complete response or a labeled four-megabyte prefix. Inspect the cited passage before revising an interpretation. An HTTP response alone does not establish that a claim is supported.
+To request the evidence URL recorded for one item, run `python scripts/refresh_citations.py --key CU25 --out build/live-citation.json`. The `--all` option requests all 191 records with four parallel requests. The output records response status, final URL, available title, date and a checksum of the complete response or a labeled four-megabyte prefix. Inspect the cited passage before revising an interpretation. An HTTP response alone does not establish that a claim is supported.
 
 ### City examples in the Atlas
 

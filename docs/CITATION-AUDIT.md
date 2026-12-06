@@ -1,6 +1,6 @@
 # Citation audit · 6 December 2026
 
-The report uses 183 numbered references. The register traces 733 linked citation numbers in the narrative and native tables to their bibliography entries. A group such as [1, 2] counts as two occurrences. Figure captions set in Word are included. Links to materials and licenses in the credit notices are documented in the separate, component-level rights register.
+The report uses 191 numbered references. The register traces 757 linked citation numbers in the narrative and native tables to their bibliography entries. A group such as [1, 2] counts as two occurrences. Figure captions set in Word are included. Links to materials and licenses in the credit notices are documented in the separate, component-level rights register.
 
 [Download the citation register](citation-audit.csv) · [View the publication edits](copyedit-changes.csv) · [Inspect component credits](../data/asset_credits.csv)
 
@@ -9,7 +9,7 @@ The report uses 183 numbered references. The register traces 733 linked citation
 - **Location.** The report number, source key and section or table identify where the work is cited.
 - **Evidence.** The locator identifies the relevant episode, policy, method, dataset or study. The interpretation column records what the item can support in this synthesis.
 - **Identity.** The last columns give the observed title, verification route and a source URL. The records distinguish registry metadata, direct page or file retrieval, an indexed passage and an institutional catalogue. These routes answer different questions. A registry can identify a work even when its full text is unavailable.
-- **Access.** For 156 records, the checked page, file or API returned a usable record directly. The other 27 specify the alternative route used, such as an indexed issuing-body page, the conference paper or a repository record. The register describes what could be inspected on the review date. Site availability and license notices can change.
+- **Access.** For 164 records, the checked page, file or API returned a usable record directly. The other 27 specify the alternative route used, such as an indexed issuing-body page, the conference paper or a repository record. The register describes what could be inspected on the review date. Site availability and license notices can change.
 
 ## Corrections and unresolved source differences
 

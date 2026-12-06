@@ -30,3 +30,5 @@ The references and milestone registers, 18-work evidence matrix, reported effect
 Open visual-reproduction/IGHE-OER-Visuals.drawio for all nine figures and fifteen tables. The three archives beside it contain separate figure and table reproduction packages and the complete visual sources. Each package has its own rebuilding instructions and checksum list. The figures/ folder contains the nine report SVGs, and credits/ and data/asset_credits.csv identify the icon sources and terms.
 
 SHA256SUMS.txt covers all other files in this archive. The PDF includes the same ZIP as an attachment.
+
+The methods register identifies eight publications from 2023–2026. The dated map contains 18 educational works. Updating this companion or its software does not run a new search. See [the source selection record](data/search_notes.json).

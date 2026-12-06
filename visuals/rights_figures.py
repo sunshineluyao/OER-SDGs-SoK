@@ -10,8 +10,8 @@ def header(s,eyebrow,t,sub):
     s.rect(28,22,42,5,BLUE);s.rect(73,22,17,5,TEAL);s.rect(93,22,8,5,CORAL)
     s.text(873,30,eyebrow,15.6,True,MUTE,'end');s.text(28,72,t,31,True);s.text(28,106,sub,18,False,MUTE)
 def hero():
-    s=Scene('Graphical-abstract',900,1120,'Where is open education headed?',
-            'Three OER research questions with method type, disciplinary origin, findings and seven linked methods sources. A version-by-version framework relates innovation and computing to authority, stewardship and independent learning.')
+    s=Scene('Graphical-abstract',900,1220,'Where is open education headed?',
+            'Three OER research questions with method type, disciplinary origin, findings and eight recent methods sources. Organizational history, innovation economics, computer science, information science, comparative law, public governance and education research explain different changes to the same lesson.')
     header(s,'GRAPHICAL ABSTRACT','Where is open education headed?',
            'Open educational resources (OER) can be shared and adapted across disciplines and borders.')
     s.rect(27,122,846,77,SURFACE);s.icon('notebook',38,128,62,BLUE)
@@ -26,17 +26,17 @@ def hero():
     s.text(614,312,'Finding',17.5,True)
     rows=[
         (BLUE,'books',['How did the OER','ecosystem evolve?'],'Qualitative historical analysis',
-         ['Compare four periods using temporal','bracketing and source criticism.'],
-         ['Management and organizational history'],['[10, 11]'],
+         ['Compare four periods. Check what each','policy or dated release documents.'],
+         ['Management and organizational history'],['[184, 185]'],
          ['Institutions widened sharing','from courses to software and','data. Technologies, licenses','and international cooperation','changed across four periods.']),
         (DARK_TEAL,'key',['How are multimedia','OER made and','maintained?'],'Qualitative comparative analysis',
-         ['Test a framework against 16 records.','Build a taxonomy and compare laws','by the functions they serve.'],
-         ['Health evidence synthesis, information','systems and comparative law'],['[13, 14, 16]'],
-         ['Eight handoffs span design','to upkeep. The taxonomy','covers 12 media types, four','disciplinary settings and','four legal settings.']),
+         ['Check a model against 16 records.','Classify the materials. Ask what each','legal system allows people to do.'],
+         ['Health evidence synthesis, information','systems and comparative law'],['[186, 187, 188]'],
+         ['Work passes between people','at eight stages. Reuse varies','across 12 media types, four','disciplinary settings and','four legal settings.']),
         (PURPLE,'magnifying-glass-tilted-left',['What remains open','for the future of','education?'],'Qualitative coding and quantitative counts',
-         ['Code 18 works by topic and relevance.','Count studies within each category','to map evidence and gaps.'],
-         ['Clinical epidemiology and policy evaluation'],['[20, 21]'],
-         ['Six proposed studies address','reuse, learning, decision','authority, representation,','full costs and credible signs','of quality.'])
+         ['Group 18 works by topic and relevance.','Count the works in each group to see','where the sample contains evidence.'],
+         ['Clinical epidemiology and policy evaluation'],['[189, 190, 191]'],
+         ['Six proposed studies ask','about reuse, learning, who','decides, whose views count,','total costs and how people','judge quality.'])
     ]
     for i,(col,icon,q,method,operation,field,refs,finding) in enumerate(rows):
         y=325+147*i
@@ -52,16 +52,28 @@ def hero():
         if i<2:s.line([(602,y+133),(602,y+145)],col,1.7,arrow=True)
     s.line([(28,769),(872,769)],RULE)
     s.text(28,800,'Seminal interdisciplinary contribution',22.5,True)
-    s.lines(28,827,['Follow a resource across versions to link innovation and distribution to rights,',
-                    'community decisions and learning. Test whether faster release changes who decides,',
-                    'what communities can sustain and what students can do independently.'],17.5,step=20)
+    s.text(28,825,'Seven disciplines follow the same lesson from its first release to the next classroom.',17.2)
+    fields=[
+        ('Organizational history','Which institutions made sharing possible?'),
+        ('Innovation economics','Did a new tool change production time or cost?'),
+        ('Computer science','Which files changed between versions?'),
+        ('Information science','How can a teacher identify the right materials?'),
+        ('Comparative law','Who has legal permission to adapt this lesson?'),
+        ('Public governance','Who decides what changes and pays for upkeep?'),
+        ('Education research','What can students do later without help?'),
+        ('What future research can test','Does faster release give partners more say or improve learning?')]
+    for i,(field,question) in enumerate(fields):
+        x=28+(i%2)*430;y=850+(i//2)*39
+        s.text(x,y,field,16.6,True,BLUE if i==7 else INK)
+        s.text(x,y+16,question,14.9 if i==7 else 15.2,False,MUTE)
     for i,(label,action,icon,col) in enumerate([
         ('Scholars','Compare versions','microscope',BLUE),
-        ('Policy teams','Trace costs and authority','classical-building',DARK_TEAL),
+        ('Policy teams','Trace decisions and costs','classical-building',DARK_TEAL),
         ('Teaching teams','Assess independent work','graduation-cap',PURPLE)]):
-        x=28+i*284;s.rect(x,887,263,2.5,col);miniature(s,icon,x,895,39,col)
-        s.text(x+45,908,label,16,True,col);s.text(x+45,930,action,15.5)
-    s.line([(28,948),(872,948)],RULE);s.text(28,975,'Sources for the methods',18.5,True)
+        x=28+i*284;s.rect(x,990,263,2.5,col);miniature(s,icon,x,995,39,col)
+        s.text(x+45,1009,label,16,True,col);s.text(x+45,1029,action,15.3)
+    s.line([(28,1043),(872,1043)],RULE)
+    s.text(28,1068,'Recent sources for each method',18.7,True)
     def source(x,y,author,number,doi):
         label=author+' ['+str(number)+']';url='https://doi.org/'+doi
         s.text(x,y,label,15,False,BLUE)
@@ -71,20 +83,19 @@ def hero():
         cell=s.root[-1];s.root.remove(cell)
         obj=el(s.root,'object',id=cell.attrib.pop('id'),label=cell.attrib.pop('value'),link=url)
         obj.append(cell)
-    venues=[(999,'RQ1','Academy of Management Review',BLUE),
-            (1024,'RQ2','BMC Medical Research Methodology',DARK_TEAL),
-            (1046,'','European Journal of Information Systems',DARK_TEAL),
-            (1068,'','The Oxford Handbook of Comparative Law',DARK_TEAL),
-            (1095,'RQ3','Journal of Clinical Epidemiology',PURPLE)]
-    for y,num,venue,col in venues:
-        s.text(29,y,num,14.5,True,col);s.text(81,y,venue,15.2,True)
-    source(428,999,'Langley (1999)',11,'10.5465/amr.1999.2553248')
-    source(636,999,'Rowlinson et al. (2014)',10,'10.5465/amr.2012.0203')
-    source(428,1024,'Carroll et al. (2013)',14,'10.1186/1471-2288-13-37')
-    source(428,1046,'Nickerson et al. (2013)',13,'10.1057/ejis.2012.26')
-    source(428,1068,'Michaels (2019)',16,'10.1093/oxfordhb/9780198810230.013.11')
-    source(428,1095,'Robinson et al. (2011)',20,'10.1016/j.jclinepi.2011.06.009')
-    source(636,1095,'Snilstveit et al. (2016)',21,'10.1016/j.jclinepi.2016.05.015')
+    citations=[
+        ('RQ1 · Select periods','Academy of Management Review','Sadeghi et al. (2025)',184,'10.5465/amr.2022.0396',BLUE),
+        ('RQ1 · Read records','Organization Studies','Heller (2023)',185,'10.1177/01708406231156978',BLUE),
+        ('RQ2 · Test a model','BMJ Evidence-Based Medicine','Booth et al. (2024)',186,'10.1136/bmjebm-2023-112620',DARK_TEAL),
+        ('RQ2 · Classify items','Electronic Markets (worked example)','Bartels et al. (2025)',187,'10.1007/s12525-025-00841-4',DARK_TEAL),
+        ('RQ2 · Compare laws','The Cambridge Handbook of Comparative Law','Husa (2024)',188,'10.1017/9781108914741.004',DARK_TEAL),
+        ('RQ3 · Map the studies','Research Synthesis Methods','Khalil et al. (2025)',189,'10.1017/rsm.2025.25',PURPLE),
+        ('RQ3 · Interpret counts','BMJ Evidence-Based Medicine','Campbell et al. (2025)',190,'10.1136/bmjebm-2023-112389',PURPLE),
+        ('RQ3 · Date updates','Journal of Clinical Epidemiology','Kozakiewicz et al. (2026)',191,'10.1016/j.jclinepi.2026.112211',PURPLE)]
+    for i,(purpose,venue,author,number,doi,col) in enumerate(citations):
+        x=28+(i%2)*430;y=1093+(i//2)*34
+        s.text(x,y,purpose,14.9,True,col);source(x+174,y,author,number,doi)
+        s.text(x,y+16,venue,14.5,False,INK)
     return s
 def taxonomy():
     s=Scene('Figure-2a',900,777,'What changes the permissions for reuse?','Twelve media types, four disciplinary contexts and four jurisdictions form independent axes. For each component identify the action and decision holder.')

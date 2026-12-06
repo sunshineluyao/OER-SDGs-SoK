@@ -30,8 +30,8 @@ def main():
     for line in (ROOT/"INPUTS.sha256").read_text().splitlines():
         h,relative=line.split("  ",1);require(sha((ROOT/relative).read_bytes())==h,"Input checksum: "+relative)
     refs=read_json(data/"references_numbered.json")
-    require(len(refs)==len({r["key"] for r in refs})==183,"Reference identity")
-    require([r["number"] for r in refs]==list(range(1,184)),"Reference sequence")
+    require(len(refs)==len({r["key"] for r in refs})==191,"Reference identity")
+    require([r["number"] for r in refs]==list(range(1,192)),"Reference sequence")
     subprocess.run([sys.executable,str(analysis/"reproduce_mappings.py"),"--out",str(derived)],check=True)
     reconcile(data/"queried",derived/"ighe_doi_comparison.csv")
     csv_file(derived/"rights_taxonomy.csv",read_json(data/"rights-taxonomy.json"))
@@ -61,7 +61,7 @@ def main():
             paths=("icon-originals/"+slug+".svg","icon-vectors/"+slug+".json")
         for field,path in zip(("original_sha256","vector_sha256"),paths):
             require(sha((ROOT/"visuals"/path).read_bytes())==row[field],"Asset "+path)
-    print("Verified 183 reference identities, 8 derived CSVs, 16 cases, 18 mapped works, 12 venue examples, 6 IGHE titles, 15 tables and 40 credited icons.")
+    print("Verified 191 reference identities, 8 derived CSVs, 16 cases, 18 mapped works, 12 venue examples, 6 IGHE titles, 15 tables and 40 credited icons.")
     from check_map import verify as verify_map
     verify_map(ROOT)
     from check_citations import audit

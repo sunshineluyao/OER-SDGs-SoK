@@ -1158,5 +1158,162 @@
       "Hopkins",
       "Yamamoto"
     ]
+  },
+  {
+    "key": "SA25",
+    "doi": "10.5465/amr.2022.0396",
+    "title": [
+      "Practices of Periodization: Toward a Critical Perspective on Temporal Division in Organizations"
+    ],
+    "venue": [
+      "Academy of Management Review"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "51-71",
+    "volume": "50",
+    "issue": "1",
+    "authors": [
+      "Sadeghi",
+      "Islam",
+      "Van Lent"
+    ]
+  },
+  {
+    "key": "BO24",
+    "doi": "10.1136/bmjebm-2023-112620",
+    "title": [
+      "Rapid reviews methods series: guidance on rapid qualitative evidence synthesis"
+    ],
+    "venue": [
+      "BMJ Evidence-Based Medicine"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "194-200",
+    "volume": "29",
+    "issue": "3",
+    "authors": [
+      "Booth",
+      "Sommer",
+      "Noyes",
+      "Houghton",
+      "Campbell"
+    ]
+  },
+  {
+    "key": "BAR25",
+    "doi": "10.1007/s12525-025-00841-4",
+    "title": [
+      "Development and evaluation of a taxonomy for platform revenue models"
+    ],
+    "venue": [
+      "Electronic Markets"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "",
+    "volume": "35",
+    "issue": "1",
+    "authors": [
+      "Bartels",
+      "Koch",
+      "Heß",
+      "Gordijn"
+    ]
+  },
+  {
+    "key": "HU24",
+    "doi": "10.1017/9781108914741.004",
+    "title": [
+      "Traditional Methods"
+    ],
+    "venue": [
+      "The Cambridge Handbook of Comparative Law"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "15-31",
+    "volume": "",
+    "issue": "",
+    "authors": [
+      "Husa"
+    ]
+  },
+  {
+    "key": "CAM25M",
+    "doi": "10.1136/bmjebm-2023-112389",
+    "title": [
+      "Rapid reviews methods series: guidance on rapid scoping, mapping and evidence and gap map (‘Big Picture Reviews’)"
+    ],
+    "venue": [
+      "BMJ Evidence-Based Medicine"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "bmjebm-2023-112389",
+    "volume": "",
+    "issue": "",
+    "authors": [
+      "Campbell",
+      "Sutton",
+      "Pollock",
+      "Garritty",
+      "Tricco",
+      "Schmidt",
+      "Khalil"
+    ]
+  },
+  {
+    "key": "KOZ26",
+    "doi": "10.1016/j.jclinepi.2026.112211",
+    "title": [
+      "Living evidence and gap maps: a scoping review of automation and living mode parameters reported in 44 digital interfaces and their documentation"
+    ],
+    "venue": [
+      "Journal of Clinical Epidemiology"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "112211",
+    "volume": "194",
+    "issue": "",
+    "authors": [
+      "Kozakiewicz",
+      "Wong",
+      "Ghouze",
+      "Bond",
+      "Campbell"
+    ]
   }
 ]

@@ -92,5 +92,29 @@
       "DEW16"
     ],
     "purpose": "Verify the historical contributions of Aghion, Howitt and Berners-Lee and the passages by Confucius and Dewey. These contextual sources are separate from the 18-work education evidence map and the 1999–2025 period counts."
+  },
+  "recent_method_guidance": {
+    "date": "2026-12-06",
+    "publication_window": "2022-01-01 to 2026-12-06. Citations use issue year when assigned.",
+    "scope": "Targeted update of published guidance and worked examples for three existing research procedures. The OER case register, historical cut-off and educational evidence sample are separate.",
+    "queries": [
+      "organizational history source criticism periodization Academy of Management Review Organization Studies 2022 2023 2024 2025 2026",
+      "best-fit framework synthesis recent guidance qualitative evidence synthesis BMJ 2024 2025 2026",
+      "taxonomy development evaluation information systems classification worked example Electronic Markets 2025",
+      "comparative law traditional functional methods handbook 2024 Husa",
+      "evidence gap maps descriptive mapping review methods guidance 2025 2026",
+      "living evidence and gap maps reporting updates 2026 Journal of Clinical Epidemiology"
+    ],
+    "selection": "Retained sources where a publisher or index identified the work and its methods passage supported a particular decision. Marked worked examples, comparative-law guidance and map maintenance separately. This was a targeted search, with no claim of complete retrieval.",
+    "added_reference_keys": [
+      "SA25",
+      "HEL23",
+      "BO24",
+      "BAR25",
+      "HU24",
+      "KHA25",
+      "CAM25M",
+      "KOZ26"
+    ]
   }
 }
