@@ -32,7 +32,7 @@ def hero():
         (DARK_TEAL,'key',['How are multimedia','OER made and','maintained?'],'Qualitative comparative analysis',
          ['Check a model against 16 records.','Classify the materials. Ask what each','legal system allows people to do.'],
          ['Health evidence synthesis, information','systems and comparative law'],['[186, 187, 188]'],
-         ['Work passes between people','at eight stages. Reuse varies','across 12 media types, four','disciplinary settings and','four legal settings.']),
+         ['Eight stages span design to','upkeep. The reuse guide covers','12 media types, four fields','and four legal settings.','Software checks files. People','judge meaning and consent.']),
         (PURPLE,'magnifying-glass-tilted-left',['What remains open','for the future of','education?'],'Qualitative coding and quantitative counts',
          ['Group 18 works by topic and relevance.','Count the works in each group to see','where the sample contains evidence.'],
          ['Clinical epidemiology and policy evaluation'],['[189, 190, 191]'],
@@ -48,7 +48,7 @@ def hero():
         s.lines(270,y+50,operation,15.8,step=18.3)
         field_y=y+112 if len(operation)==3 else y+98
         s.lines(270,field_y,field,15.3,True,step=17)
-        s.lines(614,y+34,finding,16.3,step=20.5)
+        s.lines(614,y+34,finding,16.3,step=18.3 if len(finding)>5 else 20.5)
         if i<2:s.line([(602,y+133),(602,y+145)],col,1.7,arrow=True)
     s.line([(28,769),(872,769)],RULE)
     s.text(28,800,'Seminal interdisciplinary contribution',22.5,True)
