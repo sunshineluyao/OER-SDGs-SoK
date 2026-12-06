@@ -4,6 +4,8 @@ Luyao Zhang · Institute for Global Higher Education · December 2026
 
 This review traces the historical evolution of open educational resources (OER), compares the multimedia production lifecycle across disciplines and countries, and identifies open questions about learning, governance and sustainability in the era of generative AI. A public plotting lesson illustrates the practical decisions involved.
 
+The interdisciplinary contribution is a framework for following the same resource through successive versions and communities. Innovation economics and computing explain changes in production and distribution. Licensing and governance establish who may adapt a version and who actually decides. Education research tests what learners can do independently. Comparing those outcomes makes it possible to test whether faster releases bring greater local authority, continued use and learning. [Read the graphical abstract and its seven methods sources](space/figures/Graphical-abstract.svg)
+
 The faculty and student briefings connect the economics of innovation with the history of the open Web. They close with Confucius and John Dewey, whose ideas give each class a reason to pair a fresh task with reflection. [Read the argument and reproduce the four illustrations](briefings/README.md)
 
 ![From public source records through three research questions to the paper, editable graphics and 3D explorer](docs/reproduction-pipeline.svg)

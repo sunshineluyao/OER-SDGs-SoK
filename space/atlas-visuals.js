@@ -12,9 +12,9 @@
   const anchor = (label, url) => { const a=create('a',label); a.href=url; return a; };
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   const stages = [
-    ['Ecosystem history', 'Compare four periods · 1999–2025', 'How did the OER ecosystem evolve?', 'Universities, software communities and international bodies broadened sharing from course materials to software and data. Technology, permission and cooperation evolved together.', 'notebook'],
-    ['Multimedia lifecycle', 'Compare 16 records and a lifecycle model', 'How are multimedia OER made and sustained?', 'Eight handoffs link design, rights checks, production, review, teaching and maintenance. The comparison distinguishes 12 media types, four disciplinary settings and four legal settings.', 'folder'],
-    ['Open questions', 'Map the evidence in 18 works', 'What should future OER research investigate?', 'Six priorities concern successful adaptation, lasting learning, decision-making authority, cultural representation, full costs and reliable signs of quality. The report proposes a study for each.', 'chart']
+    ['Ecosystem history', 'Qualitative history · Management and organizational history', 'How did the OER ecosystem evolve?', 'Universities, software communities and international bodies broadened sharing from course materials to software and data. Technology, permission and cooperation evolved together.', 'notebook'],
+    ['Multimedia lifecycle', 'Qualitative comparison · Evidence synthesis, information systems and law', 'How are multimedia OER made and sustained?', 'Eight handoffs link design, rights checks, production, review, teaching and maintenance. The comparison distinguishes 12 media types, four disciplinary settings and four legal settings.', 'folder'],
+    ['Open questions', 'Qualitative coding and descriptive counts · Clinical epidemiology and policy evaluation', 'What should future OER research investigate?', 'Six priorities concern successful adaptation, lasting learning, decision-making authority, cultural representation, full costs and reliable signs of quality. The report proposes a study for each.', 'chart']
   ];
   let stageIndex=0;
   function showStage(index) {

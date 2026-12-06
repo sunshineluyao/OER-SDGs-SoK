@@ -1,6 +1,6 @@
 # Reading the OER study across disciplines
 
-The faculty and student briefings introduce three parts of the review: the historical evolution and organization of the OER ecosystem, the multimedia production and reuse lifecycle, and the open research agenda for education. The questions are listed in the [research matrix](../analysis/question_method_results.csv). One plotting lesson illustrates how each part informs practice.
+The faculty and student briefings introduce three parts of the review: the historical evolution and organization of the OER ecosystem, the multimedia production and reuse lifecycle, and the open research agenda for education. The questions are listed in the [research matrix](../analysis/question_method_results.csv). One plotting lesson illustrates how each part informs practice. The study follows successive versions through different communities to ask whether innovation in production also changes who can make decisions, sustain the resource or apply what they learn.
 
 | Illustration | Why it matters for teaching |
 | --- | --- |

@@ -10,30 +10,81 @@ def header(s,eyebrow,t,sub):
     s.rect(28,22,42,5,BLUE);s.rect(73,22,17,5,TEAL);s.rect(93,22,8,5,CORAL)
     s.text(873,30,eyebrow,15.6,True,MUTE,'end');s.text(28,72,t,31,True);s.text(28,106,sub,18,False,MUTE)
 def hero():
-    s=Scene('Graphical-abstract',900,990,'Where is open education headed?','The review connects OER ecosystem evolution, the multimedia lifecycle, and an agenda for research on learning, governance and sustainability.')
-    header(s,'GRAPHICAL ABSTRACT','Where is open education headed?','Open educational resources (OER) can be shared and adapted across disciplines and borders.')
-    s.rect(27,132,846,108,SURFACE);s.icon('notebook',39,144,72,BLUE)
-    s.text(129,168,'Why now?',23,True,BLUE)
-    s.lines(129,195,['AI can remake a lesson before a partner confirms permissions,','tests learning or agrees to maintain the next edition.'],19,step=24)
-    s.text(28,281,'How has the OER ecosystem evolved, and what comes next',27,True)
-    s.text(28,315,'for open education across disciplines and borders in the era of generative AI?',23,True)
-    s.line([(28,345),(871,345)],RULE)
-    s.text(41,378,'Research question',19,True);s.text(321,378,'Method',19,True);s.text(551,378,'Finding and next decision',19,True)
-    cols=[BLUE,DARK_TEAL,PURPLE]
-    items=[(['How did the OER','ecosystem evolve?'],['Four historical periods','Institutional records'],['Shared courseware grew to include','code and data as communities and','institutions developed new practices.']),
-      (['How are multimedia','OER made and','maintained?'],['Framework synthesis','Rights comparison'],['Eight stages from design to upkeep.','12 media types, 4 fields, 4 legal settings.','Tools check files. People review rights.']),
-      (['Which questions','remain open for the','future of education?'],['Evidence-and-gap map','18 selected works'],['Six priorities cover reuse, learning,','authority, culture, costs and','credible signs of quality.'])]
-    for i,((a,b,c),col) in enumerate(zip(items,cols)):
-        y=399+i*110;s.rect(28,y,844,98,LIGHT if i%2==0 else WHITE);s.rect(28,y,5,98,col)
-        miniature(s,['books','key','magnifying-glass-tilted-left'][i],42,y+24,53,col)
-        s.text(108,y+22,'RQ'+str(i+1),15.5,True,col);s.lines(108,y+49,a,17.4,True,step=21);s.lines(321,y+42,b,17.4,step=22);s.lines(551,y+30,c,17.5,step=22)
-        if i<2:s.line([(541,y+90),(541,y+107)],col,2,arrow=True)
-    s.line([(28,735),(872,735)],RULE)
-    s.text(29,774,'Intellectual contribution',23,True)
-    s.lines(29,804,['Connect ecosystem change and multimedia production to questions about learning,','whose knowledge counts, and who sustains open education.'],18.8,step=23)
-    s.text(29,875,'Practical uses',23,True)
-    for i,(lab,val,col) in enumerate([('Scholars','Design comparative studies',BLUE),('Policy teams','Set partnership criteria',DARK_TEAL),('Practitioners','Hand over a usable lesson',PURPLE)]):
-        x=29+i*285;s.rect(x,893,265,3,col);miniature(s,['microscope','classical-building','graduation-cap'][i],x,910,51,col);s.text(x+59,924,lab,18,True,col);s.lines(x+59,948,wrap(val,200,16.8),16.8,step=19)
+    s=Scene('Graphical-abstract',900,1120,'Where is open education headed?',
+            'Three OER research questions with method type, disciplinary origin, findings and seven linked methods sources. A version-by-version framework relates innovation and computing to authority, stewardship and independent learning.')
+    header(s,'GRAPHICAL ABSTRACT','Where is open education headed?',
+           'Open educational resources (OER) can be shared and adapted across disciplines and borders.')
+    s.rect(27,122,846,77,SURFACE);s.icon('notebook',38,128,62,BLUE)
+    s.text(120,148,'Why now?',21,True,BLUE)
+    s.lines(120,171,['With generative artificial intelligence (AI), teams can draft a version before a community',
+                     'checks its rights, chooses what to adapt or tests what students can do on their own.'],17.5,step=20)
+    s.text(28,237,'How has the OER ecosystem evolved, and what comes next',25.5,True)
+    s.text(28,266,'for open education across disciplines and borders in the era of generative AI?',20.5,True)
+    s.line([(28,284),(872,284)],RULE)
+    s.text(39,312,'Research question',17.5,True)
+    s.text(270,312,'Method and discipline',17.5,True)
+    s.text(614,312,'Finding',17.5,True)
+    rows=[
+        (BLUE,'books',['How did the OER','ecosystem evolve?'],'Qualitative historical analysis',
+         ['Compare four periods using temporal','bracketing and source criticism.'],
+         ['Management and organizational history'],['[10, 11]'],
+         ['Institutions widened sharing','from courses to software and','data. Technologies, licenses','and international cooperation','changed across four periods.']),
+        (DARK_TEAL,'key',['How are multimedia','OER made and','maintained?'],'Qualitative comparative analysis',
+         ['Test a framework against 16 records.','Build a taxonomy and compare laws','by the functions they serve.'],
+         ['Health evidence synthesis, information','systems and comparative law'],['[13, 14, 16]'],
+         ['Eight handoffs span design','to upkeep. The taxonomy','covers 12 media types, four','disciplinary settings and','four legal settings.']),
+        (PURPLE,'magnifying-glass-tilted-left',['What remains open','for the future of','education?'],'Qualitative coding and quantitative counts',
+         ['Code 18 works by topic and relevance.','Count studies within each category','to map evidence and gaps.'],
+         ['Clinical epidemiology and policy evaluation'],['[20, 21]'],
+         ['Six proposed studies address','reuse, learning, decision','authority, representation,','full costs and credible signs','of quality.'])
+    ]
+    for i,(col,icon,q,method,operation,field,refs,finding) in enumerate(rows):
+        y=325+147*i
+        s.rect(28,y,844,140,LIGHT if i%2==0 else WHITE);s.rect(28,y,4,140,col)
+        miniature(s,icon,40,y+12,33,col)
+        s.text(82,y+31,'RQ'+str(i+1)+'   '+refs[0],15,True,col)
+        s.lines(47,y+70,q,17,True,step=21)
+        s.text(270,y+24,method,16.1,True,col)
+        s.lines(270,y+50,operation,15.8,step=18.3)
+        field_y=y+112 if len(operation)==3 else y+98
+        s.lines(270,field_y,field,15.3,True,step=17)
+        s.lines(614,y+34,finding,16.3,step=20.5)
+        if i<2:s.line([(602,y+133),(602,y+145)],col,1.7,arrow=True)
+    s.line([(28,769),(872,769)],RULE)
+    s.text(28,800,'Seminal interdisciplinary contribution',22.5,True)
+    s.lines(28,827,['Follow a resource across versions to link innovation and distribution to rights,',
+                    'community decisions and learning. Test whether faster release changes who decides,',
+                    'what communities can sustain and what students can do independently.'],17.5,step=20)
+    for i,(label,action,icon,col) in enumerate([
+        ('Scholars','Compare versions','microscope',BLUE),
+        ('Policy teams','Trace costs and authority','classical-building',DARK_TEAL),
+        ('Teaching teams','Assess independent work','graduation-cap',PURPLE)]):
+        x=28+i*284;s.rect(x,887,263,2.5,col);miniature(s,icon,x,895,39,col)
+        s.text(x+45,908,label,16,True,col);s.text(x+45,930,action,15.5)
+    s.line([(28,948),(872,948)],RULE);s.text(28,975,'Sources for the methods',18.5,True)
+    def source(x,y,author,number,doi):
+        label=author+' ['+str(number)+']';url='https://doi.org/'+doi
+        s.text(x,y,label,15,False,BLUE)
+        text_node=s.svg[-1];s.svg.remove(text_node)
+        hyperlink=el(s.svg,'a',href=url,**{'{http://www.w3.org/1999/xlink}href':url,'data-method-ref':str(number)})
+        hyperlink.append(text_node)
+        cell=s.root[-1];s.root.remove(cell)
+        obj=el(s.root,'object',id=cell.attrib.pop('id'),label=cell.attrib.pop('value'),link=url)
+        obj.append(cell)
+    venues=[(999,'RQ1','Academy of Management Review',BLUE),
+            (1024,'RQ2','BMC Medical Research Methodology',DARK_TEAL),
+            (1046,'','European Journal of Information Systems',DARK_TEAL),
+            (1068,'','The Oxford Handbook of Comparative Law',DARK_TEAL),
+            (1095,'RQ3','Journal of Clinical Epidemiology',PURPLE)]
+    for y,num,venue,col in venues:
+        s.text(29,y,num,14.5,True,col);s.text(81,y,venue,15.2,True)
+    source(428,999,'Langley (1999)',11,'10.5465/amr.1999.2553248')
+    source(636,999,'Rowlinson et al. (2014)',10,'10.5465/amr.2012.0203')
+    source(428,1024,'Carroll et al. (2013)',14,'10.1186/1471-2288-13-37')
+    source(428,1046,'Nickerson et al. (2013)',13,'10.1057/ejis.2012.26')
+    source(428,1068,'Michaels (2019)',16,'10.1093/oxfordhb/9780198810230.013.11')
+    source(428,1095,'Robinson et al. (2011)',20,'10.1016/j.jclinepi.2011.06.009')
+    source(636,1095,'Snilstveit et al. (2016)',21,'10.1016/j.jclinepi.2016.05.015')
     return s
 def taxonomy():
     s=Scene('Figure-2a',900,777,'What changes the permissions for reuse?','Twelve media types, four disciplinary contexts and four jurisdictions form independent axes. For each component identify the action and decision holder.')

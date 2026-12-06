@@ -29,6 +29,23 @@ def update_cell(cell,value):
                 link=E.SubElement(para,W+"hyperlink");link.set(W+"anchor","ref_"+n);run(link,n)
             run(para,"]")
 
+def add_graphical_abstract_links(pdf, figure_path):
+    """Preserve the seven SVG method citations when Writer exports the vector illustration."""
+    sources = E.parse(str(figure_path)).xpath("//*[local-name()='a' and @data-method-ref]")
+    if not sources:
+        return
+    source_page = next(page for page in pdf if page.get_text().lstrip().startswith("Graphical abstract  "))
+    existing = {link.get("uri") for link in source_page.get_links()}
+    for source in sources:
+        uri = source.get("href")
+        if uri in existing:
+            continue
+        label = "".join(source.itertext()).strip()
+        places = source_page.search_for(label)
+        if len(places) != 1:
+            raise ValueError(f"Cannot locate method citation in the graphical abstract: {label}")
+        source_page.insert_link({"kind": fitz.LINK_URI, "from": places[0], "uri": uri})
+
 def build(out,art):
     export_env={**os.environ,"SOURCE_DATE_EPOCH":"1796515200","TZ":"UTC"}
     manuscript=ROOT/"manuscript"
@@ -71,5 +88,6 @@ def build(out,art):
                     if l.get("file")==COMP or l.get("uri","").endswith(COMP):
                         pdf.xref_set_key(l["xref"],"A",f"<< /S /URI /URI ({COMP}) >>");found+=1
             if found!=1:raise ValueError("Companion link count "+str(found))
+            add_graphical_abstract_links(pdf, art/"figures"/"Graphical-abstract.svg")
             pdf.embfile_add(COMP,(out/COMP).read_bytes(),filename=COMP,ufilename=COMP,desc="Evidence, editable vector diagrams and research reproduction code.")
             pdf.save(out/(STEM+".pdf"),garbage=4,deflate=True)

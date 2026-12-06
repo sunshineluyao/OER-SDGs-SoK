@@ -17,6 +17,8 @@ Software Carpentry publishes the plotting episode examined in the report. Its 20
 2. How do teams design, produce, license, adapt and maintain multimedia OER across disciplines and countries, and where can automation assist?
 3. What questions about the educational value, governance and sustainability of OER remain open as generative AI changes education?
 
+The graphical abstract identifies the disciplinary origin of each method. RQ1 uses qualitative historical analysis. RQ2 combines qualitative framework synthesis, information-systems taxonomy development and functional comparative law. RQ3 codes studies and counts them descriptively. The author names on the source panel link directly to seven methods publications.
+
 The analysis/ folder connects each research question to its method, finding and underlying evidence. Start with analysis/question_method_results.csv for the publication’s Table 1 and analysis/README.md for the instructions to reproduce the historical register, multimedia framework comparison and evidence-map counts. The source inventory for completed analyses and proposed studies is in analysis/method_sources.csv.
 
 ## Trace the report’s findings
