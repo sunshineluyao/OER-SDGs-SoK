@@ -10,3 +10,5 @@ python source/build.py --only all --output rebuilt --pdf
 ```
 
 The credits and component terms are in source/licenses/. A SHA-256 manifest covers this archive.
+
+The graphical abstract and Figures 3 and G1 use new dimensional symbols. To regenerate their geometry from the original SVGs, run `python source/fluent.py`. The 14 Fluent Emoji works are individually identified in `source/data/asset-credits.csv`.

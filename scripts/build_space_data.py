@@ -29,6 +29,7 @@ def build(destination, figure_dir):
     for p in icons.glob("*.svg"): shutil.copyfile(p, destination/"icons"/p.name)
     for name in ("rights_taxonomy","venue_clusters","ighe_doi_comparison"):
         shutil.copyfile(a/(name+".csv"),destination/"data"/(name+".csv"))
+    shutil.copyfile(ROOT/"docs/citation-audit.csv",destination/"data/citation-audit.csv")
     for name in ("Graphical-abstract","Figure-G1","Figure-G2"):
         shutil.copyfile(Path(figure_dir)/(name+".svg"),destination/"figures"/(name+".svg"))
 

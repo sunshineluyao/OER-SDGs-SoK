@@ -1,0 +1,1782 @@
+[
+  {
+    "key": "CARPPLOT",
+    "verification_route": "Originating page or file",
+    "observed_title": "Plotting and Programming in Python: Plotting",
+    "evidence_url": "https://swcarpentry.github.io/python-novice-gapminder/09-plotting.html",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "IPAPY",
+    "verification_route": "Originating page or file",
+    "observed_title": "Python Data Analysis – Knowledge Hub",
+    "evidence_url": "https://data.poverty-action.org/data-science/data-analysis/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The adaptation is explicit. The DOI in its upstream citation leads to a different record; the report uses CARPREL for the independently verified archive."
+  },
+  {
+    "key": "U19",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "Recommendation on Open Educational Resources (OER) - Legal Affairs",
+    "evidence_url": "https://www.unesco.org/en/legal-affairs/recommendation-open-educational-resources-oer",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "CARPLIC",
+    "verification_route": "Originating page or file",
+    "observed_title": "Plotting and Programming in Python: Licenses",
+    "evidence_url": "https://swcarpentry.github.io/python-novice-gapminder/LICENSE.html",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "BA25",
+    "verification_route": "Crossref",
+    "observed_title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+    "evidence_url": "https://api.crossref.org/works/10.1073/pnas.2422633122",
+    "observed_year": "2025",
+    "first_registered_author": "Bastani",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "NZ23",
+    "verification_route": "Crossref",
+    "observed_title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+    "evidence_url": "https://api.crossref.org/works/10.1126/science.adh2586",
+    "observed_year": "2023",
+    "first_registered_author": "Noy",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "AH92",
+    "verification_route": "Crossref",
+    "observed_title": "A Model of Growth Through Creative Destruction",
+    "evidence_url": "https://api.crossref.org/works/10.2307/2951599",
+    "observed_year": "1992",
+    "first_registered_author": "Aghion",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "U21",
+    "verification_route": "Originating page or file",
+    "observed_title": "Recommendation on Open Science - Legal Affairs",
+    "evidence_url": "https://www.unesco.org/en/legal-affairs/recommendation-open-science",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "DU24",
+    "verification_route": "Institutional documentary catalogue",
+    "observed_title": "Dubai Declaration on Open Educational Resources (OER)",
+    "evidence_url": "https://icde.org/publication/dubai-declaration-on-open-educational-resources-oer/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": "The International Council for Open and Distance Education lists the adopted declaration. The document viewer does not return an HTML title."
+  },
+  {
+    "key": "RH14",
+    "verification_route": "University repository record",
+    "observed_title": "Research Strategies for Organizational History: A Dialogue Between Historical Theory and Organization Theory",
+    "evidence_url": "https://research.birmingham.ac.uk/en/publications/research-strategies-for-organizational-history-a-dialogue-between/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "LANG99",
+    "verification_route": "Crossref",
+    "observed_title": "Strategies for Theorizing from Process Data",
+    "evidence_url": "https://api.crossref.org/works/10.5465/amr.1999.2553248",
+    "observed_year": "1999",
+    "first_registered_author": "Langley",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "JRC14",
+    "verification_route": "Issuing institution catalogue",
+    "observed_title": "State of the Art Review of Quality Issues Related to Open Educational Resources (OER)",
+    "evidence_url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC88304",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": "The European Commission record gives the author names, year, institutional identifier JRC88304 and DOI 10.2791/80171."
+  },
+  {
+    "key": "NI13",
+    "verification_route": "Crossref",
+    "observed_title": "A method for taxonomy development and its application in information systems",
+    "evidence_url": "https://api.crossref.org/works/10.1057/ejis.2012.26",
+    "observed_year": "2013",
+    "first_registered_author": "Nickerson",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CA13",
+    "verification_route": "Crossref",
+    "observed_title": "“Best fit” framework synthesis: refining the method",
+    "evidence_url": "https://api.crossref.org/works/10.1186/1471-2288-13-37",
+    "observed_year": "2013",
+    "first_registered_author": "Carroll",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UNEVOC",
+    "verification_route": "Originating page or file",
+    "observed_title": "Open Licensing of Educational Resources",
+    "evidence_url": "https://connect.unevoc.unesco.org/home/Open+Licensing+of+Educational+Resources",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "MICHAELS",
+    "verification_route": "Crossref",
+    "observed_title": "The Functional Method of Comparative Law",
+    "evidence_url": "https://api.crossref.org/works/10.1093/oxfordhb/9780198810230.013.11",
+    "observed_year": "2019",
+    "first_registered_author": "Michaels",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CK19",
+    "verification_route": "Crossref",
+    "observed_title": "Efficacy of Open Textbook Adoption on Learning Performance and Course Withdrawal Rates: A Meta-Analysis",
+    "evidence_url": "https://api.crossref.org/works/10.1177/2332858419872212",
+    "observed_year": "2019",
+    "first_registered_author": "Clinton",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "TL23",
+    "verification_route": "Crossref",
+    "observed_title": "Are open educational resources (OER) and practices (OEP) effective in improving learning achievement? A meta-analysis and research synthesis",
+    "evidence_url": "https://api.crossref.org/works/10.1186/s41239-023-00424-3",
+    "observed_year": "2023",
+    "first_registered_author": "Tlili",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "TL25",
+    "verification_route": "Crossref",
+    "observed_title": "Uncovering the black box effect of Open Educational Resources (OER) and practices (OEP): a meta-analysis and meta-synthesis from the perspective of activity theory",
+    "evidence_url": "https://api.crossref.org/works/10.1057/s41599-025-04644-y",
+    "observed_year": "2025",
+    "first_registered_author": "Tlili",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "RO11",
+    "verification_route": "Crossref",
+    "observed_title": "Development of a framework to identify research gaps from systematic reviews",
+    "evidence_url": "https://api.crossref.org/works/10.1016/j.jclinepi.2011.06.009",
+    "observed_year": "2011",
+    "first_registered_author": "Robinson",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SN16",
+    "verification_route": "Crossref",
+    "observed_title": "Evidence & Gap Maps: A tool for promoting evidence informed policy and strategic research agendas",
+    "evidence_url": "https://api.crossref.org/works/10.1016/j.jclinepi.2016.05.015",
+    "observed_year": "2016",
+    "first_registered_author": "Snilstveit",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SDG4",
+    "verification_route": "Originating page or file",
+    "observed_title": "Goal 4 | Department of Economic and Social Affairs",
+    "evidence_url": "https://sdgs.un.org/goals/goal4",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SDG17",
+    "verification_route": "Originating page or file",
+    "observed_title": "Goal 17 | Department of Economic and Social Affairs",
+    "evidence_url": "https://sdgs.un.org/goals/goal17",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "YA25",
+    "verification_route": "Crossref",
+    "observed_title": "Distinguishing performance gains from learning when using generative AI",
+    "evidence_url": "https://api.crossref.org/works/10.1038/s44159-025-00467-5",
+    "observed_year": "2025",
+    "first_registered_author": "Yan",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "W18",
+    "verification_route": "Crossref",
+    "observed_title": "Defining OER-Enabled Pedagogy",
+    "evidence_url": "https://api.crossref.org/works/10.19173/irrodl.v19i4.3601",
+    "observed_year": "2018",
+    "first_registered_author": "Wiley",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CR17",
+    "verification_route": "Crossref",
+    "observed_title": "Openness and Praxis: Exploring the Use of Open Educational Practices in Higher Education",
+    "evidence_url": "https://api.crossref.org/works/10.19173/irrodl.v18i5.3096",
+    "observed_year": "2017",
+    "first_registered_author": "Cronin",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "DKUGP",
+    "verification_route": "Originating page or file",
+    "observed_title": "CIHE-DKU Perspectives 8_13NOV2017.pdf",
+    "evidence_url": "https://today.duke.edu/sites/default/files/legacy-files/CIHE_DKU.pdf",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "H16",
+    "verification_route": "Crossref",
+    "observed_title": "Open educational resources and college textbook choices: a review of research on efficacy and perceptions",
+    "evidence_url": "https://api.crossref.org/works/10.1007/s11423-016-9434-9",
+    "observed_year": "2016",
+    "first_registered_author": "Hilton",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CP24",
+    "verification_route": "Crossref",
+    "observed_title": "The impact of open educational resources on student achievement: A meta-analysis",
+    "evidence_url": "https://api.crossref.org/works/10.1016/j.ijer.2024.102365",
+    "observed_year": "2024",
+    "first_registered_author": "Cho",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "AN26",
+    "verification_route": "Crossref",
+    "observed_title": "Open Educational Practices as Digital Public Goods: Promoting Resilience, Equity and Innovation in Higher Education Ecosystems",
+    "evidence_url": "https://api.crossref.org/works/10.5334/jime.1021",
+    "observed_year": "2026",
+    "first_registered_author": "Atenas",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UDC",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "OER Dynamic Coalition | UNESCO",
+    "evidence_url": "https://www.unesco.org/en/open-educational-resources/oer-dynamic-coalition",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "OERCOM",
+    "verification_route": "Originating page or file",
+    "observed_title": "Platforms, Tools and Training | ISKME",
+    "evidence_url": "https://www.iskme.org/platforms-tools-and-training/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "MIT",
+    "verification_route": "Originating page or file",
+    "observed_title": "OpenCourseWare makes its debut | MIT News | Massachusetts Institute of Technology",
+    "evidence_url": "https://news.mit.edu/2002/ocw",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "RICE",
+    "verification_route": "Originating page or file",
+    "observed_title": "OpenStax celebrates 25 years of transforming education | Rice News | News and Media Relations | Rice University",
+    "evidence_url": "https://news.rice.edu/news/2024/openstax-celebrates-25-years-transforming-education",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CCED",
+    "verification_route": "Originating page or file",
+    "observed_title": "5.1 OER, Open Textbooks, and Open Courses - Creative Commons",
+    "evidence_url": "https://creativecommons.org/course/cc-cert-edu/unit-5-cc-for-educators/5-1-oer-open-textbooks-and-open-courses/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UOER",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "Open Educational Resources | UNESCO",
+    "evidence_url": "https://www.unesco.org/en/open-educational-resources",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "CT07",
+    "verification_route": "Originating page or file",
+    "observed_title": "Read the Declaration – Cape Town Open Education Declaration",
+    "evidence_url": "https://www.capetowndeclaration.org/read/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "LIB",
+    "verification_route": "Originating page or file",
+    "observed_title": "Strategic Plan | LibreTexts",
+    "evidence_url": "https://www.libretexts.org/strategic-plan",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "H5P",
+    "verification_route": "Originating page or file",
+    "observed_title": "About the project | H5P",
+    "evidence_url": "https://h5p.org/about-the-project",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UDL25",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "Open Educational Resources Spotlighted as Digital Public Goods at",
+    "evidence_url": "https://www.unesco.org/en/articles/open-educational-resources-spotlighted-digital-public-goods-digital-learning-week-2025",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "UCOURSE",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "Gmail - [oer-dc] December 2025 OER Dynamic Coalition Update / Bulletin de la Coalition Dynamique sur les REL - décembre 2025",
+    "evidence_url": "https://www.unesco.org/sites/default/files/medias/fichiers/2026/06/oer_dc_update_december_2025.pdf",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "UST",
+    "verification_route": "Originating page or file",
+    "observed_title": "Open Educational Resources Statistics | UNESCO",
+    "evidence_url": "https://www.unesco.org/en/open-educational-resources/statistics",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UCH",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "UNESCO Chairs and UNITWIN Networks | UNESCO",
+    "evidence_url": "https://www.unesco.org/en/unitwin",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "IITE",
+    "verification_route": "Originating page or file",
+    "observed_title": "Guidelines for Open Educational Resources (OER) in Higher Education – UNESCO IITE",
+    "evidence_url": "https://iite.unesco.org/publications/3214729/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "ICHEI",
+    "verification_route": "Originating page or file",
+    "observed_title": "About Us-UNESCO-ICHEI",
+    "evidence_url": "https://www.ichei.org/en/about/about-us/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "IRCAI",
+    "verification_route": "Originating page or file",
+    "observed_title": "UNESCO Director-General and President of Slovenia inaugurate first",
+    "evidence_url": "https://www.unesco.org/en/articles/unesco-director-general-and-president-slovenia-inaugurate-first-research-centre-artificial",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UNOE",
+    "verification_route": "Originating page or file",
+    "observed_title": "Nantes Université, France - unitwin-unoe",
+    "evidence_url": "https://unitwin-unoe.org/members-universities/nantes-university/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UCT",
+    "verification_route": "Originating page or file",
+    "observed_title": "UNESCO Chair in Open Education and Social Justice | Digital Open Textbooks for Development",
+    "evidence_url": "https://cilt.uct.ac.za/dot4d/articles/2026-03-09-unesco-chair-open-education-and-social-justice",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "TIPS",
+    "verification_route": "Commonwealth of Learning catalogue",
+    "observed_title": "Quality Assurance Guidelines for Open Educational Resources: TIPS Framework",
+    "evidence_url": "https://oasis.col.org/server/api/core/items/24c2ecea-47d0-4a66-bcba-9c45eeaf756c",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The catalogue short title differs from the wording on the PDF. The edition is identified as version 2.0."
+  },
+  {
+    "key": "DPG",
+    "verification_route": "Originating page or file",
+    "observed_title": "Digital Public Goods Alliance",
+    "evidence_url": "https://www.digitalpublicgoods.net/standard",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "ROCRATE",
+    "verification_route": "Originating page or file",
+    "observed_title": "RO-Crate Technical Overview | Research Object Crate (RO-Crate)",
+    "evidence_url": "https://www.researchobject.org/ro-crate/technical_overview",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "WCAG",
+    "verification_route": "Originating page or file",
+    "observed_title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "evidence_url": "https://www.w3.org/TR/WCAG22/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SCHEMA",
+    "verification_route": "Originating page or file",
+    "observed_title": "LearningResource - Schema.org Type",
+    "evidence_url": "https://schema.org/LearningResource",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CRO",
+    "verification_route": "Originating page or file",
+    "observed_title": "Croissant Format Specification | Croissant site",
+    "evidence_url": "https://docs.mlcommons.org/croissant/docs/croissant-spec-1.1.html",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "OU",
+    "verification_route": "Originating page or file",
+    "observed_title": "OER Hub | Institute of Educational Technology, The Open University",
+    "evidence_url": "https://iet.open.ac.uk/oerhub",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "OEGL",
+    "verification_route": "Originating page or file",
+    "observed_title": "About Us – OEGlobal",
+    "evidence_url": "https://www.oeglobal.org/about-us/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "OERA",
+    "verification_route": "Originating page or file",
+    "observed_title": "OER Africa – Saide",
+    "evidence_url": "https://saide.org.za/programmes/oer-africa/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CARP",
+    "verification_route": "Originating page or file",
+    "observed_title": "https://carpentries.org/about-us/",
+    "evidence_url": "https://carpentries.org/about/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "TURING",
+    "verification_route": "Originating page or file",
+    "observed_title": "Content License: Creative Commons Attribution 4.0 International (CC-BY-4.0)",
+    "evidence_url": "https://book.the-turing-way.org/collaboration/collaboration/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "IGHECULT",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 2 – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-2/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "AB11",
+    "verification_route": "Crossref",
+    "observed_title": "Boundary Crossing and Boundary Objects",
+    "evidence_url": "https://api.crossref.org/works/10.3102/0034654311404435",
+    "observed_year": "2011",
+    "first_registered_author": "Akkerman",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "IGHETANCI",
+    "verification_route": "Originating page or file",
+    "observed_title": "Prof Wenting Ji – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/prof-wenting-ji/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "DS21",
+    "verification_route": "Crossref",
+    "observed_title": "Datasheets for datasets",
+    "evidence_url": "https://api.crossref.org/works/10.1145/3458723",
+    "observed_year": "2021",
+    "first_registered_author": "Gebru",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CARE",
+    "verification_route": "Crossref",
+    "observed_title": "The CARE Principles for Indigenous Data Governance",
+    "evidence_url": "https://api.crossref.org/works/10.5334/dsj-2020-043",
+    "observed_year": "2020",
+    "first_registered_author": "Carroll",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "MC19",
+    "verification_route": "Crossref",
+    "observed_title": "Model Cards for Model Reporting",
+    "evidence_url": "https://api.crossref.org/works/10.1145/3287560.3287596",
+    "observed_year": "2019",
+    "first_registered_author": "Mitchell",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "QUARTO",
+    "verification_route": "Originating page or file",
+    "observed_title": "Frequently Asked Questions – Quarto",
+    "evidence_url": "https://quarto.org/docs/faq/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CARPREL",
+    "verification_route": "DataCite",
+    "observed_title": "swcarpentry/python-novice-gapminder: Software Carpentry: Plotting and Programming in Python",
+    "evidence_url": "https://api.datacite.org/dois/10.5281/zenodo.7886941",
+    "observed_year": "2023",
+    "first_registered_author": "Lee, Allen",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "GAPDATA",
+    "verification_route": "Originating page or file",
+    "observed_title": "python-novice-gapminder/data/gapminder_gdp_oceania.csv at 2023.05 · swcarpentry/python-novice-gapminder · GitHub",
+    "evidence_url": "https://github.com/swcarpentry/python-novice-gapminder/blob/2023.05/data/gapminder_gdp_oceania.csv",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "OPENSTAXSOC",
+    "verification_route": "Originating page or file",
+    "observed_title": "Preface - Introduction to Sociology 3e | OpenStax",
+    "evidence_url": "https://openstax.org/books/introduction-sociology-3e/pages/preface",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "OUETH",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "Ethics in real life | OpenLearn - Open University",
+    "evidence_url": "https://www.open.edu/openlearn/history-the-arts/philosophy/ethics-real-life",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "MITVIDEO",
+    "verification_route": "Originating page or file",
+    "observed_title": "The Geometry of Linear Equations | Linear Algebra | Mathematics | MIT OpenCourseWare",
+    "evidence_url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/the-geometry-of-linear-equations/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "H5PFILM",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "Appendix E: Chapter 7 Interactive Design Examples – AI in Education: Ethics, Literacy, and Interactive Design",
+    "evidence_url": "https://ecampusontario.pressbooks.pub/aiineducation/back-matter/appendix-e/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "PHETA11Y",
+    "verification_route": "Originating page or file",
+    "observed_title": "A11y View: Circuit Construction Kit: DC",
+    "evidence_url": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/1.2.3/circuit-construction-kit-dc_a11y_view.html",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "PHETDES",
+    "verification_route": "Originating page or file",
+    "observed_title": "Microsoft Word - PhET Design Process.docx",
+    "evidence_url": "https://phet.colorado.edu/publications/phet_design_process.pdf",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "PHETLIC",
+    "verification_route": "Originating page or file",
+    "observed_title": "Licensing Information | PhET Simulations",
+    "evidence_url": "https://phet.colorado.edu/en/licensing",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "PORTALDB",
+    "verification_route": "Figshare item API",
+    "observed_title": "Portal Project Teaching Database",
+    "evidence_url": "https://api.figshare.com/v2/articles/1314459",
+    "observed_year": "",
+    "first_registered_author": "Morgan Ernest",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "DCECOL",
+    "verification_route": "Originating page or file",
+    "observed_title": "Ecology Workshop Overview: Workshop Data",
+    "evidence_url": "https://datacarpentry.github.io/ecology-workshop/instructor/data.html",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SMOLC",
+    "verification_route": "Originating page or file",
+    "observed_title": "Welcome to the 🤗 smol-course · Hugging Face",
+    "evidence_url": "https://huggingface.co/learn/smol-course/en/unit0/1",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SMOLM",
+    "verification_route": "Originating page or file",
+    "observed_title": "HuggingFaceTB/SmolLM2-135M-Instruct · Hugging Face",
+    "evidence_url": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CARPALT",
+    "verification_route": "Originating page or file",
+    "observed_title": "Edited Alt Text proposal for line 41 by AbigailNorris · Pull Request #675 · swcarpentry/python-novice-gapminder · GitHub",
+    "evidence_url": "https://github.com/swcarpentry/python-novice-gapminder/pull/675",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "HF",
+    "verification_route": "Originating page or file",
+    "observed_title": "Model Cards · Hugging Face",
+    "evidence_url": "https://huggingface.co/docs/hub/main/model-cards",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "HFD",
+    "verification_route": "Originating page or file",
+    "observed_title": "Repository Cards · Hugging Face",
+    "evidence_url": "https://huggingface.co/docs/huggingface_hub/package_reference/cards",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "KAG",
+    "verification_route": "Originating page or file",
+    "observed_title": "Data cleaning | Kaggle",
+    "evidence_url": "https://www.kaggle.com/competitions/data-cleaning/rules",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "DEV",
+    "verification_route": "Event rule page",
+    "observed_title": "OpenD/I: Shaping Data & Infrastructure for the next 10-20 Years — Rules",
+    "evidence_url": "https://open.devpost.com/rules",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": "Event-specific intellectual-property rules. They apply to this OpenD/I event."
+  },
+  {
+    "key": "ETH",
+    "verification_route": "Originating page or file",
+    "observed_title": "Ethereum development documentation | ethereum.org",
+    "evidence_url": "https://ethereum.org/developers/docs/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SPEED",
+    "verification_route": "Originating page or file",
+    "observed_title": "Speedrun Ethereum: Learn Solidity Development Through Interactive Challenges",
+    "evidence_url": "https://speedrunethereum.com/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "BANK",
+    "verification_route": "Originating page or file",
+    "observed_title": "GitHub - bankless-academy/bankless-academy: Bankless Academy: public good scaling web3 education! · GitHub",
+    "evidence_url": "https://github.com/bankless-academy/bankless-academy",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CCFAQ",
+    "verification_route": "Originating page or file",
+    "observed_title": "Frequently Asked Questions - Creative Commons",
+    "evidence_url": "https://creativecommons.org/faq/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SPRING",
+    "verification_route": "Originating page or file",
+    "observed_title": "Third-party permissions | Policies | Springer Nature",
+    "evidence_url": "https://www.springernature.com/gp/policies/editorial-policies/third-party-permissions",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "BERNE",
+    "verification_route": "Originating page or file",
+    "observed_title": "Summary of the Berne Convention for the Protection of Literary and Artistic Works (1886)",
+    "evidence_url": "https://www.wipo.int/en/web/treaties/ip/berne/summary_berne",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "FAFREE",
+    "verification_route": "Originating page or file",
+    "observed_title": "Free License | Font Awesome",
+    "evidence_url": "https://fontawesome.com/license/free",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CCBY4",
+    "verification_route": "Originating page or file",
+    "observed_title": "Deed - Attribution 4.0 International - Creative Commons",
+    "evidence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "OSLIC",
+    "verification_route": "Indexed issuing-body publication",
+    "observed_title": "OpenStax textbook licensing and customization",
+    "evidence_url": "https://help.openstax.org/s/article/Openstax-textbook-licensing-and-customization?language=en_US",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "REUSE",
+    "verification_route": "Originating page or file",
+    "observed_title": "REUSE Specification – Version 3.3 | REUSE",
+    "evidence_url": "https://reuse.software/spec-3.3/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "ACMOA",
+    "verification_route": "Indexed issuing-body publication",
+    "observed_title": "Author Rights and Process",
+    "evidence_url": "https://libraries.acm.org/binaries/content/assets/libraries/corporate-libraries/acm_open_brochure2024.pdf#page=9",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": "The ACM brochure, p. 9, is cited for license choice under the programme. The individual paper carries its own license."
+  },
+  {
+    "key": "OSILIC",
+    "verification_route": "Originating page or file",
+    "observed_title": "Licenses – Open Source Initiative",
+    "evidence_url": "https://opensource.org/licenses",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "EUDB",
+    "verification_route": "Originating page or file",
+    "observed_title": "Directive - 96/9 - EN - EUR-Lex",
+    "evidence_url": "https://eur-lex.europa.eu/eli/dir/1996/9/oj",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "TAPTERMS",
+    "verification_route": "Originating page or file",
+    "observed_title": "Terms of Service | TapNow",
+    "evidence_url": "https://www.tapnow.ai/terms-of-service",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "MITNEWS",
+    "verification_route": "Originating page or file",
+    "observed_title": "Terms of Use | MIT News | Massachusetts Institute of Technology",
+    "evidence_url": "https://news.mit.edu/terms-of-use",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CCSA",
+    "verification_route": "Originating page or file",
+    "observed_title": "Compatible Licenses - Creative Commons",
+    "evidence_url": "https://creativecommons.org/compatible-licenses/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "FAIR",
+    "verification_route": "Crossref",
+    "observed_title": "The FAIR Guiding Principles for scientific data management and stewardship",
+    "evidence_url": "https://api.crossref.org/works/10.1038/sdata.2016.18",
+    "observed_year": "2016",
+    "first_registered_author": "Wilkinson",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SPDX",
+    "verification_route": "Originating page or file",
+    "observed_title": "SPDX License List | Software Package Data Exchange (SPDX)",
+    "evidence_url": "https://spdx.org/licenses/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "USLAW",
+    "verification_route": "Originating page or file",
+    "observed_title": "Chapter 1 - Circular 92 | U.S. Copyright Office",
+    "evidence_url": "https://www.copyright.gov/title17/92chap1.html",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CNLAW",
+    "verification_route": "Originating page or file",
+    "observed_title": "Copyright Law of the People’s Republic of China, China, WIPO Lex",
+    "evidence_url": "https://www.wipo.int/wipolex/en/legislation/details/21065",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "EUDSM",
+    "verification_route": "Originating page or file",
+    "observed_title": "Directive - 2019/790 - EN - dsm - EUR-Lex",
+    "evidence_url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "INLAW",
+    "verification_route": "Indexed statutory text",
+    "observed_title": "The Copyright Act, 1957",
+    "evidence_url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile#page=34",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "NPHB",
+    "verification_route": "Originating page or file",
+    "observed_title": "Main Track Handbook 2026",
+    "evidence_url": "https://neurips.cc/Conferences/2026/MainTrackHandbook",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "NPCODE",
+    "verification_route": "Originating page or file",
+    "observed_title": "Paper Information / Code Submission Policy",
+    "evidence_url": "https://neurips.cc/public/guides/CodeSubmissionPolicy",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SDPOL",
+    "verification_route": "Originating page or file",
+    "observed_title": "Data Policies | Scientific Data",
+    "evidence_url": "https://www.nature.com/sdata/policies/data-policies?error=cookies_not_supported&code=91187209-a2e4-42f5-a18d-2966bb5a5923",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SDREP",
+    "verification_route": "Originating page or file",
+    "observed_title": "Data Repository Guidance | Scientific Data",
+    "evidence_url": "https://www.nature.com/sdata/policies/repositories?error=cookies_not_supported&code=3fe836ae-d4ac-4a1d-9aa9-f69ceb8746d1",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "BCA11",
+    "verification_route": "Originating page or file",
+    "observed_title": "Accessibility Toolkit – 2nd Edition – Open Textbook",
+    "evidence_url": "https://opentextbc.ca/accessibilitytoolkit/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SCIELO",
+    "verification_route": "Indexed issuing-body publication",
+    "observed_title": "Criteria, policy and procedures for admission and permanence of journals in the SciELO Brazil Collection",
+    "evidence_url": "https://wp.scielo.org/wp-content/uploads/20240900-Criteria-SciELO-Brazil-en.pdf#page=1",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "CGO",
+    "verification_route": "Originating page or file",
+    "observed_title": "CGO 2025 - Artifact Evaluation - CGO 2025",
+    "evidence_url": "https://2025.cgo.org/track/cgo-2025-artifact-evaluation",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CHOOS",
+    "verification_route": "Originating page or file",
+    "observed_title": "Choose an open source license | Choose a License",
+    "evidence_url": "https://choosealicense.com/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "MDL",
+    "verification_route": "Originating page or file",
+    "observed_title": "[1903.12262] Towards Standardization of Data Licenses: The Montreal Data License",
+    "evidence_url": "https://arxiv.org/abs/1903.12262",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SCIDB",
+    "verification_route": "Originating page or file",
+    "observed_title": "ScienceDB",
+    "evidence_url": "https://www.scidb.cn/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "EUROPEANA",
+    "verification_route": "Issuing-body page",
+    "observed_title": "Understanding the rights statements used by Europeana",
+    "evidence_url": "https://pro.europeana.eu/index.php/page/available-rights-statements",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "IASA",
+    "verification_route": "Indexed issuing-body publication",
+    "observed_title": "Ethical Principles for Sound and Audiovisual Archives",
+    "evidence_url": "https://www.iasa-web.org/ethical-principles",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "IITVIDEO",
+    "verification_route": "Indexed issuing-body publication",
+    "observed_title": "The Spoken Tutorial Project",
+    "evidence_url": "https://www.it.iitb.ac.in/nmeict/pdfs/brouchure_5000031.pdf#page=1",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "OUCOPY",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "Copyright of OpenLearn | About The Open University",
+    "evidence_url": "https://about.open.ac.uk/strategy-and-policies/policies-and-statements/copyright-openlearn",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "GLAM",
+    "verification_route": "Originating page or file",
+    "observed_title": "GLAM/Newsletter - Outreach Wiki",
+    "evidence_url": "https://outreach.wikimedia.org/wiki/GLAM/Newsletter",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "USAI",
+    "verification_route": "Originating page or file",
+    "observed_title": "NewsNet Issue 1060 | U.S. Copyright Office",
+    "evidence_url": "https://www.copyright.gov/newsnet/2025/1060.html",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "IGHEASYNC",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 8: Moving Beyond Homework – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-8/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "IGHEFEED",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 6: Feedback Literacy – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-6/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "GHA",
+    "verification_route": "Originating page or file",
+    "observed_title": "Workflows and actions - GitHub Docs",
+    "evidence_url": "https://docs.github.com/en/actions/concepts/workflows-and-actions",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "ZEN",
+    "verification_route": "Issuing-body page",
+    "observed_title": "Enable a repository",
+    "evidence_url": "https://help.zenodo.org/docs/vcs/enable-repository/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "RE23",
+    "verification_route": "Conference paper",
+    "observed_title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "evidence_url": "https://openreview.net/pdf?id=WE_vluYUL-X",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "ST24",
+    "verification_route": "Crossref",
+    "observed_title": "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models",
+    "evidence_url": "https://api.crossref.org/works/10.18653/v1/2024.naacl-long.347",
+    "observed_year": "2024",
+    "first_registered_author": "Shao",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "MO22",
+    "verification_route": "Crossref",
+    "observed_title": "Towards hybrid <scp>human‐AI</scp> learning technologies",
+    "evidence_url": "https://api.crossref.org/works/10.1111/ejed.12527",
+    "observed_year": "2022",
+    "first_registered_author": "Molenaar",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CU25",
+    "verification_route": "Crossref",
+    "observed_title": "The interplay of learning, analytics and artificial intelligence in education: A vision for hybrid intelligence",
+    "evidence_url": "https://api.crossref.org/works/10.1111/bjet.13514",
+    "observed_year": "2024",
+    "first_registered_author": "Cukurova",
+    "retrieval": "Recorded",
+    "verification_note": "Published online 14 August 2024. March 2025 is the year of the cited issue, vol. 56(2), pp. 469–488."
+  },
+  {
+    "key": "HFA",
+    "verification_route": "Originating page or file",
+    "observed_title": "Upload files to the Hub · Hugging Face",
+    "evidence_url": "https://huggingface.co/docs/huggingface_hub/main/guides/upload",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "FFMPEG",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "FFmpeg Filters Documentation",
+    "evidence_url": "https://ffmpeg.org/ffmpeg-filters.html",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "REMO",
+    "verification_route": "Originating page or file",
+    "observed_title": "Exporting subtitles | Remotion",
+    "evidence_url": "https://www.remotion.dev/docs/captions/exporting",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "TAPAG",
+    "verification_route": "Originating page or file",
+    "observed_title": "TapNow Docs | E-commerce AI Workspace Documentation",
+    "evidence_url": "https://docs.tapnow.ai/en/docs/agent/tapnow-agent",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "TAPVID",
+    "verification_route": "Originating page or file",
+    "observed_title": "TapNow Docs | E-commerce AI Workspace Documentation",
+    "evidence_url": "https://docs.tapnow.ai/en/docs/canvas/generate-and-edit-video",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "TAPMCP",
+    "verification_route": "Originating page or file",
+    "observed_title": "TapNow Docs | E-commerce AI Workspace Documentation",
+    "evidence_url": "https://docs.tapnow.ai/en/docs/mcp/use-tapnow-in-other-agents",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "TAPPUB",
+    "verification_route": "Originating page or file",
+    "observed_title": "TapNow Docs | E-commerce AI Workspace Documentation",
+    "evidence_url": "https://docs.tapnow.ai/en/docs/publish/publish-to-taptv",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "LANG",
+    "verification_route": "Originating page or file",
+    "observed_title": "Interrupts - Docs by LangChain",
+    "evidence_url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UG23",
+    "verification_route": "Originating page or file",
+    "observed_title": "Guidance for generative AI in education and research | UNESCO",
+    "evidence_url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UC24",
+    "verification_route": "Originating page or file",
+    "observed_title": "AI competency framework for teachers | UNESCO",
+    "evidence_url": "https://www.unesco.org/en/articles/ai-competency-framework-teachers",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "VA24",
+    "verification_route": "Crossref",
+    "observed_title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+    "evidence_url": "https://api.crossref.org/works/10.1038/s41562-024-02024-1",
+    "observed_year": "2024",
+    "first_registered_author": "Vaccaro",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "AS11",
+    "verification_route": "Crossref",
+    "observed_title": "Generating Research Questions Through Problematization",
+    "evidence_url": "https://api.crossref.org/works/10.5465/amr.2009.0188",
+    "observed_year": "2011",
+    "first_registered_author": "Alvesson",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "KE25",
+    "verification_route": "Crossref",
+    "observed_title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+    "evidence_url": "https://api.crossref.org/works/10.1038/s41598-025-97652-6",
+    "observed_year": "2025",
+    "first_registered_author": "Kestin",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "DH24",
+    "verification_route": "Crossref",
+    "observed_title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+    "evidence_url": "https://api.crossref.org/works/10.1126/sciadv.adn5290",
+    "observed_year": "2024",
+    "first_registered_author": "Doshi",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "SW25",
+    "verification_route": "Crossref",
+    "observed_title": "The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies",
+    "evidence_url": "https://api.crossref.org/works/10.1038/s41586-025-09442-9",
+    "observed_year": "2025",
+    "first_registered_author": "Swanson",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "YA24",
+    "verification_route": "Crossref",
+    "observed_title": "Promises and challenges of generative artificial intelligence for human learning",
+    "evidence_url": "https://api.crossref.org/works/10.1038/s41562-024-02004-5",
+    "observed_year": "2024",
+    "first_registered_author": "Yan",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "BC02",
+    "verification_route": "Crossref",
+    "observed_title": "When and where do we apply what we learn?: A taxonomy for far transfer.",
+    "evidence_url": "https://api.crossref.org/works/10.1037/0033-2909.128.4.612",
+    "observed_year": "2002",
+    "first_registered_author": "Barnett",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "GALE13",
+    "verification_route": "Crossref",
+    "observed_title": "Using the framework method for the analysis of qualitative data in multi-disciplinary health research",
+    "evidence_url": "https://api.crossref.org/works/10.1186/1471-2288-13-117",
+    "observed_year": "2013",
+    "first_registered_author": "Gale",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "MC24",
+    "verification_route": "Crossref",
+    "observed_title": "Artificial intelligence and illusions of understanding in scientific research",
+    "evidence_url": "https://api.crossref.org/works/10.1038/s41586-024-07146-0",
+    "observed_year": "2024",
+    "first_registered_author": "Messeri",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "HOLL14",
+    "verification_route": "Crossref",
+    "observed_title": "Cost-Effectiveness Analysis in Practice",
+    "evidence_url": "https://api.crossref.org/works/10.3102/0162373713511850",
+    "observed_year": "2014",
+    "first_registered_author": "Hollands",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "HHPY14",
+    "verification_route": "Crossref",
+    "observed_title": "Causal Inference in Conjoint Analysis: Understanding Multidimensional Choices via Stated Preference Experiments",
+    "evidence_url": "https://api.crossref.org/works/10.1093/pan/mpt024",
+    "observed_year": "2014",
+    "first_registered_author": "Hainmueller",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "HA26",
+    "verification_route": "Crossref",
+    "observed_title": "Artificial intelligence tools expand scientists’ impact but contract science’s focus",
+    "evidence_url": "https://api.crossref.org/works/10.1038/s41586-025-09922-y",
+    "observed_year": "2026",
+    "first_registered_author": "Hao",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "IGHEAUTH",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 10: Authentic Assessment – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-10/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "Publisher displays the DOI registered for the other title. Cite the checked title-page URL and inspect the two-source concordance."
+  },
+  {
+    "key": "IGHEMETA",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 9: Metacognition in Higher Education – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-9/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "Publisher displays the DOI registered for the other title. Cite the checked title-page URL and inspect the two-source concordance."
+  },
+  {
+    "key": "UZ13",
+    "verification_route": "Crossref",
+    "observed_title": "Atypical Combinations and Scientific Impact",
+    "evidence_url": "https://api.crossref.org/works/10.1126/science.1240474",
+    "observed_year": "2013",
+    "first_registered_author": "Uzzi",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "PE20",
+    "verification_route": "Crossref",
+    "observed_title": "Updated methodological guidance for the conduct of scoping reviews",
+    "evidence_url": "https://api.crossref.org/works/10.11124/JBIES-20-00167",
+    "observed_year": "2020",
+    "first_registered_author": "Peters",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "TR18",
+    "verification_route": "Crossref",
+    "observed_title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+    "evidence_url": "https://api.crossref.org/works/10.7326/M18-0850",
+    "observed_year": "2018",
+    "first_registered_author": "Tricco",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "RS21",
+    "verification_route": "Crossref",
+    "observed_title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+    "evidence_url": "https://api.crossref.org/works/10.1186/s13643-020-01542-z",
+    "observed_year": "2021",
+    "first_registered_author": "Rethlefsen",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "WW02",
+    "verification_route": "Originating page or file",
+    "observed_title": "\"ANALYZING THE PAST TO PREPARE FOR THE FUTURE: WRITING A LITERATURE REV\" by Jane Webster and Richard T. Watson",
+    "evidence_url": "https://aisel.aisnet.org/misq/vol26/iss2/3/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "IGHEWORK",
+    "verification_route": "Originating page or file",
+    "observed_title": "Our Work – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/our-work/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "CROSSIG",
+    "verification_route": "Crossref prefix query",
+    "observed_title": "Crossref works registered under prefix 10.67039",
+    "evidence_url": "https://api.crossref.org/prefixes/10.67039/works?rows=100",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "Machine-readable registry response for the prefix. Study observations use the six archived, title-specific publisher/registry comparisons."
+  },
+  {
+    "key": "NEOREV",
+    "verification_route": "Originating page or file",
+    "observed_title": "nature-review-skill/README.md at main · NeoVand/nature-review-skill · GitHub",
+    "evidence_url": "https://github.com/NeoVand/nature-review-skill/blob/main/README.md",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "NPCK",
+    "verification_route": "Originating page or file",
+    "observed_title": "PaperInformation / PaperChecklist",
+    "evidence_url": "https://neurips.cc/public/guides/PaperChecklist",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "SCHDATA",
+    "verification_route": "Originating page or file",
+    "observed_title": "Dataset - Schema.org Type",
+    "evidence_url": "https://schema.org/Dataset",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "LAI",
+    "verification_route": "Indexed issuing-body publication",
+    "observed_title": "AI Policy | LibreTexts Insight",
+    "evidence_url": "https://commons.libretexts.org/insight/ai-policy",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "PRESS",
+    "verification_route": "Issuing-body page via web index",
+    "observed_title": "Pressbooks Directory",
+    "evidence_url": "https://directory.pressbooks.pub/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "KOL",
+    "verification_route": "Originating page or file",
+    "observed_title": "About Kolibri - Learning Equality",
+    "evidence_url": "https://learningequality.org/kolibri/about-kolibri/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "V3D",
+    "verification_route": "Originating page or file",
+    "observed_title": "GitHub - realvjy/3dicons: Beautifully crafted open-source 3d icons. 100+ unique icons in 4 styles and 3 camera angle. · GitHub",
+    "evidence_url": "https://github.com/realvjy/3dicons",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "V3DL",
+    "verification_route": "Originating page or file",
+    "observed_title": "3dicons/LICENSE at develop · realvjy/3dicons · GitHub",
+    "evidence_url": "https://github.com/realvjy/3dicons/blob/develop/LICENSE",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "DRAWIO",
+    "verification_route": "Originating page or file",
+    "observed_title": "GitHub - jgraph/drawio: draw.io is a JavaScript, client-side editor for general diagramming. · GitHub",
+    "evidence_url": "https://github.com/jgraph/drawio",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "UNART25",
+    "verification_route": "Issuing institution catalogue",
+    "observed_title": "The Sustainable Development Goals Report 2025",
+    "evidence_url": "https://unstats.un.org/sdgs/report/2025/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": ""
+  },
+  {
+    "key": "UNGUIDE",
+    "verification_route": "Indexed issuing-body publication",
+    "observed_title": "Sustainable Development Goals: Guidelines for the Use of the SDG Logo Including the Colour Wheel and 17 Icons",
+    "evidence_url": "https://www.un.org/sustainabledevelopment/wp-content/uploads/2023/09/E_SDG_Guidelines_Sep20238.pdf#page=1",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Alternative evidence route",
+    "verification_note": "The UN’s indexed PDF identifies the 2023 guidance. The standalone PDF could not be parsed in the direct retrieval."
+  },
+  {
+    "key": "UNFAQ",
+    "verification_route": "Originating page or file",
+    "observed_title": "Communications materials - United Nations Sustainable Development",
+    "evidence_url": "https://www.un.org/sustainabledevelopment/news/communications-material/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "IGHEWG1",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 1 – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-1/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "IGHEWG3",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 3 – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-3/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "IGHEWG4",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 4 – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-4/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The page header is generic. The source path and cited section identify the relevant material."
+  },
+  {
+    "key": "IGHEINT",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 5: Intensive Learning – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-5/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  },
+  {
+    "key": "IGHEASSMT",
+    "verification_route": "Originating page or file",
+    "observed_title": "Lab Report 7: Assessment Literacy – Institute for Global Higher Education | Duke Kunshan University",
+    "evidence_url": "https://ighe.dukekunshan.edu.cn/lab-report-7/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": ""
+  }
+]

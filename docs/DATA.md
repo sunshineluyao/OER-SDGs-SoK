@@ -19,3 +19,7 @@ The original discovery used purposive seeds, citation tracing and targeted verif
 Use `python scripts/query_sources.py` to print each source key and URL. Add `--key MDL` to retrieve one record from the frozen catalog. `--refresh build/live-YYYY-MM-DD` rechecks the six publisher landing pages, the live Crossref prefix and the pinned Gapminder file. Retain the old inputs, compare both snapshots and inspect any changed source before updating an interpretation.
 
 The root code license, scholarly publication terms, source links and individual asset notices are described in THIRD_PARTY.md. The open-data component is a documented research register. The Git release supplies a revision identifier. An independent archive DOI for these registers has not been assigned.
+
+### Checking citation sources today
+
+To request the evidence URL recorded for one item, run `python scripts/refresh_citations.py --key CU25 --out build/live-citation.json`. The `--all` option requests all 178 records with four parallel requests. The output records response status, final URL, available title, date and a checksum of the complete response or a labeled four-megabyte prefix. Inspect the cited passage before revising an interpretation. An HTTP response alone does not establish that a claim is supported.

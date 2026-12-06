@@ -1,8 +1,8 @@
 """Build the editable manuscript and print PDF with live citations and an attached companion."""
-import json, re, subprocess, tempfile
+import json, os, re, subprocess, tempfile
 from copy import deepcopy
 from pathlib import Path
-from zipfile import ZipFile, ZIP_DEFLATED
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 from lxml import etree as E
 import fitz
 ROOT=Path(__file__).resolve().parents[1];STEM="IGHE-OER-Ecosystem-Publication";COMP="IGHE-OER-Companion.zip"
@@ -30,6 +30,7 @@ def update_cell(cell,value):
             run(para,"]")
 
 def build(out,art):
+    export_env={**os.environ,"SOURCE_DATE_EPOCH":"1796515200","TZ":"UTC"}
     manuscript=ROOT/"manuscript"
     parts={p.relative_to(manuscript).as_posix():p.read_bytes() for p in manuscript.rglob("*") if p.is_file()}
     document=E.fromstring(parts["word/document.xml"]);tables=document.findall(".//"+W+"body/"+W+"tbl")
@@ -53,12 +54,16 @@ def build(out,art):
             slug=svg.stem;num=re.fullmatch(r"Figure-(\d)",slug)
             ids=("figure_"+num.group(1),"image"+num.group(1)) if num else (slug,slug)
             emf=temp/(slug+".emf")
-            subprocess.run(["inkscape",str(svg),"--export-text-to-path","--export-type=emf","--export-filename="+str(emf)],stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,check=True)
+            subprocess.run(["inkscape",str(svg),"--export-text-to-path","--export-type=emf","--export-filename="+str(emf)],stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,check=True,env=export_env)
             parts["word/media/"+ids[0]+".svg"]=svg.read_bytes();parts["word/media/"+ids[1]+".emf"]=emf.read_bytes()
         word=out/(STEM+".docx")
         with ZipFile(word,"w",ZIP_DEFLATED,compresslevel=8) as z:
-            for name,b in parts.items():z.writestr(name,b)
-        subprocess.run(["soffice","-env:UserInstallation="+(temp/"lo").as_uri(),"--headless","--convert-to","pdf","--outdir",str(temp),str(word)],check=True,stdout=subprocess.DEVNULL)
+            for name,b in sorted(parts.items()):
+                member=ZipInfo(name,(2026,12,6,0,0,0))
+                member.compress_type=ZIP_DEFLATED
+                member.external_attr=0o644<<16
+                z.writestr(member,b,compresslevel=8)
+        subprocess.run(["soffice","-env:UserInstallation="+(temp/"lo").as_uri(),"--headless","--convert-to","pdf","--outdir",str(temp),str(word)],check=True,stdout=subprocess.DEVNULL,env=export_env)
         with fitz.open(temp/(STEM+".pdf")) as pdf:
             found=0
             for page in pdf:

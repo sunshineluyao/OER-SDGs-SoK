@@ -53,10 +53,18 @@ def main():
             require(list(csv.reader(f))==table["rows"],"Table "+table["id"])
     for row in read_csv(data/"asset_credits.csv"):
         collection=row["collection"];slug=row["asset"]
-        paths=("originals/"+slug+".png","svg-icons/"+slug+".svg") if collection.startswith("3dicons") else ("icon-originals/"+slug+".svg","icon-vectors/"+slug+".json")
+        if collection.startswith("3dicons"):
+            paths=("originals/"+slug+".png","svg-icons/"+slug+".svg")
+        elif collection.startswith("Fluent Emoji"):
+            paths=("fluent-originals/"+slug+".svg","fluent-vectors/"+slug+".json")
+        else:
+            paths=("icon-originals/"+slug+".svg","icon-vectors/"+slug+".json")
         for field,path in zip(("original_sha256","vector_sha256"),paths):
             require(sha((ROOT/"visuals"/path).read_bytes())==row[field],"Asset "+path)
-    print("Verified 178 reference identities, 8 derived CSVs, 16 cases, 18 mapped works, 12 venue examples, 6 IGHE titles, 15 tables and 26 credited icons.")
+    print("Verified 178 reference identities, 8 derived CSVs, 16 cases, 18 mapped works, 12 venue examples, 6 IGHE titles, 15 tables and 40 credited icons.")
+    from check_citations import audit
+    audit(ROOT,out/"citation-audit.csv")
+    identical(out/"citation-audit.csv",ROOT/"docs/citation-audit.csv")
     if not opt.full:return
     from build_packages import build as package
     from build_report import build as report
@@ -80,10 +88,10 @@ def main():
         require(pdf.embfile_get(cname)==(pub/cname).read_bytes(),"Embedded companion")
         actual=[sha(" ".join(pg.get_text().split()).encode()) for pg in pdf]
         expected=read_json(ROOT/"docs/expected-pages.json")
-        require(len(actual)==60,"Page count differs. Verify fonts and LibreOffice before comparing output.")
+        require(len(actual)==len(expected),"Page count differs. Verify fonts and LibreOffice before comparing output.")
         if actual!=expected:
             differences=[i+1 for i,(a,b) in enumerate(zip(actual,expected)) if a!=b]
             raise ValueError("Text or pagination differs on printed PDF pages "+str(differences)+". Check the release's renderer and fonts.")
         require(not any(pg.get_images() for pg in pdf),"PDF contains unexpected raster graphics")
-    print("Rebuilt 9 figures, 15 tables, 24 diagrams.net pages, a 60-page report with companion, and the interactive Space. All 60 page-text fingerprints match.")
+    print("Rebuilt 9 figures, 15 tables, 24 diagrams.net pages, a report with its embedded companion, and the interactive Space. All page-text fingerprints match.")
 if __name__=="__main__":main()

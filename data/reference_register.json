@@ -14,12 +14,12 @@
   {
     "key": "ACMOA",
     "author": "Association for Computing Machinery",
-    "year": "n.d.",
-    "title": "ACM OPEN: Frequently Asked Questions",
-    "venue": "ACM OPEN",
-    "url": "https://prod-libraries.acm.bloomreach.cloud/acmopen/acmopen-faq",
+    "year": "2024",
+    "title": "ACM Open: Author Rights and Process",
+    "venue": "ACM Open brochure, p. 9",
+    "url": "https://libraries.acm.org/binaries/content/assets/libraries/corporate-libraries/acm_open_brochure2024.pdf#page=9",
     "kind": "publisher policy",
-    "locator": "Creative Commons options for authors choosing open access.",
+    "locator": "Author rights and process, p. 9. Choice of Creative Commons licenses for participating authors.",
     "interpretation_limit": "Use the notice on the individual paper.",
     "accessed": "2026-12-06"
   },
@@ -387,13 +387,13 @@
     "key": "DEV",
     "author": "Devpost",
     "year": "n.d.",
-    "title": "Open Hackathon Rules",
-    "venue": "Official event rules",
+    "title": "OpenD/I: Rules",
+    "venue": "Devpost hackathon rules",
     "url": "https://open.devpost.com/rules",
     "kind": "terms",
     "locator": "Event-specific submission and intellectual-property rules",
     "interpretation_limit": "One event is illustrative; judging, prizes and public demos do not certify all submissions as OER.",
-    "accessed": "2026-11-06"
+    "accessed": "2026-12-06"
   },
   {
     "key": "DH24",
@@ -507,10 +507,10 @@
   {
     "key": "EUROPEANA",
     "author": "Europeana",
-    "year": "n.d.",
+    "year": "2024",
     "title": "Understanding the rights statements used by Europeana",
     "venue": "Europeana Pro",
-    "url": "https://pro.europeana.eu/page/available-rights-statements",
+    "url": "https://pro.europeana.eu/index.php/page/available-rights-statements",
     "kind": "documentary standard or exemplar",
     "locator": "Rights labels attached to individual digital objects.",
     "interpretation_limit": "Use within the scope of the named source.",
@@ -1094,13 +1094,13 @@
     "key": "MIT",
     "author": "MIT",
     "year": "2002",
-    "title": "MIT OpenCourseWare",
+    "title": "OpenCourseWare makes its debut",
     "venue": "MIT News",
     "url": "https://news.mit.edu/2002/ocw",
     "kind": "history",
     "locator": "2001 announcement and 30 September 2002 public debut",
     "interpretation_limit": "Announcement and service launch are separate events.",
-    "accessed": "2026-11-06"
+    "accessed": "2026-12-06"
   },
   {
     "key": "MITNEWS",
@@ -1418,13 +1418,13 @@
     "key": "REMO",
     "author": "Remotion",
     "year": "n.d.",
-    "title": "Exporting captions",
+    "title": "Exporting subtitles",
     "venue": "Official technical documentation",
     "url": "https://www.remotion.dev/docs/captions/exporting",
     "kind": "technical_doc",
     "locator": "Caption export and programmable video composition",
     "interpretation_limit": "Software licensing depends on use and organization; captions require human accuracy review.",
-    "accessed": "2026-11-06"
+    "accessed": "2026-12-06"
   },
   {
     "key": "REUSE",
@@ -1754,13 +1754,13 @@
     "key": "TIPS",
     "author": "Kawachi, P.",
     "year": "2014",
-    "title": "The TIPS Framework Version 2.0 Quality Assurance Guidelines for Teachers as Creators of Open Educational Resources",
+    "title": "Quality Assurance Guidelines for Open Educational Resources: TIPS Framework",
     "venue": "CEMCA and Commonwealth of Learning",
     "url": "https://hdl.handle.net/11599/562",
     "kind": "quality_framework",
-    "locator": "Teaching and learning, information and material content, presentation, system technical dimensions",
+    "locator": "Version 2.0. Teaching and learning, information and material content, presentation, and system and technical dimensions.",
     "interpretation_limit": "Commonwealth framework, not a UN agency standard or universal accreditation. The older CEMCA direct PDF link returned 404; persistent repository record supplied.",
-    "accessed": "2026-11-06"
+    "accessed": "2026-12-06"
   },
   {
     "key": "TL23",
@@ -1934,7 +1934,7 @@
     "key": "UNEVOC",
     "author": "UNESCO-UNEVOC",
     "year": "n.d.",
-    "title": "OER: Open Licensing of Educational Content",
+    "title": "Open Licensing of Educational Resources",
     "venue": "UNEVOC International Centre for TVET",
     "url": "https://connect.unevoc.unesco.org/home/Open+Licensing+of+Educational+Resources",
     "kind": "licensing guidance",
@@ -2138,12 +2138,12 @@
     "key": "ZEN",
     "author": "Zenodo",
     "year": "n.d.",
-    "title": "Enable a GitHub repository",
+    "title": "Enable a repository",
     "venue": "Zenodo documentation",
-    "url": "https://help.zenodo.org/docs/github/enable-repository/",
+    "url": "https://help.zenodo.org/docs/vcs/enable-repository/",
     "kind": "technical_doc",
     "locator": "Archival repository releases and persistent identification",
     "interpretation_limit": "Archiving preserves an artifact; it does not correct it or certify a license.",
-    "accessed": "2026-11-06"
+    "accessed": "2026-12-06"
   }
 ]

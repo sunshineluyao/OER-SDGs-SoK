@@ -1,9 +1,9 @@
-# OER–SDGs SoK · v1.0.0
+# OER for the SDGs · v1.1.0
 
-This edition releases the public evidence registers, source retrieval commands, analysis, vector graphics, editable manuscript source, 30-second research film and an upload-ready 3D Hugging Face Space.
+This edition revises the report, repository and upload-ready OER Atlas. The executive summary follows one public plotting lesson through the three research questions. The eight production steps use short, bold run-in titles, with explanations and citations in regular type.
 
-- Begin with README.md and run `python scripts/reproduce.py` for the standard-library check.
-- Read docs/SPACE-UPLOAD.md to deploy the packaged Space. It includes native video playback, English captions and text equivalents.
-- Open the standalone figure and table packs for SVG, PDF and diagrams.net sources and the complete companion for evidence registers.
-- Inspect docs/REVIEW.md and THIRD_PARTY.md for editorial decisions, scope limitations, component terms and credits.
-- Research code is MIT. Scholarly works and third-party components retain their own terms.
+- The graphical abstract, production life cycle and IGHE contribution map include individually editable, credited illustrations from Microsoft Fluent Emoji.
+- A source-by-source citation audit connects 178 bibliography entries with their locations, evidence limits and verification routes. The documentation records publisher and registry differences, including the two IGHE DOI assignments.
+- The Space links to the audit, distinguishes methods from findings and includes a captioned 30-second film. The release ZIP is ready to upload as a Static HTML Space.
+- Run `python scripts/reproduce.py` for the offline evidence checks. Run `python scripts/reproduce.py --full` to rebuild the report, all 24 exhibits and the Space.
+- The MIT license covers original reproduction code. Publication and third-party terms are recorded in the component notices.
