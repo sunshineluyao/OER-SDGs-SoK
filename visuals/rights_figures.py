@@ -10,19 +10,19 @@ def header(s,eyebrow,t,sub):
     s.rect(28,22,42,5,BLUE);s.rect(73,22,17,5,TEAL);s.rect(93,22,8,5,CORAL)
     s.text(873,30,eyebrow,15.6,True,MUTE,'end');s.text(28,72,t,31,True);s.text(28,106,sub,18,False,MUTE)
 def hero():
-    s=Scene('Graphical-abstract',900,990,'When can an open lesson travel?','A timing gap leads from one integrated question through three analytical questions, methods and findings, to contributions for researchers, educators and education bureaus.')
-    header(s,'GRAPHICAL ABSTRACT','When can an open lesson travel?','Open educational resources let another instructor translate, adapt and teach a lesson.')
+    s=Scene('Graphical-abstract',900,990,'Where is open education headed?','The review connects OER ecosystem evolution, the multimedia lifecycle, and an agenda for research on learning, governance and sustainability.')
+    header(s,'GRAPHICAL ABSTRACT','Where is open education headed?','Open educational resources (OER) can be shared and adapted across disciplines and borders.')
     s.rect(27,132,846,108,SURFACE);s.icon('notebook',39,144,72,BLUE)
     s.text(129,168,'Why now?',23,True,BLUE)
     s.lines(129,195,['AI can remake a lesson before a partner confirms permissions,','tests learning or agrees to maintain the next edition.'],19,step=24)
-    s.text(28,281,'How can institutions sustain multimedia OER reuse',27,True)
-    s.text(28,315,'across disciplines and borders as generative AI changes production?',23,True)
+    s.text(28,281,'How has the OER ecosystem evolved, and what comes next',27,True)
+    s.text(28,315,'for open education across disciplines and borders in the era of generative AI?',23,True)
     s.line([(28,345),(871,345)],RULE)
     s.text(41,378,'Research question',19,True);s.text(321,378,'Method',19,True);s.text(551,378,'Finding and next decision',19,True)
     cols=[BLUE,DARK_TEAL,PURPLE]
-    items=[(['How did the conditions','for reuse change?'],['Four historical periods','Institutional records'],['Policy and practice widened the','range of resources that travel.','Examine their components.']),
-      (['Which permissions','and handoffs vary?'],['Framework synthesis','Rights comparison'],['Eight handoffs. A taxonomy of','12 media types, 4 disciplines','and 4 legal settings.']),
-      (['What remains untested','when a lesson travels?'],['Evidence-and-gap map','18 selected works'],['Learning has 3 direct syntheses.','All 6 task-performance sources','are adjacent. Design field tests.'])]
+    items=[(['How did the OER','ecosystem evolve?'],['Four historical periods','Institutional records'],['Shared courseware grew to include','code and data as communities and','institutions developed new practices.']),
+      (['How are multimedia','OER made and','maintained?'],['Framework synthesis','Rights comparison'],['Eight stages from design to upkeep.','12 media types, 4 fields, 4 legal settings.','Tools check files. People review rights.']),
+      (['Which questions','remain open for the','future of education?'],['Evidence-and-gap map','18 selected works'],['Six priorities cover reuse, learning,','authority, culture, costs and','credible signs of quality.'])]
     for i,((a,b,c),col) in enumerate(zip(items,cols)):
         y=399+i*110;s.rect(28,y,844,98,LIGHT if i%2==0 else WHITE);s.rect(28,y,5,98,col)
         miniature(s,['books','key','magnifying-glass-tilted-left'][i],42,y+24,53,col)
@@ -30,7 +30,7 @@ def hero():
         if i<2:s.line([(541,y+90),(541,y+107)],col,2,arrow=True)
     s.line([(28,735),(872,735)],RULE)
     s.text(29,774,'Intellectual contribution',23,True)
-    s.lines(29,804,['Trace a reuse decision from historical precedent through component permissions','to an educational claim that can be tested.'],18.8,step=23)
+    s.lines(29,804,['Connect ecosystem change and multimedia production to questions about learning,','whose knowledge counts, and who sustains open education.'],18.8,step=23)
     s.text(29,875,'Practical uses',23,True)
     for i,(lab,val,col) in enumerate([('Scholars','Design comparative studies',BLUE),('Policy teams','Set partnership criteria',DARK_TEAL),('Practitioners','Hand over a usable lesson',PURPLE)]):
         x=29+i*285;s.rect(x,893,265,3,col);miniature(s,['microscope','classical-building','graduation-cap'][i],x,910,51,col);s.text(x+59,924,lab,18,True,col);s.lines(x+59,948,wrap(val,200,16.8),16.8,step=19)

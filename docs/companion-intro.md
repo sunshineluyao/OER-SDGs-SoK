@@ -13,6 +13,10 @@ Software Carpentry publishes the plotting episode examined in the report. Its 20
 
 ## Research questions and methods
 
+1. How did the OER ecosystem evolve from 1999 to 2025, and how did its technologies, institutions and communities shape sharing across disciplines and borders?
+2. How do teams design, produce, license, adapt and maintain multimedia OER across disciplines and countries, and where can automation assist?
+3. What questions about the educational value, governance and sustainability of OER remain open as generative AI changes education?
+
 The analysis/ folder connects each research question to its method, finding and underlying evidence. Start with analysis/question_method_results.csv for the publication’s Table 1 and analysis/README.md for the instructions to reproduce the historical register, multimedia framework comparison and evidence-map counts. The source inventory for completed analyses and proposed studies is in analysis/method_sources.csv.
 
 ## Trace the report’s findings

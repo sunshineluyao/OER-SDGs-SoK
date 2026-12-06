@@ -12,9 +12,9 @@
   const anchor = (label, url) => { const a=create('a',label); a.href=url; return a; };
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   const stages = [
-    ['History', 'Compare four periods · 1999–2025', 'How did sharing change?', 'Institutions first opened courses and textbooks. Later agreements also covered code, data and cooperation across borders. A teacher may now receive several kinds of material in the same lesson.', 'notebook'],
-    ['Permissions', 'Compare 16 production records', 'Which parts can travel?', 'Eight handoffs connect the people who make, check and teach a lesson. Follow the terms for the text, the code and the data separately before passing the package on.', 'folder'],
-    ['Learning', 'Map the evidence in 18 works', 'What did students learn?', 'A credit line shows who adapted the lesson. A fresh problem can show what a learner understands. Six proposed studies connect questions like these with outcomes that people can observe.', 'chart']
+    ['Ecosystem history', 'Compare four periods · 1999–2025', 'How did the OER ecosystem evolve?', 'Universities, software communities and international bodies broadened sharing from course materials to software and data. Technology, permission and cooperation evolved together.', 'notebook'],
+    ['Multimedia lifecycle', 'Compare 16 records and a lifecycle model', 'How are multimedia OER made and sustained?', 'Eight handoffs link design, rights checks, production, review, teaching and maintenance. The comparison distinguishes 12 media types, four disciplinary settings and four legal settings.', 'folder'],
+    ['Open questions', 'Map the evidence in 18 works', 'What should future OER research investigate?', 'Six priorities concern successful adaptation, lasting learning, decision-making authority, cultural representation, full costs and reliable signs of quality. The report proposes a study for each.', 'chart']
   ];
   let stageIndex=0;
   function showStage(index) {

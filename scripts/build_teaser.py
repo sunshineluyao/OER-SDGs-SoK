@@ -17,7 +17,7 @@ def main():
     for y,title,sub in [(248,"1   Find the sources","Query links and frozen observations"),(344,"2   Inspect the evidence","Dates, cases, source terms and DOIs"),(440,"3   Check the inputs","Hashes and per-component credits")]:
         s.rect(40,y,300,78,panel,"#387575",1.5,8);s.text(58,y+30,title,21,True,bright);s.text(58,y+56,sub,16,False,muted)
     s.rect(420,248,309,270,"#1B2944","#8977C5",2,12)
-    for i,(num,title,sub) in enumerate([("01","Historical change","Four periods"),("02","Multimedia rights","Eight handoffs · three axes"),("03","Open questions","18 works · six proposed tests")]):
+    for i,(num,title,sub) in enumerate([("01","OER ecosystem history","Four periods"),("02","Multimedia lifecycle","Eight handoffs · three axes"),("03","Open questions","18 works · six proposed tests")]):
         y=289+79*i;s.oval(455,y,13,"#283B59",violet,1.5);s.text(455,y+4,num,12,True,violet,"middle");s.text(479,y,title,21,True,bright);s.text(479,y+23,sub,16,False,muted)
         if i!=2:s.line([(444,y+42),(704,y+42)],"#405071",1)
     for i,(title,sub) in enumerate([("Publication","Word, PDF and source registers"),("Vector graphics","9 figures · 15 tables · draw.io"),("Public demonstration","Interactive 3D atlas · 30 s film")]):

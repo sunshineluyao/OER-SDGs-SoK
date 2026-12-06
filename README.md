@@ -2,7 +2,7 @@
 
 Luyao Zhang · Institute for Global Higher Education · December 2026
 
-How can institutions sustain the reuse of multimedia open educational resources (OER) across disciplines and borders as generative AI changes how lessons are made? Follow a public plotting lesson from the original text, code and data to another organization’s adaptation. The report uses that case to connect the history of open education, the permissions a lesson requires and the evidence needed to assess learning.
+This review traces the historical evolution of open educational resources (OER), compares the multimedia production lifecycle across disciplines and countries, and identifies open questions about learning, governance and sustainability in the era of generative AI. A public plotting lesson illustrates the practical decisions involved.
 
 The faculty and student briefings connect the economics of innovation with the history of the open Web. They close with Confucius and John Dewey, whose ideas give each class a reason to pair a fresh task with reflection. [Read the argument and reproduce the four illustrations](briefings/README.md)
 
@@ -45,9 +45,9 @@ The final PDF was checked with LibreOffice 26.8.0.0.alpha0 (build 2c87e51e), Ink
 
 | Research question | Method | Where the result can be checked |
 | --- | --- | --- |
-| How did conditions for reuse change? | Temporal bracketing and historical source criticism | Four periods in [the source-event register](analysis/rq1_period_register.csv). |
-| Which permissions and handoffs vary? | Best-fit framework synthesis and functional legal comparison | [Sixteen cases](data/public_case_register.csv), [eight handoffs](analysis/rq2_stage_evidence.csv), [component rights](analysis/rights_taxonomy.csv) and [venue practices](analysis/venue_clusters.csv). |
-| Which educational claims remain untested here? | Direct versus adjacent evidence-and-gap mapping | [Eighteen coded works](data/evidence_use_matrix.csv), [domain counts](analysis/rq3_domain_counts.csv) and [six proposed studies](analysis/open_question_crosswalk.csv). |
+| How did the OER ecosystem evolve from 1999 to 2025, and how did its technologies, institutions and communities shape sharing across disciplines and borders? | Temporal bracketing and historical source criticism | Four periods in [the source-event register](analysis/rq1_period_register.csv). |
+| How do teams design, produce, license, adapt and maintain multimedia OER across disciplines and countries, and where can automation assist? | Best-fit framework synthesis and functional legal comparison | [Sixteen cases](data/public_case_register.csv), [eight handoffs](analysis/rq2_stage_evidence.csv), [component rights](analysis/rights_taxonomy.csv) and [venue practices](analysis/venue_clusters.csv). |
+| What questions about the educational value, governance and sustainability of OER remain open as generative AI changes education? | Direct versus adjacent evidence-and-gap mapping | [Eighteen coded works](data/evidence_use_matrix.csv), [domain counts](analysis/rq3_domain_counts.csv) and [six proposed studies](analysis/open_question_crosswalk.csv). |
 
 The venue register gives an example for each media type. A reader can look to Scientific Data for repository guidance, NeurIPS for artifact documentation or Europeana for rights statements on individual objects. The geographical labels identify where a practice is documented. Appendix G connects six IGHE reports to proposed observations and records two discrepancies between publisher and registry titles. [Compare the IGHE records](analysis/ighe_doi_comparison.csv)
 

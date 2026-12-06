@@ -1,6 +1,6 @@
 # Reading the OER study across disciplines
 
-The faculty and student briefings follow one lesson through three questions. How did institutions make sharing possible? Which permissions travel with the text, code and data? What shows that the receiving class learned? The executive summary pairs each question with its finding. The graphical abstract follows the same sequence.
+The faculty and student briefings introduce three parts of the review: the historical evolution and organization of the OER ecosystem, the multimedia production and reuse lifecycle, and the open research agenda for education. The questions are listed in the [research matrix](../analysis/question_method_results.csv). One plotting lesson illustrates how each part informs practice.
 
 | Illustration | Why it matters for teaching |
 | --- | --- |
