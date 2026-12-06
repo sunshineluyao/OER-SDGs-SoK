@@ -26,6 +26,9 @@ jobs:
           sparse-checkout: space
       - name: Upload the contents of space/ to the OER Atlas
         uses: huggingface/hub-sync@fdffea8e04104d0bd4e3181c5feb3025f0433ff5 # v0.3.0
+        env:
+          # Publish the small static site in one Hub commit.
+          HF_HUB_DISABLE_XET: '1'
         with:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: zlysunshine/oer-sdgs-sok
