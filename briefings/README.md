@@ -29,11 +29,15 @@ The briefings invite faculty and students to bring three talents together in one
 
 ## Actions for faculty and students
 
-| Finding | Faculty action | Student action |
+Each row turns one research question into a decision. Faculty can use the prompts with scholars, practitioners and policymakers. Students can take the same idea through all three rows, drawing on the judgment of a scientist, entrepreneur and philanthropist in one project.
+
+| Research question | Faculty and their partners | Students |
 | --- | --- | --- |
-| How open sharing developed | **Introduce the source.** Tell learners who created a resource, who it was for and why you chose it. Invite them to connect it to something they already know. | **Ask why.** Pick something you learned from. Who made it, and who was it for? Connect one idea to your own experience. |
-| How people adapt materials | **Make reuse clear.** When you share teaching material, identify which parts are yours. Tell others what they may use or change and how to give credit. | **Give credit.** Explain an idea your own way. If you reuse someone’s work, check what you may share or change and give them credit. |
-| What learners can do independently | **Check what learners can do.** Ask learners to use an idea in a new situation of their choice. Use what they can do independently and the questions they still have to decide what to revisit. | **Apply it.** Use one idea in a new situation you choose. What can you do on your own? What would you like to practise next? |
+| How did open practices spread across disciplines and countries? | **Scholars · trace practices across borders.** Study how practices spread across borders. Europeana states when museum images can be reused. India’s Spoken Tutorial teaches computing through videos in several languages. What could other fields adopt, and why? | **Compare evidence as a scientist.** Trace how two fields have shared an idea. A recording can preserve a voice and a chart can reveal a pattern. Which strength could your field borrow? |
+| How can partners adapt multimedia across regions? | **Practitioners · design with regional partners.** Choose a mix of text, video, code or data with partners in another region. Check what each license allows, ask local speakers to review AI translations and agree who will maintain the resource. | **Build with partners as an entrepreneur.** Ask a partner in another region which formats and languages work locally. Build a resource they may reuse and review any AI translation together. |
+| What should communities investigate as generative AI changes production? | **Policymakers · decide which partnerships to fund.** Does AI-assisted adaptation improve lasting learning across languages (SDG 4)? Who sets priorities and pays for upkeep (SDG 17)? Use both answers to decide which partnerships to fund. | **Ask who benefits as a philanthropist.** What can learners do weeks later? Who still faces a language or access barrier? Let community partners use those answers to choose what to improve. |
+
+Europeana’s item-level rights statements and IIT Bombay’s multilingual software tutorials illustrate strengths that other fields can examine. To investigate how widely a practice has spread, researchers would need records of adoption in each field or region. [Europeana’s rights statements](https://pro.europeana.eu/index.php/page/available-rights-statements) · [IIT Bombay’s Spoken Tutorial project](https://beta-script.spoken-tutorial.org/mission/) · [The report’s cross-disciplinary comparison](../analysis/venue_clusters.csv)
 
 ## Reproduce the illustrations
 
