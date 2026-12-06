@@ -1778,5 +1778,55 @@
     "first_registered_author": "",
     "retrieval": "Recorded",
     "verification_note": ""
+  },
+  {
+    "key": "NOBEL25",
+    "verification_route": "Originating page or file",
+    "observed_title": "The Prize in Economic Sciences 2025",
+    "evidence_url": "https://www.nobelprize.org/uploads/2025/10/press-economicsciencesprize2025.pdf",
+    "observed_year": "2025",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "Page 1 identifies the joint half awarded to Aghion and Howitt for the theory of sustained growth through creative destruction."
+  },
+  {
+    "key": "TURING16",
+    "verification_route": "Originating page or file",
+    "observed_title": "Inventor of World Wide Web Receives ACM A.M. Turing Award",
+    "evidence_url": "https://awards.acm.org/binaries/content/assets/press-releases/2017/april/turing-award-2016.pdf",
+    "observed_year": "2017",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "Opening paragraphs distinguish the 2016 award from its announcement in 2017 and identify the Web invention."
+  },
+  {
+    "key": "CERN93",
+    "verification_route": "Originating page or file",
+    "observed_title": "Licensing the Web",
+    "evidence_url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "The passage dated 30 April 1993 identifies the line-mode client, server and common-code library."
+  },
+  {
+    "key": "ANA215",
+    "verification_route": "Published edition and transcription",
+    "observed_title": "Confucian Analects, Book II, chapter XV",
+    "evidence_url": "https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/II",
+    "observed_year": "",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "Book II, chapter XV, first clause on learning and thought in the Legge translation."
+  },
+  {
+    "key": "DEW16",
+    "verification_route": "Originating page or file",
+    "observed_title": "Democracy and Education",
+    "evidence_url": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+    "observed_year": "1916",
+    "first_registered_author": "",
+    "retrieval": "Recorded",
+    "verification_note": "Chapter XI contains the sentence beginning “An ounce of experience”."
   }
 ]

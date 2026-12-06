@@ -10,13 +10,13 @@ How can institutions sustain the reuse of multimedia open educational resources 
 
 ## Watch the 30-second film
 
-[![Play the 30-second research film with original animation and score](docs/film-preview.gif)](https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4)
+[![Play the 30-second research film with original animation and score](docs/film-preview.gif)](https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@v1.2.0/space/media/oer-film.mp4)
 
-[Play the full MP4](https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4) · [Download the same film from GitHub](https://raw.githubusercontent.com/sunshineluyao/OER-SDGs-SoK/6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4) · [English captions](space/media/oer-film.vtt) · [Open the live 3D OER Atlas](https://huggingface.co/spaces/zlysunshine/oer-sdgs-sok)
+[Play the full MP4](https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@v1.2.0/space/media/oer-film.mp4) · [Download the same film from GitHub](https://raw.githubusercontent.com/sunshineluyao/OER-SDGs-SoK/v1.2.0/space/media/oer-film.mp4) · [English captions](space/media/oer-film.vtt) · [Open the live 3D OER Atlas](https://huggingface.co/spaces/zlysunshine/oer-sdgs-sok)
 
-<video controls playsinline preload="none" width="800" poster="space/media/film-poster.jpg" src="https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4"></video>
+<video controls playsinline preload="none" width="800" poster="space/media/film-poster.jpg" src="https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@v1.2.0/space/media/oer-film.mp4"></video>
 
-Select the preview to watch the film. The interactive Space includes a video player with English captions and a transcript. Both the film and the evidence explorer run from the downloaded files.
+Select the preview to watch the film. The live Atlas includes a narrated film with English captions and five chapter controls. Its graphical abstract and world map connect each teaching practice to the evidence behind it. Both the film and the evidence explorer run from the downloaded files.
 
 ## Reproduce a result
 
@@ -49,11 +49,11 @@ The final PDF was checked with LibreOffice 26.8.0.0.alpha0 (build 2c87e51e), Ink
 
 The venue register gives an example for each media type. A reader can look to Scientific Data for repository guidance, NeurIPS for artifact documentation or Europeana for rights statements on individual objects. The geographical labels identify where a practice is documented. Appendix G connects six IGHE reports to proposed observations and records two discrepancies between publisher and registry titles. [Compare the IGHE records](analysis/ighe_doi_comparison.csv)
 
-The citation audit lists all 178 sources, where each appears in the manuscript and tables, what it supports, and how its identity was checked. [Read the audit](docs/CITATION-AUDIT.md) · [Download the source-by-source register](docs/citation-audit.csv)
+The citation audit lists all 183 sources, where each appears in the manuscript and tables, what it supports, and how its identity was checked. [Read the audit](docs/CITATION-AUDIT.md) · [Download the source-by-source register](docs/citation-audit.csv)
 
 ## Source, rights and standards
 
-The [data card](docs/DATA.md) describes selection, query history, treatment of missing observations and the limits of replay. To inspect a source, run `python scripts/query_sources.py --key MDL`. To refresh the six IGHE pages, Crossref and the archived public teaching extract, use `python scripts/query_sources.py --refresh build/live-check`. A refresh writes new observations separately from the frozen edition. To check the current source URL for one citation, run `python scripts/refresh_citations.py --key CU25 --out build/citation-check.json`. Use `--all` in place of `--key CU25` to check all 178 evidence URLs.
+The [data card](docs/DATA.md) describes selection, query history, treatment of missing observations and the limits of replay. To inspect a source, run `python scripts/query_sources.py --key MDL`. To refresh the six IGHE pages, Crossref and the archived public teaching extract, use `python scripts/query_sources.py --refresh build/live-check`. A refresh writes new observations separately from the frozen edition. To check the current source URL for one citation, run `python scripts/refresh_citations.py --key CU25 --out build/citation-check.json`. Use `--all` in place of `--key CU25` to check all 183 evidence URLs.
 
 Original reproduction code uses MIT. The report and published works retain their publication terms. All icons, font files and the teaching dataset have component-specific notices. [Rights and upstream credits](THIRD_PARTY.md) · [Structured dataset metadata](dataset-metadata.jsonld) · [Citation record](CITATION.cff)
 

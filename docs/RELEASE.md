@@ -1,9 +1,10 @@
-# OER for the SDGs · v1.1.0
+# OER for the SDGs · v1.2.0
 
-This edition revises the report, repository and upload-ready OER Atlas. The executive summary follows one public plotting lesson through the three research questions. The eight production steps use short, bold run-in titles, with explanations and citations in regular type.
+The report follows the people who make a lesson useful. Readers meet the teacher translating the text, the partner checking its components and the learner asked to plot fresh data. The opening brings Aghion and Howitt, Berners-Lee, Confucius and Dewey into the argument where their work helps explain a decision. The executive summary ends with the GitHub research materials and the public OER Atlas.
 
-- The graphical abstract, production life cycle and IGHE contribution map include individually editable, credited illustrations from Microsoft Fluent Emoji.
-- A source-by-source citation audit connects 178 bibliography entries with their locations, evidence limits and verification routes. The documentation records publisher and registry differences, including the two IGHE DOI assignments.
-- The Space links to the audit, distinguishes methods from findings and includes a captioned 30-second film. The release ZIP is ready to upload as a Static HTML Space.
-- Run `python scripts/reproduce.py` for the offline evidence checks. Run `python scripts/reproduce.py --full` to rebuild the report, all 24 exhibits and the Space.
-- The MIT license covers original reproduction code. Publication and third-party terms are recorded in the component notices.
+- The report retains the four-period historical comparison, 16 production records and 18-work educational evidence map. Five historical and philosophical sources bring the bibliography to 183 entries.
+- The graphical abstract is interactive in the Space. The OpenStreetMap view locates eight institutions in seven countries. Five international examples remain available without city markers. Each location links to its source and teaching practice.
+- A five-scene film follows the graphical abstract in 30 seconds, with English narration, a musical score, captions and chapter controls. Wanim, Remotion and FFmpeg reproduce the animation.
+- Run `python scripts/reproduce.py` for the offline evidence checks. Run `python scripts/reproduce.py --full` for all 24 exhibits, the manuscript and the Space. The release code uses MIT terms; the publication and outside components retain their respective terms.
+
+[Explore the OER Atlas](https://huggingface.co/spaces/zlysunshine/oer-sdgs-sok) · [Film and model credits](../film/README.md) · [Map and component credits](../space/CREDITS.md)

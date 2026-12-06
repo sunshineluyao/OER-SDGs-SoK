@@ -7,10 +7,10 @@
     "@type": "Person",
     "name": "Luyao Zhang"
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
   "dateModified": "2026-12-06",
   "url": "https://github.com/sunshineluyao/OER-SDGs-SoK",
-  "identifier": "https://github.com/sunshineluyao/OER-SDGs-SoK/tree/v1.1.0",
+  "identifier": "https://github.com/sunshineluyao/OER-SDGs-SoK/tree/v1.2.0",
   "isAccessibleForFree": true,
   "conditionsOfAccess": "https://github.com/sunshineluyao/OER-SDGs-SoK/blob/main/THIRD_PARTY.md",
   "usageInfo": "https://github.com/sunshineluyao/OER-SDGs-SoK/blob/main/docs/DATA.md",
@@ -26,37 +26,37 @@
       "@type": "DataDownload",
       "name": "data/milestone_register.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.1.0/data/milestone_register.csv"
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.2.0/data/milestone_register.csv"
     },
     {
       "@type": "DataDownload",
       "name": "data/public_case_register.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.1.0/data/public_case_register.csv"
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.2.0/data/public_case_register.csv"
     },
     {
       "@type": "DataDownload",
       "name": "data/evidence_use_matrix.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.1.0/data/evidence_use_matrix.csv"
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.2.0/data/evidence_use_matrix.csv"
     },
     {
       "@type": "DataDownload",
       "name": "analysis/rights_taxonomy.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.1.0/analysis/rights_taxonomy.csv"
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.2.0/analysis/rights_taxonomy.csv"
     },
     {
       "@type": "DataDownload",
       "name": "analysis/venue_clusters.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.1.0/analysis/venue_clusters.csv"
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.2.0/analysis/venue_clusters.csv"
     },
     {
       "@type": "DataDownload",
       "name": "analysis/ighe_doi_comparison.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.1.0/analysis/ighe_doi_comparison.csv"
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.2.0/analysis/ighe_doi_comparison.csv"
     }
   ]
 }

@@ -15,7 +15,9 @@ A lesson can combine a text, a dataset and a program whose terms differ. This co
 
 - **Explore permissions.** Select a media type, discipline and legal setting. The source links show where each decision comes from. The venue example identifies one practice a teaching team could adopt.
 - **Follow the research.** Open the three research questions to compare each method and finding, then inspect the six proposed studies. The IGHE map links six lab reports to observations a future study could collect.
-- **Watch the film.** The 30-second film has English captions and a transcript.
+- **Follow the graphical abstract.** History, permissions and learning each pair a research question with its method and finding. Open the published figure for the complete diagram.
+- **Explore the world map.** Filter eight documented institutions by media, discipline and region. Five international examples sit alongside the city markers. Each record links the location and teaching practice to a source.
+- **Watch the film.** Five chapters follow one translated lesson through the three research questions. English narration, captions and a transcript accompany the 30-second animation.
 - **Rotate the model.** Drag or press an arrow key. Press Home to reset the view. The labeled selectors provide access to the same evidence. Reduced-motion preferences pause automatic rotation.
 
 Original application code uses the MIT license. Each component has its own rights record. [Credits and notices](CREDITS.md) · [GitHub reproduction repository](https://github.com/sunshineluyao/OER-SDGs-SoK) · [Citation audit](data/citation-audit.csv)
