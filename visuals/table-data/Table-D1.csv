@@ -1,0 +1,9 @@
+Field,What to record,Public record or example
+Learning purpose,"Audience, prerequisites, learning goals, and activity.",Software Carpentry provides setup and a beginner plotting activity. [1]
+Version and citation,"Title, creators, date, version, and persistent identifier where available.",The May 2023 Software Carpentry release has a version-specific DOI. [67]
+Components and rights,"Editable sources, learner-facing outputs, dependencies, license, credit, and consent by component.","The lesson distinguishes terms for instructional material and example software. The data source is linked separately. [4, 68]"
+Access,"Formats, languages, alternative text, captions, keyboard behavior, or offline options as applicable.",The MIT lecture offers an offline video and a transcript. [71]
+Run instructions,"Setup, inputs, expected outputs, and conditions for a clean run.","The plotting episode gives code and example charts from the Gapminder input. [1, 68]"
+Review and approval,"Criteria, reviewer role, review date, issues, and release decision.",PhET describes learner interviews and revision in its simulation design process. [74]
+Provenance and assistance,"Source versions, transformations, tools, and the person who checked consequential edits.",The repository preserves the proposed and accepted change to plot alternative text. [80]
+Adaptation and upkeep,"Changes, maintainer or local contact, last successful test, support status, and replacement or archive link.","IPA names the lesson it adapted and describes the change in context. OpenStax documents its errata route. [2, 69]"

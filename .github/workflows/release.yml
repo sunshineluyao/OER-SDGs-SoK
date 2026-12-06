@@ -1,0 +1,32 @@
+name: Validate and release the OER reproduction edition
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: oer-public-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay and check the frozen research results
+        run: python scripts/reproduce.py
+      - name: Build the upload-ready Space
+        run: python scripts/pack_space.py --out build/IGHE-OER-Hugging-Face-Space.zip
+      - name: Publish the validated edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            echo "The immutable v1.0.0 edition is already available."
+          else
+            gh release create v1.0.0 --target "$GITHUB_SHA" --title "OER for the SDGs · research reproduction edition 1.0.0" --notes-file docs/RELEASE.md build/IGHE-OER-Hugging-Face-Space.zip release-assets/*.zip release-assets/*.pdf space/media/oer-film.mp4 docs/published-visuals.drawio
+          fi

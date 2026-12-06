@@ -1,0 +1,873 @@
+[
+  {
+    "id": "1",
+    "title": "Research questions, methods and results",
+    "widths": [
+      0.31,
+      0.32,
+      0.37
+    ],
+    "rows": [
+      [
+        "Research question",
+        "Method and evidence",
+        "What follows from the result"
+      ],
+      [
+        "RQ1. How did the conditions for cross-disciplinary and international OER reuse change from 1999 to 2025?",
+        "Temporal bracketing and source criticism across four periods. [10, 11]",
+        "Courseware, open licenses and international cooperation widened the kinds of material that could travel. This makes individual components the unit for RQ2."
+      ],
+      [
+        "RQ2. Which permissions and handoffs vary across media, disciplines and legal settings?",
+        "Best-fit framework synthesis of 16 records in eight formats, with a separate taxonomy and functional legal comparison. [13, 14, 16]",
+        "Eight handoffs and a taxonomy across 12 media types, four disciplines and four jurisdictions identify the permission decisions whose consequences RQ3 examines."
+      ],
+      [
+        "RQ3. Which claims about learning and sustainable cross-border reuse remain untested in the mapped evidence?",
+        "Evidence-and-gap mapping of 18 works, comparing direct and adjacent evidence with the decisions identified in RQ2. [20, 21]",
+        "Three direct syntheses inform learning. None of the six task-performance sources is direct OER research. Six proposed studies turn unresolved decisions into observable outcomes."
+      ]
+    ]
+  },
+  {
+    "id": "1a",
+    "title": "Findings and open questions in OER research",
+    "widths": [
+      0.205,
+      0.195,
+      0.325,
+      0.275
+    ],
+    "rows": [
+      [
+        "Source and approach",
+        "Study scope",
+        "Principal finding",
+        "Open question"
+      ],
+      [
+        "Hilton 2016\nResearch review [28]",
+        "Mostly textbooks across varied study designs.",
+        "Studies report learning outcomes as well as perceptions. Students’ views answer a different question from tests of learning.",
+        "How do learning and experience vary across open formats?"
+      ],
+      [
+        "Clinton and Khan 2019\nMeta-analysis [17]",
+        "Open and commercial textbooks in postsecondary studies, mostly quasi-experimental.",
+        "Average learning was similar (g = 0.01). The open-textbook groups had lower odds of withdrawal (OR = 0.71).",
+        "Do these patterns hold for interactive and executable OER?"
+      ],
+      [
+        "Tlili et al 2023 and 2025\nResearch syntheses [18, 19]",
+        "Separate syntheses with varied settings and potentially overlapping studies.",
+        "Average achievement was slightly higher in the OER groups in each review (g = 0.07 and 0.10, respectively).",
+        "Which teaching practices support learning during adaptation?"
+      ],
+      [
+        "Cho and Permzadian 2024\nMeta-analysis [29]",
+        "Studies of achievement and course completion under separate eligibility criteria.",
+        "Achievement was slightly higher on average in the OER group (d = 0.17).",
+        "How do achievement and completion vary with format and teaching context?"
+      ],
+      [
+        "Atenas et al 2026\nPolicy synthesis [30]",
+        "Open educational practices and digital public goods.",
+        "The authors link open educational practices to equity, resilience, and public value through policy and practice.",
+        "Which funding and governance arrangements sustain reuse?"
+      ],
+      [
+        "This report\nSystematization of knowledge",
+        "Historical records, public releases, and selected studies.",
+        "The synthesis links four historical periods, eight production stages and six priorities for future research.",
+        "Which decisions and outcomes should be tested as generative AI changes production?"
+      ]
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Who supports OER and how",
+    "widths": [
+      0.265,
+      0.29,
+      0.445
+    ],
+    "rows": [
+      [
+        "Programme or body",
+        "Institutional role",
+        "Contribution to OER"
+      ],
+      [
+        "UNESCO OER programme and Dynamic Coalition [3, 31]",
+        "International policy and implementation cooperation",
+        "Shared priorities for capacity, equitable access, quality, and sustainability"
+      ],
+      [
+        "UNITWIN and UNESCO Chairs [43, 47, 48]",
+        "University research and cooperation",
+        "Research and institutional exchange on open education, AI, and social justice"
+      ],
+      [
+        "UNESCO IITE [44]",
+        "UNESCO institute for ICT in education",
+        "Guidance and capacity building for educational technologies and OER"
+      ],
+      [
+        "ICHEI under UNESCO auspices [45]",
+        "Category 2 centre for higher education innovation",
+        "Digital capacity and institutional collaboration"
+      ],
+      [
+        "IRCAI under UNESCO auspices [46]",
+        "Category 2 centre for AI",
+        "AI research and public-interest collaboration"
+      ],
+      [
+        "Commonwealth of Learning and CEMCA [49]",
+        "Commonwealth educational organizations",
+        "TIPS resource quality framework"
+      ],
+      [
+        "Digital Public Goods Alliance [50]",
+        "Digital public goods standard and recognition",
+        "Criteria for core solution openness, documentation, and safeguards"
+      ],
+      [
+        "W3C and metadata communities [51, 52, 53, 54]",
+        "Technical standards and specifications",
+        "Accessibility, discovery, data description, and provenance"
+      ]
+    ]
+  },
+  {
+    "id": "3",
+    "title": "What to release and check by OER format",
+    "widths": [
+      0.16,
+      0.255,
+      0.28,
+      0.305
+    ],
+    "rows": [
+      [
+        "Format",
+        "What to release",
+        "What to verify",
+        "Published example"
+      ],
+      [
+        "Text and figures",
+        "Editable manuscript and figures, references, and edition.",
+        "Accuracy, readable structure, image rights, and correction route.",
+        "OpenStax Sociology 3e documents expert errata review. [69]"
+      ],
+      [
+        "Audio",
+        "Recording or editable project, transcript, and credits.",
+        "Intelligibility, transcript accuracy, and voice and music permissions.",
+        "OpenLearn Ethics in Real Life pairs interviews with transcripts and terms. [70]"
+      ],
+      [
+        "Video and animation",
+        "Script, source project when available, captions, and final render.",
+        "Visual accuracy, caption timing, footage rights, and offline playback where offered.",
+        "MIT linear algebra lecture offers a transcript and offline video. [71]"
+      ],
+      [
+        "Interactive activities and assessment",
+        "Editable activity, prompts, branches, feedback, and instructions.",
+        "Test paths, feedback, scoring when used, and accessible navigation.",
+        "Film Studies offers a published branching activity and a downloadable H5P file. [72]"
+      ],
+      [
+        "Simulations, websites, and apps",
+        "Source, dependencies, build and use instructions, and version.",
+        "Domain behavior, input and screen-reader access, and technical upkeep.",
+        "PhET documents learner testing and keyboard access in a circuit simulation. [73, 74, 75]"
+      ],
+      [
+        "Code and notebooks",
+        "Editable lesson, code, inputs, environment, and expected outputs.",
+        "Clean execution, changeable inputs, package rights, and a static alternative.",
+        "Software Carpentry publishes a plotting exercise. IPA documents an adaptation. [1, 2]"
+      ],
+      [
+        "Datasets and codebooks",
+        "Versioned data or access route, provenance, variables, and units.",
+        "Measurement validity, missingness, consent, and leakage where relevant.",
+        "Data Carpentry teaches with a simplified version of the Portal research database. [76, 77]"
+      ],
+      [
+        "Models and demos",
+        "Model card and revision, setup, evaluation, and use conditions.",
+        "Task fit, errors, compute needs, and rights for weights, code, and data.",
+        "The Smol Course teaches fine-tuning. SmolLM2 has a separate model card. [78, 79]"
+      ]
+    ]
+  },
+  {
+    "id": "3a",
+    "title": "Published sources for the Software Carpentry plotting lesson",
+    "widths": [
+      0.29,
+      0.71
+    ],
+    "rows": [
+      [
+        "Source",
+        "What an educator can verify"
+      ],
+      [
+        "Plotting episode",
+        "The published lesson uses Python to plot changes in GDP per capita for Australia and New Zealand. Its examples show the code alongside the resulting chart. [1]"
+      ],
+      [
+        "Archived edition",
+        "Zenodo identifies version 2023.05 of Plotting and Programming in Python. A version-specific citation lets another instructor locate the same edition. [67]"
+      ],
+      [
+        "Data behind Figure 2",
+        "The Oceania CSV in the 2023.05 archive contains 12 observations for each country from 1952 to 2007. These are the values plotted in Figure 2. [68]"
+      ],
+      [
+        "Reuse terms",
+        "The Carpentries lists terms for instructional content and example code separately. The dataset credits identify Gapminder as the data source. [4, 68]"
+      ]
+    ]
+  },
+  {
+    "id": "3b",
+    "title": "Rights and release decisions across twelve publication and media types",
+    "widths": [
+      0.23,
+      0.37,
+      0.4
+    ],
+    "rows": [
+      [
+        "Media or publication",
+        "What can carry separate terms",
+        "Decision before release"
+      ],
+      [
+        "Books and chapters",
+        "A contract may cover a book, chapter or edition. An open textbook may carry a CC license.",
+        "Check the edition, translation rights and separately credited figures. [89, 93]"
+      ],
+      [
+        "Journal articles",
+        "Subscription access, an accepted manuscript and a CC-licensed version of record can carry different terms.",
+        "Check the version and the credit on each figure before translation or republication. [88, 89]"
+      ],
+      [
+        "Conference papers",
+        "The paper, proceedings volume, slides, recording and code may have different rights holders.",
+        "Read the paper’s license and obtain a separate basis for slides, recording or software. [94, 95]"
+      ],
+      [
+        "Software and notebooks",
+        "Permissive and copyleft licenses govern code. Notebook prose, inputs and dependencies can have other terms.",
+        "Keep copyright notices and check source-distribution duties for the actual dependencies. [4, 94, 96]"
+      ],
+      [
+        "Datasets and databases",
+        "Facts, original selection or arrangement, and database rights may have different protection. Access terms may limit disclosure.",
+        "Record source, fields, consent or access conditions and any database rights. [63, 64, 88, 97]"
+      ],
+      [
+        "AI models and weights",
+        "A model card can identify terms for weights. Code, training data and service terms have separate scopes.",
+        "Record versions, allowed distribution, dependencies and limits on downstream uses. [65, 81, 98]"
+      ],
+      [
+        "Images and diagrams",
+        "Copyright in an image, the depicted work, a credit line and a person’s consent can matter separately.",
+        "Trace the actual image, crop or alteration and credit. Check any separate permission. [88, 89, 99]"
+      ],
+      [
+        "Audio and interviews",
+        "Composition, recording and performance may involve different rightsholders. Consent can limit re-editing or reuse.",
+        "Record each contribution, agreed languages and permission to distribute the edited recording. [64, 88, 90]"
+      ],
+      [
+        "Video and animation",
+        "A film can combine footage, narration, music, captions and slides. Synchronizing CC music to moving images is an adaptation.",
+        "Check each track and the right to make and share a subtitled or dubbed edition. [88, 100]"
+      ],
+      [
+        "Interactive demos",
+        "The runtime, scripts, models, art and externally hosted services can have different conditions.",
+        "Check code and media separately. Record whether the adopter can redistribute and run a local copy. [75, 94, 96]"
+      ],
+      [
+        "Newsletters",
+        "An editor may control the issue while guest authors, photographers or partner organizations retain component rights.",
+        "Identify bylines and credits. Verify whether republication, editing or translation is covered. [88, 89, 99]"
+      ],
+      [
+        "Public-facing articles",
+        "Scientists, educators, practitioners, entrepreneurs and philanthropists may contribute under an outlet’s republication terms.",
+        "Distinguish syndication from remix permission. Check text and accompanying media separately. [15, 89, 99]"
+      ]
+    ]
+  },
+  {
+    "id": "3c",
+    "title": "Stewardship across four disciplinary settings",
+    "widths": [
+      0.25,
+      0.27,
+      0.48
+    ],
+    "rows": [
+      [
+        "Disciplinary setting",
+        "Example component",
+        "Additional stewardship decision"
+      ],
+      [
+        "Arts and humanities",
+        "A translated poem, archival image or performance",
+        "Record translator, performer, collection and community authority. A contributor can authorize only the rights they hold. [64, 88, 89, 90]"
+      ],
+      [
+        "Social sciences and education",
+        "Interview, classroom recording or survey microdata",
+        "Check participant consent and permitted audiences alongside copyright. Share a codebook or aggregate if individual records cannot travel. [63, 64]"
+      ],
+      [
+        "Natural and health sciences",
+        "Measurements, database and an annotated clinical image",
+        "Separate data terms from privacy, ethics and controlled access. Document a safe teaching substitute when needed. [63, 64, 97, 101]"
+      ],
+      [
+        "Computing and engineering",
+        "Executable model, code, weights and simulation assets",
+        "Record dependency and asset licenses by version. Share instructions to rebuild and inspect the output. [65, 81, 94, 96, 102]"
+      ]
+    ]
+  },
+  {
+    "id": "3d",
+    "title": "Teaching uses and public redistribution in four legal settings",
+    "widths": [
+      0.22,
+      0.39,
+      0.39
+    ],
+    "rows": [
+      [
+        "Jurisdiction and source",
+        "Teaching context",
+        "Question for an open edition"
+      ],
+      [
+        "United States\n17 U.S.C. §§107 and 110",
+        "Fair use weighs four factors. Section 110 covers specified performances and displays under stated conditions.",
+        "Assess the actual excerpt and audience. For a public translated edition, determine a basis for that distinct act. [103]"
+      ],
+      [
+        "Mainland China\nCopyright Law, art. 24(6)",
+        "The provision permits specified uses of published works for classroom teaching or scientific research, subject to conditions that include no publication or distribution.",
+        "A teaching team planning public redistribution needs a separate basis for that step. [104]"
+      ],
+      [
+        "European Union\nDirective 2019/790, art. 5. Directive 96/9/EC, arts. 3 and 7.",
+        "Digital illustration for teaching is conditioned on purpose, institutional responsibility and access. Qualifying databases can attract an additional right.",
+        "Check national implementation, secure access and any database rights before a public release. [97, 105]"
+      ],
+      [
+        "India\nCopyright Act, s. 52(1)(i)",
+        "The provision addresses reproduction by a teacher or pupil in the course of instruction, including specified examination uses in the same clause.",
+        "Identify the teaching act, then check the basis for an open repository or a partner’s downstream edition. [106]"
+      ]
+    ]
+  },
+  {
+    "id": "3e",
+    "title": "Venues and communities with practices transferable to OER",
+    "widths": [
+      0.22,
+      0.32,
+      0.46
+    ],
+    "rows": [
+      [
+        "Media and discipline",
+        "Venue or community and setting",
+        "Practice to transfer"
+      ],
+      [
+        "Books and chapters\nOpen education and instructional design",
+        "BCcampus · British Columbia, Canada",
+        "Use the Accessibility Toolkit to pair open-book permissions with checks for images, headings and alternative formats. [111]"
+      ],
+      [
+        "Journal articles\nScholarly publishing and open science",
+        "SciELO Brazil · Brazil",
+        "Use the journal collection’s open-science criteria and check the article-level license and third-party credits. [89, 112]"
+      ],
+      [
+        "Conference papers\nComputer systems and engineering",
+        "IEEE/ACM CGO · international symposium",
+        "Distinguish availability from independent evaluation. Link the paper to the archived artifact, instructions and evaluation status. [95, 113]"
+      ],
+      [
+        "Software and notebooks\nMachine learning and computational science",
+        "NeurIPS · international conference",
+        "Supply the environment, commands, data access conditions and expected outputs. License code and retain component notices. [94, 107, 108, 114]"
+      ],
+      [
+        "Datasets and databases\nData science and discipline-specific curation",
+        "Scientific Data · international journal. ScienceDB · China",
+        "Use a suitable repository, a persistent identifier, data citation and access terms. Distinguish access for training from permission to redistribute. [109, 110, 115, 116]"
+      ],
+      [
+        "AI models and weights\nMachine learning and model governance",
+        "Hugging Face Hub · international community",
+        "Provide a model card with intended uses, limitations and license links. Identify weights, code, source data and services separately. [65, 81, 107]"
+      ],
+      [
+        "Images and diagrams\nCultural heritage and digital humanities",
+        "Europeana · European cultural institutions",
+        "Carry the item-level rights statement and the source institution’s credit through cropping, translation and republication. [117]"
+      ],
+      [
+        "Audio and interviews\nOral history and audiovisual archives",
+        "IASA · international professional association",
+        "Document rights, consent and access expectations with the recording. Recheck whether an editable or translated release is permitted. [64, 118]"
+      ],
+      [
+        "Video and animation\nComputing education and distance learning",
+        "Spoken Tutorial · India. OpenLearn · United Kingdom",
+        "Learn from language-specific tutorial production, then check footage, soundtrack and embedded third-party items before reuse. [88, 119, 120]"
+      ],
+      [
+        "Interactive demos\nPhysics education and simulation design",
+        "PhET · University of Colorado Boulder, US",
+        "Inspect the exact simulation and its source-code notice. Record the version, assets and offline or redistribution options. [73, 75]"
+      ],
+      [
+        "Newsletters\nMuseum, library and archive outreach",
+        "This Month in GLAM · international Wikimedia community",
+        "Use an issue archive that retains contributor and regional context. Follow each linked file to its own credit and terms. [121]"
+      ],
+      [
+        "Public-facing articles\nScience communication and public engagement",
+        "MIT News · United States",
+        "Distinguish the outlet’s rules for syndicated text from the terms for downloadable images. Preserve bylines and credits. [99]"
+      ]
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Six open questions and proposed studies",
+    "widths": [
+      0.18,
+      0.25,
+      0.295,
+      0.275
+    ],
+    "rows": [
+      [
+        "Issue and evidence",
+        "Open question",
+        "Proposed study",
+        "What to observe"
+      ],
+      [
+        "Practical reuse [63, 88]",
+        "Can a second team lawfully adapt a mixed-media release?",
+        "Randomize releases with and without component rights records. [6]",
+        "Completion, time, access, and defects"
+      ],
+      [
+        "Durable learning [5, 24]",
+        "Does learning transfer after a restricted component is replaced?",
+        "Vary a cleared replacement and practice support. Test unfamiliar data after a delay. [5, 147]",
+        "Unaided chart repair and justification. Score reflection separately."
+      ],
+      [
+        "Human authority [26, 129]",
+        "Who can contest a translation or stop an unauthorized release?",
+        "Trace contested edits and consent decisions through a case-by-role matrix. [148]",
+        "Corrections adopted, time, comprehension, and withdrawal options"
+      ],
+      [
+        "Diversity [61, 144, 152]",
+        "Whose perspective survives replacing or translating content?",
+        "Compare language editions, substitutions and local reviewers’ accounts. [148]",
+        "Whose proposals changed a release, reasons given, and local relevance"
+      ],
+      [
+        "Full costs [30, 125]",
+        "What does maintaining rights and access cost across versions?",
+        "Price rights review, replacement, translation and maintenance. [150]",
+        "Staff time, compute, accessibility, and working releases"
+      ],
+      [
+        "Quality signals [49, 50]",
+        "Which signals help adopters choose a reusable edition?",
+        "Randomize badges, rights records and review dates in paired profiles. [151]",
+        "Decision accuracy, effort, trust, and responses to corrections"
+      ]
+    ]
+  },
+  {
+    "id": "A1",
+    "title": "Selected milestones and their documentary meaning",
+    "widths": [
+      0.13,
+      0.265,
+      0.335,
+      0.27
+    ],
+    "rows": [
+      [
+        "Date or period",
+        "Event",
+        "Why it matters",
+        "Primary record"
+      ],
+      [
+        "1999",
+        "Connexions origins",
+        "Modular educational content infrastructure",
+        "Rice institutional history [34]"
+      ],
+      [
+        "2001 and 2002",
+        "MIT announcement and public debut",
+        "Separates a commitment from a launched service",
+        "MIT News [33]"
+      ],
+      [
+        "2002",
+        "OER terminology at UNESCO forum",
+        "Shared category for policy and collaboration",
+        "UNESCO programme history [36]"
+      ],
+      [
+        "2002",
+        "First Creative Commons licenses",
+        "Reusable public licensing infrastructure",
+        "Creative Commons education history [35]"
+      ],
+      [
+        "2007",
+        "Cape Town declaration and OER Commons era",
+        "Open practice commitments and discovery infrastructure",
+        "Declaration and programme history [35, 37]"
+      ],
+      [
+        "2008 onward",
+        "ChemWiki and LibreTexts development",
+        "Disciplinary collaboration and later service expansion",
+        "LibreTexts strategic history [38]"
+      ],
+      [
+        "2012",
+        "Paris declaration and first OpenStax textbooks",
+        "International commitments and textbook production",
+        "UNESCO and Rice records [34, 36]"
+      ],
+      [
+        "2013",
+        "H5P first prototype",
+        "Reusable interactive content tools",
+        "H5P history [39]"
+      ],
+      [
+        "2017",
+        "Ljubljana OER Action Plan",
+        "Coordination for mainstreaming OER",
+        "UNESCO programme history [36]"
+      ],
+      [
+        "25 November 2019",
+        "UNESCO OER Recommendation",
+        "International action framework",
+        "Adopted instrument [3]"
+      ],
+      [
+        "March 2020",
+        "OER Dynamic Coalition established",
+        "Implementation cooperation",
+        "UNESCO coalition record [31]"
+      ],
+      [
+        "2021",
+        "Open Science Recommendation",
+        "Links multiple open knowledge outputs",
+        "Adopted instrument [8]"
+      ],
+      [
+        "2024",
+        "Dubai Declaration",
+        "OER, digital public goods and emerging technologies",
+        "Declaration [9]"
+      ],
+      [
+        "2025 and 2026",
+        "AI-related capacity and research developments",
+        "Current agenda; effects remain an empirical question",
+        "UNESCO records and scholarship [30, 41, 140]"
+      ]
+    ]
+  },
+  {
+    "id": "B1",
+    "title": "Representative platforms and community entry points",
+    "widths": [
+      0.265,
+      0.285,
+      0.45
+    ],
+    "rows": [
+      [
+        "Platform or community",
+        "Useful role",
+        "What an adopter should inspect"
+      ],
+      [
+        "MIT OpenCourseWare [33]",
+        "Course materials and instructional examples",
+        "Item-specific permissions, third-party exclusions and course context"
+      ],
+      [
+        "OpenStax [34, 93]",
+        "Textbook production and adoption",
+        "Book and edition license; current guidance differs from older summaries"
+      ],
+      [
+        "OER Commons and ISKME [32]",
+        "Discovery, authoring and community collections",
+        "Resource license, review information, accessibility and update date"
+      ],
+      [
+        "LibreTexts and its services [38, 165]",
+        "Collaborative books and linked learning tools",
+        "Content provenance, service dependencies and the current AI policy"
+      ],
+      [
+        "Pressbooks Directory [166]",
+        "Discovery of openly published books",
+        "License filters; the directory includes differing rights and restrictions"
+      ],
+      [
+        "H5P [39]",
+        "Reusable interactive content and platform integrations",
+        "Software license, content license, accessibility and export compatibility"
+      ],
+      [
+        "Kolibri and Learning Equality [167]",
+        "Offline-first delivery and content channels",
+        "Channel content rights, device constraints and local support"
+      ],
+      [
+        "Hugging Face Hub [81, 82]",
+        "Datasets, models, cards and demonstrations",
+        "Separate data, weights and code terms; revisions and evaluation limits"
+      ],
+      [
+        "GitHub and Zenodo [125, 126]",
+        "Collaborative source development and archival releases",
+        "A real license, runnable instructions, tests, maintainer and release identity"
+      ],
+      [
+        "Kaggle [83]",
+        "Datasets, notebooks and competition solutions",
+        "Competition-specific rules, data access, winning-code conditions and leakage"
+      ],
+      [
+        "Devpost [84]",
+        "Project prototypes and hackathon discovery",
+        "Event rules, available source, buildability and evidence behind demo claims"
+      ],
+      [
+        "TapNow and TapTV [134, 135, 137]",
+        "Documented media generation, editing and sharing",
+        "Exportable source, rights, accessibility and documented versus tested features"
+      ],
+      [
+        "Ethereum and SpeedRunEthereum [85, 86]",
+        "Developer documentation and practical challenges",
+        "Contribution and dependency rights, technical accuracy and pedagogical fit"
+      ],
+      [
+        "Bankless Academy [87]",
+        "Open-source educational platform example",
+        "Repository license coverage, external assets and content claims"
+      ],
+      [
+        "The Carpentries and The Turing Way [58, 59]",
+        "Computational teaching and collaboration practices",
+        "Lesson versions, contribution norms and local adaptation requirements"
+      ]
+    ]
+  },
+  {
+    "id": "C1",
+    "title": "Scholarly and programme entry points",
+    "widths": [
+      0.285,
+      0.415,
+      0.3
+    ],
+    "rows": [
+      [
+        "Scholars",
+        "Contribution relevant to this report",
+        "Starting reference"
+      ],
+      [
+        "David Wiley and John Hilton III",
+        "Reuse permissions, OER-enabled pedagogy and efficacy research",
+        "Definitions and research review [25, 28]"
+      ],
+      [
+        "Catherine Cronin",
+        "Situated openness, professional practice and human agency",
+        "Qualitative study of OEP [26]"
+      ],
+      [
+        "Virginia Clinton and Shafiq Khan",
+        "Learning and withdrawal outcomes of open textbooks",
+        "AERA Open meta-analysis [17]"
+      ],
+      [
+        "Ahmed Tlili, Ronghuai Huang and collaborators",
+        "OER/OEP synthesis and implementation contexts",
+        "2023 and 2025 syntheses [18, 19]"
+      ],
+      [
+        "Javiera Atenas, Fabio Nascimbeni and Leo Havemann",
+        "OEP, equity and digital public goods",
+        "JIME synthesis [30]"
+      ],
+      [
+        "Glenda Cox",
+        "Open education and social justice programme leadership",
+        "UCT UNESCO Chair record [48]"
+      ],
+      [
+        "Colin de la Higuera and RELIA collaborators",
+        "Open education, AI and university cooperation",
+        "Nantes and UNITWIN profile [47]"
+      ],
+      [
+        "Sanne Akkerman and Arthur Bakker",
+        "Boundary crossing and boundary objects",
+        "Review of Educational Research [61]"
+      ],
+      [
+        "Inge Molenaar and Mutlu Cukurova",
+        "Hybrid human–AI learning and allocation of roles",
+        "Education frameworks [129, 130]"
+      ],
+      [
+        "Lixiang Yan and Dragan Gašević with collaborators",
+        "Learning with generative AI and outcome distinctions",
+        "Nature Human Behaviour and Nature Reviews Psychology [24, 146]"
+      ],
+      [
+        "Margaret Mitchell, Timnit Gebru and collaborators",
+        "Accountable documentation for models and datasets",
+        "Model Cards and Datasheets [63, 65]"
+      ],
+      [
+        "Michelle Vaccaro, Abdullah Almaatouq and Thomas Malone",
+        "Evidence on human–AI combinations and comparators",
+        "Nature Human Behaviour meta-analysis [141]"
+      ]
+    ]
+  },
+  {
+    "id": "D1",
+    "title": "Release fields with public examples",
+    "widths": [
+      0.19,
+      0.35,
+      0.46
+    ],
+    "rows": [
+      [
+        "Field",
+        "What to record",
+        "Public record or example"
+      ],
+      [
+        "Learning purpose",
+        "Audience, prerequisites, learning goals, and activity.",
+        "Software Carpentry provides setup and a beginner plotting activity. [1]"
+      ],
+      [
+        "Version and citation",
+        "Title, creators, date, version, and persistent identifier where available.",
+        "The May 2023 Software Carpentry release has a version-specific DOI. [67]"
+      ],
+      [
+        "Components and rights",
+        "Editable sources, learner-facing outputs, dependencies, license, credit, and consent by component.",
+        "The lesson distinguishes terms for instructional material and example software. The data source is linked separately. [4, 68]"
+      ],
+      [
+        "Access",
+        "Formats, languages, alternative text, captions, keyboard behavior, or offline options as applicable.",
+        "The MIT lecture offers an offline video and a transcript. [71]"
+      ],
+      [
+        "Run instructions",
+        "Setup, inputs, expected outputs, and conditions for a clean run.",
+        "The plotting episode gives code and example charts from the Gapminder input. [1, 68]"
+      ],
+      [
+        "Review and approval",
+        "Criteria, reviewer role, review date, issues, and release decision.",
+        "PhET describes learner interviews and revision in its simulation design process. [74]"
+      ],
+      [
+        "Provenance and assistance",
+        "Source versions, transformations, tools, and the person who checked consequential edits.",
+        "The repository preserves the proposed and accepted change to plot alternative text. [80]"
+      ],
+      [
+        "Adaptation and upkeep",
+        "Changes, maintainer or local contact, last successful test, support status, and replacement or archive link.",
+        "IPA names the lesson it adapted and describes the change in context. OpenStax documents its errata route. [2, 69]"
+      ]
+    ]
+  },
+  {
+    "id": "D2",
+    "title": "Public evidence of release, review and independent reuse",
+    "widths": [
+      0.25,
+      0.4,
+      0.35
+    ],
+    "rows": [
+      [
+        "Public record",
+        "What the record shows",
+        "What an educator can conclude"
+      ],
+      [
+        "Archived release [67, 68]",
+        "Zenodo identifies version 2023.05. The corresponding source archive includes the Oceania dataset.",
+        "An instructor can locate and inspect the same input used for the published plotting example."
+      ],
+      [
+        "Documented correction [80]",
+        "On 17 March 2024, the maintainers merged a change that expanded the description of a position–time chart in the plotting episode.",
+        "The repository documents review of a specific accessibility edit. A broader accessibility judgment would require testing other content."
+      ],
+      [
+        "Independent adaptation [2]",
+        "Innovations for Poverty Action credits Software Carpentry and describes adding examples relevant to research data analysis.",
+        "The attribution shows that another organization adapted the lesson. Measuring learning would require evidence from its learners."
+      ]
+    ]
+  }
+]

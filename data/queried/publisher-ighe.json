@@ -1,0 +1,68 @@
+[
+  {
+    "source_key": "IGHEINT",
+    "topic": "Pace and workload",
+    "title": "Too Much Learning and Teaching? Benefits and Drawbacks of Intensive Academic Programs",
+    "author": "Ársælsson, K. M.",
+    "publisher_url": "https://ighe.dukekunshan.edu.cn/lab-report-5/",
+    "publisher_displayed_doi": "10.67039/ighe.gwr.001",
+    "decision": "When an intensive course compresses practice",
+    "proposed_observation": "Compare delayed unaided performance and adaptation time under a fixed teaching schedule.",
+    "as_of": "2026-12-06"
+  },
+  {
+    "source_key": "IGHEFEED",
+    "topic": "Feedback literacy",
+    "title": "An Overview of Current Higher Education Feedback Research: Implications for Improved Feedback Literacy",
+    "author": "Davies, J.",
+    "publisher_url": "https://ighe.dukekunshan.edu.cn/lab-report-6/",
+    "publisher_displayed_doi": "10.67039/ighe.gwr.002",
+    "decision": "Whose feedback can change a release",
+    "proposed_observation": "Trace a documented correction from suggestion to decision to the next version.",
+    "as_of": "2026-12-06"
+  },
+  {
+    "source_key": "IGHEASSMT",
+    "topic": "Assessment literacy",
+    "title": "Assessment Literacy: A Review of Key Themes in Assessment Literacy within Higher Education: What We Know",
+    "author": "Davies, L.",
+    "publisher_url": "https://ighe.dukekunshan.edu.cn/lab-report-7/",
+    "publisher_displayed_doi": "10.67039/ighe.gwr.003",
+    "decision": "How teachers and students understand criteria",
+    "proposed_observation": "Compare their explanations of a rubric and record where judgments diverge.",
+    "as_of": "2026-12-06"
+  },
+  {
+    "source_key": "IGHEASYNC",
+    "topic": "Asynchronous education",
+    "title": "Moving Beyond Homework: The Role of Asynchronous Education in Learning",
+    "author": "MacDonald, A. W.",
+    "publisher_url": "https://ighe.dukekunshan.edu.cn/lab-report-8/",
+    "publisher_displayed_doi": "10.67039/ighe.gwr.004",
+    "decision": "Who can participate outside class",
+    "proposed_observation": "Compare successful offline use, accessible formats and barriers to completion.",
+    "as_of": "2026-12-06"
+  },
+  {
+    "source_key": "IGHEMETA",
+    "topic": "Metacognition",
+    "title": "Metacognition in Higher Education: An Overview of Key Concepts and Metacognitive Instruction",
+    "author": "Zhang, T.",
+    "publisher_url": "https://ighe.dukekunshan.edu.cn/lab-report-9/",
+    "publisher_displayed_doi": "10.67039/ighe.gwr.005",
+    "decision": "What learners can explain after assistance",
+    "proposed_observation": "Record the reasoning behind an unaided repair and score it separately from task accuracy.",
+    "as_of": "2026-12-06"
+  },
+  {
+    "source_key": "IGHEAUTH",
+    "topic": "Authentic assessment",
+    "title": "Authentic Assessment: Evidence, Mechanisms, and Implications for Teaching Practice at DKU",
+    "author": "Santoso, L. P.",
+    "publisher_url": "https://ighe.dukekunshan.edu.cn/lab-report-10/",
+    "publisher_displayed_doi": "10.67039/ighe.gwr.006",
+    "decision": "Whether a realistic task transfers",
+    "proposed_observation": "Ask learners to adapt an unfamiliar published dataset and justify the resulting chart.",
+    "as_of": "2026-12-06"
+  }
+]

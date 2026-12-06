@@ -1,0 +1,222 @@
+[
+  {
+    "axis": "Media",
+    "category": "Books and chapters",
+    "icon": "book-open",
+    "instrument_or_component": "A contract may cover a book, chapter or edition. An open textbook may carry a CC license.",
+    "scope": "",
+    "decision": "Check the edition, translation rights and separately credited figures.",
+    "source_keys": "OSLIC | SPRING",
+    "references": "93 | 89",
+    "source_urls": "https://help.openstax.org/s/article/Openstax-textbook-licensing-and-customization?language=en_US | https://www.springernature.com/gp/policies/editorial-policies/third-party-permissions"
+  },
+  {
+    "axis": "Media",
+    "category": "Journal articles",
+    "icon": "file-lines",
+    "instrument_or_component": "Subscription access, an accepted manuscript and a CC-licensed version of record can carry different terms.",
+    "scope": "",
+    "decision": "Check the version and the credit on each figure before translation or republication.",
+    "source_keys": "CCFAQ | SPRING",
+    "references": "88 | 89",
+    "source_urls": "https://creativecommons.org/faq/ | https://www.springernature.com/gp/policies/editorial-policies/third-party-permissions"
+  },
+  {
+    "axis": "Media",
+    "category": "Conference papers",
+    "icon": "people-group",
+    "instrument_or_component": "The paper, proceedings volume, slides, recording and code may have different rights holders.",
+    "scope": "",
+    "decision": "Read the paper’s license and obtain a separate basis for slides, recording or software.",
+    "source_keys": "REUSE | ACMOA",
+    "references": "94 | 95",
+    "source_urls": "https://reuse.software/spec-3.3/ | https://prod-libraries.acm.bloomreach.cloud/acmopen/acmopen-faq"
+  },
+  {
+    "axis": "Media",
+    "category": "Software and notebooks",
+    "icon": "code",
+    "instrument_or_component": "Permissive and copyleft licenses govern code. Notebook prose, inputs and dependencies can have other terms.",
+    "scope": "",
+    "decision": "Keep copyright notices and check source-distribution duties for the actual dependencies.",
+    "source_keys": "CARPLIC | REUSE | OSILIC",
+    "references": "4 | 94 | 96",
+    "source_urls": "https://swcarpentry.github.io/python-novice-gapminder/LICENSE.html | https://reuse.software/spec-3.3/ | https://opensource.org/licenses"
+  },
+  {
+    "axis": "Media",
+    "category": "Datasets and databases",
+    "icon": "database",
+    "instrument_or_component": "Facts, original selection or arrangement, and database rights may have different protection. Access terms may limit disclosure.",
+    "scope": "",
+    "decision": "Record source, fields, consent or access conditions and any database rights.",
+    "source_keys": "CCFAQ | DS21 | CARE | EUDB",
+    "references": "88 | 63 | 64 | 97",
+    "source_urls": "https://creativecommons.org/faq/ | https://doi.org/10.1145/3458723 | https://doi.org/10.5334/dsj-2020-043 | https://eur-lex.europa.eu/eli/dir/1996/9/oj"
+  },
+  {
+    "axis": "Media",
+    "category": "AI models and weights",
+    "icon": "microchip",
+    "instrument_or_component": "A model card can identify terms for weights. Code, training data and service terms have separate scopes.",
+    "scope": "",
+    "decision": "Record versions, allowed distribution, dependencies and limits on downstream uses.",
+    "source_keys": "HF | MC19 | TAPTERMS",
+    "references": "81 | 65 | 98",
+    "source_urls": "https://huggingface.co/docs/hub/main/model-cards | https://doi.org/10.1145/3287560.3287596 | https://www.tapnow.ai/terms-of-service"
+  },
+  {
+    "axis": "Media",
+    "category": "Images and diagrams",
+    "icon": "image",
+    "instrument_or_component": "Copyright in an image, the depicted work, a credit line and a person’s consent can matter separately.",
+    "scope": "",
+    "decision": "Trace the actual image, crop or alteration and credit. Check any separate permission.",
+    "source_keys": "CCFAQ | SPRING | MITNEWS",
+    "references": "88 | 89 | 99",
+    "source_urls": "https://creativecommons.org/faq/ | https://www.springernature.com/gp/policies/editorial-policies/third-party-permissions | https://news.mit.edu/terms-of-use"
+  },
+  {
+    "axis": "Media",
+    "category": "Audio and interviews",
+    "icon": "microphone",
+    "instrument_or_component": "Composition, recording and performance may involve different rightsholders. Consent can limit re-editing or reuse.",
+    "scope": "",
+    "decision": "Record each contribution, agreed languages and permission to distribute the edited recording.",
+    "source_keys": "CCFAQ | CARE | BERNE",
+    "references": "88 | 64 | 90",
+    "source_urls": "https://creativecommons.org/faq/ | https://doi.org/10.5334/dsj-2020-043 | https://www.wipo.int/en/web/treaties/ip/berne/summary_berne"
+  },
+  {
+    "axis": "Media",
+    "category": "Video and animation",
+    "icon": "film",
+    "instrument_or_component": "A film can combine footage, narration, music, captions and slides. Synchronizing CC music to moving images is an adaptation.",
+    "scope": "",
+    "decision": "Check each track and the right to make and share a subtitled or dubbed edition.",
+    "source_keys": "CCFAQ | CCSA",
+    "references": "88 | 100",
+    "source_urls": "https://creativecommons.org/faq/ | https://creativecommons.org/compatible-licenses/"
+  },
+  {
+    "axis": "Media",
+    "category": "Interactive demos",
+    "icon": "gamepad",
+    "instrument_or_component": "The runtime, scripts, models, art and externally hosted services can have different conditions.",
+    "scope": "",
+    "decision": "Check code and media separately. Record whether the adopter can redistribute and run a local copy.",
+    "source_keys": "PHETLIC | REUSE | OSILIC",
+    "references": "75 | 94 | 96",
+    "source_urls": "https://phet.colorado.edu/en/licensing | https://reuse.software/spec-3.3/ | https://opensource.org/licenses"
+  },
+  {
+    "axis": "Media",
+    "category": "Newsletters",
+    "icon": "envelope-open-text",
+    "instrument_or_component": "An editor may control the issue while guest authors, photographers or partner organizations retain component rights.",
+    "scope": "",
+    "decision": "Identify bylines and credits. Verify whether republication, editing or translation is covered.",
+    "source_keys": "CCFAQ | SPRING | MITNEWS",
+    "references": "88 | 89 | 99",
+    "source_urls": "https://creativecommons.org/faq/ | https://www.springernature.com/gp/policies/editorial-policies/third-party-permissions | https://news.mit.edu/terms-of-use"
+  },
+  {
+    "axis": "Media",
+    "category": "Public-facing articles",
+    "icon": "newspaper",
+    "instrument_or_component": "Scientists, educators, practitioners, entrepreneurs and philanthropists may contribute under an outlet’s republication terms.",
+    "scope": "",
+    "decision": "Distinguish syndication from remix permission. Check text and accompanying media separately.",
+    "source_keys": "UNEVOC | SPRING | MITNEWS",
+    "references": "15 | 89 | 99",
+    "source_urls": "https://connect.unevoc.unesco.org/home/Open+Licensing+of+Educational+Resources | https://www.springernature.com/gp/policies/editorial-policies/third-party-permissions | https://news.mit.edu/terms-of-use"
+  },
+  {
+    "axis": "Discipline",
+    "category": "Arts and humanities",
+    "icon": "masks-theater",
+    "instrument_or_component": "A translated poem, archival image or performance",
+    "scope": "",
+    "decision": "Record translator, performer, collection and community authority. A contributor can authorize only the rights they hold.",
+    "source_keys": "CCFAQ | SPRING | CARE | BERNE",
+    "references": "88 | 89 | 64 | 90",
+    "source_urls": "https://creativecommons.org/faq/ | https://www.springernature.com/gp/policies/editorial-policies/third-party-permissions | https://doi.org/10.5334/dsj-2020-043 | https://www.wipo.int/en/web/treaties/ip/berne/summary_berne"
+  },
+  {
+    "axis": "Discipline",
+    "category": "Social sciences and education",
+    "icon": "people-arrows",
+    "instrument_or_component": "Interview, classroom recording or survey microdata",
+    "scope": "",
+    "decision": "Check participant consent and permitted audiences alongside copyright. Share a codebook or aggregate if individual records cannot travel.",
+    "source_keys": "DS21 | CARE",
+    "references": "63 | 64",
+    "source_urls": "https://doi.org/10.1145/3458723 | https://doi.org/10.5334/dsj-2020-043"
+  },
+  {
+    "axis": "Discipline",
+    "category": "Natural and health sciences",
+    "icon": "flask",
+    "instrument_or_component": "Measurements, database and an annotated clinical image",
+    "scope": "",
+    "decision": "Separate data terms from privacy, ethics and controlled access. Document a safe teaching substitute when needed.",
+    "source_keys": "DS21 | FAIR | CARE | EUDB",
+    "references": "63 | 101 | 64 | 97",
+    "source_urls": "https://doi.org/10.1145/3458723 | https://doi.org/10.1038/sdata.2016.18 | https://doi.org/10.5334/dsj-2020-043 | https://eur-lex.europa.eu/eli/dir/1996/9/oj"
+  },
+  {
+    "axis": "Discipline",
+    "category": "Computing and engineering",
+    "icon": "gears",
+    "instrument_or_component": "Executable model, code, weights and simulation assets",
+    "scope": "",
+    "decision": "Record dependency and asset licenses by version. Share instructions to rebuild and inspect the output.",
+    "source_keys": "HF | MC19 | REUSE | SPDX | OSILIC",
+    "references": "81 | 65 | 94 | 102 | 96",
+    "source_urls": "https://huggingface.co/docs/hub/main/model-cards | https://doi.org/10.1145/3287560.3287596 | https://reuse.software/spec-3.3/ | https://spdx.org/licenses/ | https://opensource.org/licenses"
+  },
+  {
+    "axis": "Jurisdiction",
+    "category": "United States",
+    "icon": "earth-americas",
+    "instrument_or_component": "17 U.S.C. §§107 and 110",
+    "scope": "Fair use weighs four factors. Section 110 covers specified performances and displays under stated conditions.",
+    "decision": "Assess the actual excerpt and audience. For a public translated edition, determine a basis for that distinct act.",
+    "source_keys": "USLAW",
+    "references": "103",
+    "source_urls": "https://www.copyright.gov/title17/92chap1.html"
+  },
+  {
+    "axis": "Jurisdiction",
+    "category": "Mainland China",
+    "icon": "earth-asia",
+    "instrument_or_component": "Copyright Law, art. 24(6)",
+    "scope": "The provision permits specified uses of published works for classroom teaching or scientific research, subject to conditions that include no publication or distribution.",
+    "decision": "A teaching team planning public redistribution needs a separate basis for that step.",
+    "source_keys": "CNLAW",
+    "references": "104",
+    "source_urls": "https://www.wipo.int/wipolex/en/legislation/details/21065"
+  },
+  {
+    "axis": "Jurisdiction",
+    "category": "European Union",
+    "icon": "earth-europe",
+    "instrument_or_component": "Directive 2019/790, art. 5. Directive 96/9/EC, arts. 3 and 7.",
+    "scope": "Digital illustration for teaching is conditioned on purpose, institutional responsibility and access. Qualifying databases can attract an additional right.",
+    "decision": "Check national implementation, secure access and any database rights before a public release.",
+    "source_keys": "EUDSM | EUDB",
+    "references": "105 | 97",
+    "source_urls": "https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng | https://eur-lex.europa.eu/eli/dir/1996/9/oj"
+  },
+  {
+    "axis": "Jurisdiction",
+    "category": "India",
+    "icon": "earth-asia",
+    "instrument_or_component": "Copyright Act, s. 52(1)(i)",
+    "scope": "The provision addresses reproduction by a teacher or pupil in the course of instruction, including specified examination uses in the same clause.",
+    "decision": "Identify the teaching act, then check the basis for an open repository or a partner’s downstream edition.",
+    "source_keys": "INLAW",
+    "references": "106",
+    "source_urls": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_9_30_00006_195714_1517807321712&filename=A1957-14.pdf&type=actfile"
+  }
+]

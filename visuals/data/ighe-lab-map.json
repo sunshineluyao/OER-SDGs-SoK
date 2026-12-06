@@ -1,0 +1,44 @@
+[
+  [
+    "IGHEINT",
+    "Pace and workload",
+    "When an intensive course compresses practice",
+    "Compare delayed unaided performance and adaptation time under a fixed teaching schedule.",
+    5
+  ],
+  [
+    "IGHEFEED",
+    "Feedback literacy",
+    "Whose feedback can change a release",
+    "Trace a documented correction from suggestion to decision to the next version.",
+    6
+  ],
+  [
+    "IGHEASSMT",
+    "Assessment literacy",
+    "How teachers and students understand criteria",
+    "Compare their explanations of a rubric and record where judgments diverge.",
+    7
+  ],
+  [
+    "IGHEASYNC",
+    "Asynchronous education",
+    "Who can participate outside class",
+    "Compare successful offline use, accessible formats and barriers to completion.",
+    8
+  ],
+  [
+    "IGHEMETA",
+    "Metacognition",
+    "What learners can explain after assistance",
+    "Record the reasoning behind an unaided repair and score it separately from task accuracy.",
+    9
+  ],
+  [
+    "IGHEAUTH",
+    "Authentic assessment",
+    "Whether a realistic task transfers",
+    "Ask learners to adapt an unfamiliar published dataset and justify the resulting chart.",
+    10
+  ]
+]

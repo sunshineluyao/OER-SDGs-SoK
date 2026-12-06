@@ -1,0 +1,9 @@
+format,records,stage_1,stage_2,stage_3,stage_4,stage_5,stage_6,stage_7,stage_8
+Text and figures,1,,,,,OPENSTAXSOC,,,OPENSTAXSOC
+Audio,1,,,,OUETH,,OUETH,,
+Video and animation,1,,,,MITVIDEO,,MITVIDEO,,
+Interactive activities and assessment,1,,,H5PFILM,H5PFILM,,H5PFILM,,
+"Simulations, websites, and apps",3,,PHETLIC,PHETDES,,PHETDES | PHETA11Y,PHETA11Y | PHETLIC,,PHETDES
+Code and notebooks,5,,CARPLIC,CARPPLOT,CARPPLOT,CARPALT,CARPPLOT | CARPLIC | CARPREL,IPAPY,CARPALT
+Datasets and codebooks,2,,,,PORTALDB,,PORTALDB,DCECOL,
+Models and demos,2,,,SMOLC,,SMOLM,SMOLC | SMOLM,,

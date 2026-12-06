@@ -1,0 +1,6 @@
+source_key,outcome,measure,estimate,studies,participants,comparison,boundary
+CK19,Learning performance,Hedges g,0.01,22,100012,Open versus commercial textbooks,"Reported source estimate, not newly computed; no significant difference does not establish equivalence"
+CK19,Course withdrawal,Odds ratio,0.71,11,78593,Open versus commercial textbooks,"Odds, not probabilities; mostly quasi-experimental underlying studies"
+TL23,Learning achievement,Hedges g,0.07,25,119840,OER/OEP versus comparison conditions,Overlaps other reviews; heterogeneous practices and contexts
+TL25,Learning performance,Hedges g,0.10,32,134905,OER/OEP versus comparison conditions,Overlaps other reviews; activity-theory interpretation is not independent causal identification
+CP24,Achievement,Cohen d,0.17,26 articles,not extracted for this draft,OER adoption studies in source review,Publisher-abstract extraction; do not add participants or average with other reviews

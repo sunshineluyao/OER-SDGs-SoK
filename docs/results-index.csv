@@ -1,0 +1,34 @@
+result,source_or_query,transformation,output,interpretation
+RQ1,data/milestone_register.csv,analysis/reproduce_mappings.py,analysis/rq1_period_register.csv,Periodize 17 dated events and one scholarly record.
+RQ2,data/public_case_register.csv + data/life_cycle_stages.csv,analysis/reproduce_mappings.py,analysis/rq2_stage_evidence.csv + analysis/rq2_format_stage_matrix.csv,Join 16 records in eight formats to eight handoffs. Stage 1 is a model interpretation.
+RQ2 rights and venues,data/rights-taxonomy.json + data/venue-clusters.json,scripts/reproduce.py,analysis/rights_taxonomy.csv + analysis/venue_clusters.csv,Editorial coding of source-supported component decisions and transferred practices.
+RQ3,data/evidence_use_matrix.csv,analysis/reproduce_mappings.py,analysis/rq3_domain_counts.csv,18 works coded as direct or adjacent. Multiple domains per work allowed.
+IGHE reconciliation,data/queried/publisher-ighe.json + data/queried/crossref-ighe.json,scripts/reconcile_ighe.py,analysis/ighe_doi_comparison.csv,Registry title and publisher identifier are verified independently.
+Future tests,analysis/open_question_crosswalk.csv,scripts/build_space_data.py,space/atlas-data.js,Six proposals. The corresponding experiments were not conducted.
+Graphical-abstract,analysis/question_method_results.csv,visuals/build.py --only figures,build/visuals/figures/Graphical-abstract.svg,Native diagram and printable vector produced from the figure specification.
+Figure-1,visuals/data/history-periods.json + data/milestone_register.csv,visuals/build.py --only figures,build/visuals/figures/Figure-1.svg,Native diagram and printable vector produced from the figure specification.
+Figure-2,data/gapminder_gdp_oceania.csv + data/figure_2_provenance.json,visuals/build.py --only figures,build/visuals/figures/Figure-2.svg,Native diagram and printable vector produced from the figure specification.
+Figure-2a,data/rights-axes.json + data/rights-taxonomy.json,visuals/build.py --only figures,build/visuals/figures/Figure-2a.svg,Native diagram and printable vector produced from the figure specification.
+Figure-3,data/life_cycle_stages.csv,visuals/build.py --only figures,build/visuals/figures/Figure-3.svg,Native diagram and printable vector produced from the figure specification.
+Figure-4,data/evidence_use_matrix.csv,visuals/build.py --only figures,build/visuals/figures/Figure-4.svg,Native diagram and printable vector produced from the figure specification.
+Figure-5,visuals/data/research-agenda.json,visuals/build.py --only figures,build/visuals/figures/Figure-5.svg,Native diagram and printable vector produced from the figure specification.
+Figure-G1,analysis/ighe_contribution_links.csv,visuals/build.py --only figures,build/visuals/figures/Figure-G1.svg,Native diagram and printable vector produced from the figure specification.
+Figure-G2,data/ighe-lab-map.json + analysis/ighe_doi_comparison.csv,visuals/build.py --only figures,build/visuals/figures/Figure-G2.svg,Native diagram and printable vector produced from the figure specification.
+Table-1,visuals/data/tables.json + visuals/table-data/Table-1.csv,visuals/build.py --only tables,build/visuals/tables/Table-1.svg,"Research questions, methods and results"
+Table-1a,visuals/data/tables.json + visuals/table-data/Table-1a.csv,visuals/build.py --only tables,build/visuals/tables/Table-1a.svg,Findings and open questions in OER research
+Table-2,visuals/data/tables.json + visuals/table-data/Table-2.csv,visuals/build.py --only tables,build/visuals/tables/Table-2.svg,Who supports OER and how
+Table-3,visuals/data/tables.json + visuals/table-data/Table-3.csv,visuals/build.py --only tables,build/visuals/tables/Table-3.svg,What to release and check by OER format
+Table-3a,visuals/data/tables.json + visuals/table-data/Table-3a.csv,visuals/build.py --only tables,build/visuals/tables/Table-3a.svg,Published sources for the Software Carpentry plotting lesson
+Table-3b,visuals/data/tables.json + visuals/table-data/Table-3b.csv,visuals/build.py --only tables,build/visuals/tables/Table-3b.svg,Rights and release decisions across twelve publication and media types
+Table-3c,visuals/data/tables.json + visuals/table-data/Table-3c.csv,visuals/build.py --only tables,build/visuals/tables/Table-3c.svg,Stewardship across four disciplinary settings
+Table-3d,visuals/data/tables.json + visuals/table-data/Table-3d.csv,visuals/build.py --only tables,build/visuals/tables/Table-3d.svg,Teaching uses and public redistribution in four legal settings
+Table-3e,visuals/data/tables.json + visuals/table-data/Table-3e.csv,visuals/build.py --only tables,build/visuals/tables/Table-3e.svg,Venues and communities with practices transferable to OER
+Table-4,visuals/data/tables.json + visuals/table-data/Table-4.csv,visuals/build.py --only tables,build/visuals/tables/Table-4.svg,Six open questions and proposed studies
+Table-A1,visuals/data/tables.json + visuals/table-data/Table-A1.csv,visuals/build.py --only tables,build/visuals/tables/Table-A1.svg,Selected milestones and their documentary meaning
+Table-B1,visuals/data/tables.json + visuals/table-data/Table-B1.csv,visuals/build.py --only tables,build/visuals/tables/Table-B1.svg,Representative platforms and community entry points
+Table-C1,visuals/data/tables.json + visuals/table-data/Table-C1.csv,visuals/build.py --only tables,build/visuals/tables/Table-C1.svg,Scholarly and programme entry points
+Table-D1,visuals/data/tables.json + visuals/table-data/Table-D1.csv,visuals/build.py --only tables,build/visuals/tables/Table-D1.svg,Release fields with public examples
+Table-D2,visuals/data/tables.json + visuals/table-data/Table-D2.csv,visuals/build.py --only tables,build/visuals/tables/Table-D2.svg,"Public evidence of release, review and independent reuse"
+Film,film/Film.jsx + film/build-wanim.mjs + film/score.py,film/render.mjs,space/media/oer-film.mp4,Five original six-second scenes; H.264 and AAC.
+Explorer,analysis/rights_taxonomy.csv + analysis/venue_clusters.csv + analysis/question_method_results.csv,scripts/build_space_data.py,space/atlas-data.js,"Text, icons and primary-source links share the frozen report data."
+Manuscript,manuscript/ + visuals/data/tables.json + build/visuals/figures/,scripts/build_report.py,build/publication/IGHE-OER-Ecosystem-Publication.pdf,"Editable DOCX, searchable PDF and exact companion attachment."

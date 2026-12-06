@@ -1,0 +1,13 @@
+title,url,role
+Nature Research Review,https://github.com/NeoVand/nature-review-skill/blob/main/README.md,"Frame claims, inspect the figures and distinguish results from proposals."
+Main Track Handbook 2026,https://neurips.cc/Conferences/2026/MainTrackHandbook,"Public artifact availability, documented licenses, access and responsibilities."
+Code and Data Submission Guidelines,https://neurips.cc/public/guides/CodeSubmissionPolicy,"Provide the runnable workflow, environment and instructions for verifying outputs."
+NeurIPS Paper Checklist,https://neurips.cc/public/guides/PaperChecklist,"Check evidence, limitations, transparency and asset documentation."
+OER: Open Licensing of Educational Content,https://connect.unevoc.unesco.org/home/Open+Licensing+of+Educational+Resources,Recognize the permissions associated with open educational content.
+Choose an Open Source License,https://choosealicense.com/,Help choose a software license for original code.
+Towards Standardization of Data Licenses: The Montreal Data License,https://arxiv.org/abs/1903.12262,Describe proposed permission categories for machine-learning datasets.
+Data policies,https://www.nature.com/sdata/policies/data-policies,Disclose access conditions and data attribution.
+Data repository guidance,https://www.nature.com/sdata/policies/repositories,Choose a repository suited to the discipline and document the record.
+Datasheets for datasets,https://doi.org/10.1145/3458723,"Record purpose, composition, collection, uses and limitations."
+Dataset,https://schema.org/Dataset,Describe the evidence registers in machine-readable dataset metadata.
+Croissant Specification Version 1.1,https://docs.mlcommons.org/croissant/docs/croissant-spec-1.1.html,Use a standard metadata vocabulary when distributing machine-learning datasets.

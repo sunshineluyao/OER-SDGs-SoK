@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "OER for the Sustainable Development Goals — evidence and licensing registers",
+  "description": "Purposive documentary registers for historical events, multimedia handoffs, component rights and mapped evidence. Six IGHE publisher records are reconciled against Crossref. Records identify sources, interpretation boundaries and the underlying component terms.",
+  "creator": {
+    "@type": "Person",
+    "name": "Luyao Zhang"
+  },
+  "version": "1.0.0",
+  "dateModified": "2026-12-06",
+  "url": "https://github.com/sunshineluyao/OER-SDGs-SoK",
+  "identifier": "https://github.com/sunshineluyao/OER-SDGs-SoK/tree/v1.0.0",
+  "isAccessibleForFree": true,
+  "conditionsOfAccess": "https://github.com/sunshineluyao/OER-SDGs-SoK/blob/main/THIRD_PARTY.md",
+  "usageInfo": "https://github.com/sunshineluyao/OER-SDGs-SoK/blob/main/docs/DATA.md",
+  "citation": "https://doi.org/10.5281/zenodo.7886941",
+  "keywords": [
+    "open educational resources",
+    "Sustainable Development Goals",
+    "multimedia licensing",
+    "higher education"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "data/milestone_register.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.0.0/data/milestone_register.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "data/public_case_register.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.0.0/data/public_case_register.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "data/evidence_use_matrix.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.0.0/data/evidence_use_matrix.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "analysis/rights_taxonomy.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.0.0/analysis/rights_taxonomy.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "analysis/venue_clusters.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.0.0/analysis/venue_clusters.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "analysis/ighe_doi_comparison.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/sunshineluyao/OER-SDGs-SoK/raw/refs/tags/v1.0.0/analysis/ighe_doi_comparison.csv"
+    }
+  ]
+}

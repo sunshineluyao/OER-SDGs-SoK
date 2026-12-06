@@ -1,0 +1,88 @@
+{
+  "media": [
+    [
+      "Books and chapters",
+      "book-open"
+    ],
+    [
+      "Journal articles",
+      "file-lines"
+    ],
+    [
+      "Conference papers",
+      "people-group"
+    ],
+    [
+      "Software and notebooks",
+      "code"
+    ],
+    [
+      "Datasets and databases",
+      "database"
+    ],
+    [
+      "AI models and weights",
+      "microchip"
+    ],
+    [
+      "Images and diagrams",
+      "image"
+    ],
+    [
+      "Audio and interviews",
+      "microphone"
+    ],
+    [
+      "Video and animation",
+      "film"
+    ],
+    [
+      "Interactive demos",
+      "gamepad"
+    ],
+    [
+      "Newsletters",
+      "envelope-open-text"
+    ],
+    [
+      "Public-facing articles",
+      "newspaper"
+    ]
+  ],
+  "disciplines": [
+    [
+      "Arts and humanities",
+      "masks-theater"
+    ],
+    [
+      "Social sciences and education",
+      "people-arrows"
+    ],
+    [
+      "Natural and health sciences",
+      "flask"
+    ],
+    [
+      "Computing and engineering",
+      "gears"
+    ]
+  ],
+  "jurisdictions": [
+    [
+      "United States",
+      "earth-americas"
+    ],
+    [
+      "Mainland China",
+      "earth-asia"
+    ],
+    [
+      "European Union",
+      "earth-europe"
+    ],
+    [
+      "India",
+      "earth-asia"
+    ]
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "integrated_question": "How can institutions sustain the reuse of multimedia OER across disciplines and borders as generative AI changes how lessons are made?",
+  "research_questions": [
+    "How did the conditions for cross-disciplinary and international OER reuse change from 1999 to 2025?",
+    "Which permissions and handoffs vary across media, disciplines and legal settings?",
+    "Which claims about learning and sustainable cross-border reuse remain untested in the mapped evidence?"
+  ],
+  "historical_periods": 4,
+  "multimedia_case_records": 16,
+  "case_formats": 8,
+  "rights_axes": {
+    "media": 12,
+    "disciplines": 4,
+    "jurisdictions": 4
+  },
+  "evidence_works": 18,
+  "direct_oer": 6,
+  "adjacent": 12,
+  "future_studies": 6,
+  "IGHE_registered_reports": 6,
+  "IGHE_agreeing_title_records": 4,
+  "IGHE_conflicting_title_records": 2
+}

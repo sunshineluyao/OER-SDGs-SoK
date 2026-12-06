@@ -1,0 +1,29 @@
+{
+  "source_key": "GAPDATA",
+  "input": "gapminder_gdp_oceania.csv",
+  "sha256": "07bfa973879a439cbd3a292f11a1a8397375c41d0a9e941790c37e87c74d215b",
+  "source_url": "https://raw.githubusercontent.com/swcarpentry/python-novice-gapminder/2023.05/data/gapminder_gdp_oceania.csv",
+  "release_doi": "https://doi.org/10.5281/zenodo.7886941",
+  "release_tag": "2023.05",
+  "data_credit": "Gapminder data as distributed with the archived Software Carpentry lesson",
+  "data_use_terms": "https://www.gapminder.org/data/",
+  "transformation": "Parse the year suffix in each GDP-per-capita column and plot the two country rows using the original values.",
+  "years": [
+    1952,
+    1957,
+    1962,
+    1967,
+    1972,
+    1977,
+    1982,
+    1987,
+    1992,
+    1997,
+    2002,
+    2007
+  ],
+  "countries": [
+    "Australia",
+    "New Zealand"
+  ]
+}
