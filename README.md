@@ -12,7 +12,7 @@ How can institutions sustain the reuse of multimedia open educational resources 
 
 [![Play the 30-second research film with original animation and score](docs/film-preview.gif)](https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4)
 
-[Play the full MP4](https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4) · [Download the same film from GitHub](https://raw.githubusercontent.com/sunshineluyao/OER-SDGs-SoK/6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4) · [English captions](space/media/oer-film.vtt) · [Launch the 3D explorer locally or on Hugging Face](docs/SPACE-UPLOAD.md)
+[Play the full MP4](https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4) · [Download the same film from GitHub](https://raw.githubusercontent.com/sunshineluyao/OER-SDGs-SoK/6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4) · [English captions](space/media/oer-film.vtt) · [Open the live 3D OER Atlas](https://huggingface.co/spaces/zlysunshine/oer-sdgs-sok)
 
 <video controls playsinline preload="none" width="800" poster="space/media/film-poster.jpg" src="https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@6f729dee40e95bbd5e2a75940d72d1f1add09f7d/space/media/oer-film.mp4"></video>
 
@@ -59,7 +59,7 @@ Original reproduction code uses MIT. The report and published works retain their
 
 The [review and revision record](docs/REVIEW.md) explains how the NeoVand author-side workflow, NeurIPS 2026 artifact guidance, and software and data licensing references informed changes. [UNESCO-UNEVOC](https://connect.unevoc.unesco.org/home/Open+Licensing+of+Educational+Resources) · [NeurIPS 2026 handbook](https://neurips.cc/Conferences/2026/MainTrackHandbook) · [Code and Data](https://neurips.cc/public/guides/CodeSubmissionPolicy) · [Choose a License](https://choosealicense.com/) · [Benjamin et al. on the Montreal Data License](https://arxiv.org/abs/1903.12262) · [NeoVand review guide](https://github.com/NeoVand/nature-review-skill/blob/main/README.md)
 
-[IGHE publication program](https://ighe.dukekunshan.edu.cn/our-work/) · [Deploy the Hugging Face companion](docs/SPACE-UPLOAD.md) · [Release files](https://github.com/sunshineluyao/OER-SDGs-SoK/releases)
+[IGHE publication program](https://ighe.dukekunshan.edu.cn/our-work/) · [Update or run the Hugging Face companion](docs/SPACE-UPLOAD.md) · [Release files](https://github.com/sunshineluyao/OER-SDGs-SoK/releases)
 
 ### Regenerate the icon geometry and repository teaser
 
