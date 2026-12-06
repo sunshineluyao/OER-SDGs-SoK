@@ -13,11 +13,13 @@ Software Carpentry publishes the plotting episode examined in the report. Its 20
 
 ## Research questions and methods
 
+How can communities draw on the history of open education to share, adapt and sustain resources that support learning across disciplines and countries in the age of generative AI? The historical comparison identifies what people shared. The production study follows those materials into a lesson. The evidence map asks what we still need to learn from the next classroom.
+
 1. How did the OER ecosystem evolve from 1999 to 2025, and how did its technologies, institutions and communities shape sharing across disciplines and borders?
 2. How do teams design, produce, license, adapt and maintain multimedia OER across disciplines and countries, and where can automation assist?
 3. What questions about the educational value, governance and sustainability of OER remain open as generative AI changes education?
 
-The graphical abstract identifies the disciplinary origin of each method. RQ1 uses qualitative historical analysis. RQ2 combines qualitative framework synthesis, information-systems taxonomy development and functional comparative law. RQ3 codes studies and counts them descriptively. The author names on the source panel link directly to seven methods publications.
+The graphical abstract identifies the disciplinary origin of each method. RQ1 uses qualitative historical analysis. RQ2 combines qualitative framework synthesis, information-systems taxonomy development and functional comparative law. RQ3 codes studies and counts them descriptively. The graphical abstract links three publications on innovation, the quality of open resources and learning, alongside eight publications that explain the methods.
 
 The analysis/ folder connects each research question to its method, finding and underlying evidence. Start with analysis/question_method_results.csv for the publication’s Table 1 and analysis/README.md for the instructions to reproduce the historical register, multimedia framework comparison and evidence-map counts. The source inventory for completed analyses and proposed studies is in analysis/method_sources.csv.
 

@@ -11,29 +11,31 @@ def header(s,eyebrow,t,sub):
     s.text(873,30,eyebrow,15.6,True,MUTE,'end');s.text(28,72,t,31,True);s.text(28,106,sub,18,False,MUTE)
 def hero():
     s=Scene('Graphical-abstract',900,1220,'Where is open education headed?',
-            'Three OER research questions with method type, disciplinary origin, findings and eight recent methods sources. Organizational history, innovation economics, computer science, information science, comparative law, public governance and education research explain different changes to the same lesson.')
+            'Three subquestions answer a common question by tracing the history of sharing, comparing the work of adapting a lesson and identifying the evidence still needed. The intellectual merits panel links research on innovation, educational resources and learning. The practical impacts panel identifies actions for scholars, policy teams and teachers.')
     header(s,'GRAPHICAL ABSTRACT','Where is open education headed?',
            'Open educational resources (OER) can be shared and adapted across disciplines and borders.')
     s.rect(27,122,846,77,SURFACE);s.icon('notebook',38,128,62,BLUE)
     s.text(120,148,'Why now?',21,True,BLUE)
     s.lines(120,171,['With generative artificial intelligence (AI), teams can draft a version before a community',
                      'checks its rights, chooses what to adapt or tests what students can do on their own.'],17.5,step=20)
-    s.text(28,237,'How has the OER ecosystem evolved, and what comes next',25.5,True)
-    s.text(28,266,'for open education across disciplines and borders in the era of generative AI?',20.5,True)
+    s.text(28,216,'Guiding question',15.7,True,BLUE)
+    s.lines(28,237,['How can communities draw on the history of open education to share, adapt and',
+                    'sustain resources that support learning across disciplines and countries in the',
+                    'age of generative AI?'],18.6,True,step=19)
     s.line([(28,284),(872,284)],RULE)
-    s.text(39,312,'Research question',17.5,True)
+    s.text(39,312,'Three subquestions',17.5,True)
     s.text(270,312,'Method and discipline',17.5,True)
     s.text(614,312,'Finding',17.5,True)
     rows=[
         (BLUE,'books',['How did the OER','ecosystem evolve?'],'Qualitative historical analysis',
          ['Compare four periods. Check what each','policy or dated release documents.'],
          ['Management and organizational history'],['[184, 185]'],
-         ['Institutions widened sharing','from courses to software and','data. Technologies, licenses','and international cooperation','changed across four periods.']),
-        (DARK_TEAL,'key',['How are multimedia','OER made and','maintained?'],'Qualitative comparative analysis',
+         ['Universities published course','materials. Later policy linked','OER with publications, software','and data. One lesson can draw','on all three.']),
+        (DARK_TEAL,'key',['How do teams make,','adapt and sustain','multimedia OER?'],'Qualitative comparative analysis',
          ['Check a model against 16 records.','Classify the materials. Ask what each','legal system allows people to do.'],
          ['Health evidence synthesis, information','systems and comparative law'],['[186, 187, 188]'],
          ['Eight stages span design to','upkeep. The reuse guide covers','12 media types, four fields','and four legal settings.','Software checks files. People','judge meaning and consent.']),
-        (PURPLE,'magnifying-glass-tilted-left',['What remains open','for the future of','education?'],'Qualitative coding and quantitative counts',
+        (PURPLE,'magnifying-glass-tilted-left',['What remains open','about learning, shared','decisions and upkeep?'],'Qualitative coding and quantitative counts',
          ['Group 18 works by topic and relevance.','Count the works in each group to see','where the sample contains evidence.'],
          ['Clinical epidemiology and policy evaluation'],['[189, 190, 191]'],
          ['Six proposed studies ask','about reuse, learning, who','decides, whose views count,','total costs and how people','judge quality.'])
@@ -51,38 +53,42 @@ def hero():
         s.lines(614,y+34,finding,16.3,step=18.3 if len(finding)>5 else 20.5)
         if i<2:s.line([(602,y+133),(602,y+145)],col,1.7,arrow=True)
     s.line([(28,769),(872,769)],RULE)
-    s.text(28,800,'Seminal interdisciplinary contribution',22.5,True)
-    s.text(28,825,'Seven disciplines follow the same lesson from its first release to the next classroom.',17.2)
-    fields=[
-        ('Organizational history','Which institutions made sharing possible?'),
-        ('Innovation economics','Did a new tool change production time or cost?'),
-        ('Computer science','Which files changed between versions?'),
-        ('Information science','How can a teacher identify the right materials?'),
-        ('Comparative law','Who has legal permission to adapt this lesson?'),
-        ('Public governance','Who decides what changes and pays for upkeep?'),
-        ('Education research','What can students do later without help?'),
-        ('What future research can test','Does faster release give partners more say or improve learning?')]
-    for i,(field,question) in enumerate(fields):
-        x=28+(i%2)*430;y=850+(i//2)*39
-        s.text(x,y,field,16.6,True,BLUE if i==7 else INK)
-        s.text(x,y+16,question,14.9 if i==7 else 15.2,False,MUTE)
-    for i,(label,action,icon,col) in enumerate([
-        ('Scholars','Compare versions','microscope',BLUE),
-        ('Policy teams','Trace decisions and costs','classical-building',DARK_TEAL),
-        ('Teaching teams','Assess independent work','graduation-cap',PURPLE)]):
-        x=28+i*284;s.rect(x,990,263,2.5,col);miniature(s,icon,x,995,39,col)
-        s.text(x+45,1009,label,16,True,col);s.text(x+45,1029,action,15.3)
-    s.line([(28,1043),(872,1043)],RULE)
-    s.text(28,1068,'Recent sources for each method',18.7,True)
-    def source(x,y,author,number,doi):
+    def source(x,y,author,number,doi,role='method'):
         label=author+' ['+str(number)+']';url='https://doi.org/'+doi
         s.text(x,y,label,15,False,BLUE)
         text_node=s.svg[-1];s.svg.remove(text_node)
-        hyperlink=el(s.svg,'a',href=url,**{'{http://www.w3.org/1999/xlink}href':url,'data-method-ref':str(number)})
+        hyperlink=el(s.svg,'a',href=url,**{'{http://www.w3.org/1999/xlink}href':url,f'data-{role}-ref':str(number)})
         hyperlink.append(text_node)
         cell=s.root[-1];s.root.remove(cell)
         obj=el(s.root,'object',id=cell.attrib.pop('id'),label=cell.attrib.pop('value'),link=url)
         obj.append(cell)
+    s.text(28,794,'Intellectual merits',22.5,True)
+    s.lines(28,816,['Following the same lesson across communities helps explain why access, local control over',
+                    'teaching and lasting student learning may develop at different rates.'],16.8,step=19)
+    s.text(28,858,'From innovation to the classroom',16.2,True,BLUE)
+    s.text(458,858,'From permission to participation',16.2,True,DARK_TEAL)
+    s.lines(28,878,['Organizational history and innovation economics',
+                    'explain changes in production. Computer science and',
+                    'information science trace the version a class received.'],15.1,step=17.2)
+    s.lines(458,878,['Comparative law and public governance distinguish',
+                     'who may revise a lesson from whose ideas reach class.',
+                     'Education research asks what students learn from it.'],15.1,step=17.2)
+    source(28,934,'Aghion and Howitt (1992)',7,'10.2307/2951599','literature')
+    source(316,934,'Camilleri et al. (2014)',12,'10.2791/80171','literature')
+    source(610,934,'Tlili et al. (2025)',19,'10.1057/s41599-025-04644-y','literature')
+    s.rect(28,943,844,35,SURFACE)
+    s.text(38,965,'Future research',15.5,True,BLUE)
+    s.lines(180,957,['Compare two adaptations, trace decisions and costs, then ask students to solve an',
+                     'unfamiliar problem without help several weeks later.'],14.7,step=16)
+    s.text(28,999,'Practical impacts',18.4,True)
+    for i,(label,action,icon,col) in enumerate([
+        ('Scholars','Compare versions','microscope',BLUE),
+        ('Policy teams','Trace decisions and costs','classical-building',DARK_TEAL),
+        ('Teaching teams','Assess independent work','graduation-cap',PURPLE)]):
+        x=28+i*284;s.rect(x,1005,263,2,col);miniature(s,icon,x,1008,34,col)
+        s.text(x+41,1021,label,15.5,True,col);s.text(x+41,1038,action,14.7)
+    s.line([(28,1048),(872,1048)],RULE)
+    s.text(28,1068,'Recent sources for each method',18.7,True)
     citations=[
         ('RQ1 · Select periods','Academy of Management Review','Sadeghi et al. (2025)',184,'10.5465/amr.2022.0396',BLUE),
         ('RQ1 · Read records','Organization Studies','Heller (2023)',185,'10.1177/01708406231156978',BLUE),

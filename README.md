@@ -2,9 +2,11 @@
 
 Luyao Zhang · Institute for Global Higher Education · December 2026
 
-This review traces the historical evolution of open educational resources (OER), compares the multimedia production lifecycle across disciplines and countries, and identifies open questions about learning, governance and sustainability in the era of generative AI. A public plotting lesson illustrates the practical decisions involved.
+How can communities draw on the history of open education to share, adapt and sustain resources that support learning across disciplines and countries in the age of generative AI? The review answers this question in three steps. It traces how open sharing developed, examines how teams combine and adapt publications, software, data and audiovisual materials in a lesson, and identifies what remains to be learned about educational value, local decisions and long-term support.
 
-The study follows the same lesson through successive versions. Organizational history identifies the institutions that enabled sharing. Innovation economics asks how a new tool changes production. Computer science traces file revisions. Information science classifies the materials. Comparative law identifies who may adapt them, and public governance examines who makes decisions and pays for upkeep. Education research examines what students can do later without help. Researchers can compare those records to test whether faster publication benefits the next community. [Read the graphical abstract and its eight recent methods sources](space/figures/Graphical-abstract.svg)
+**Intellectual merits.** Following one open lesson across classrooms connects the economics of innovation with research on the quality of educational resources and on what students learn. A researcher can trace an edit into the version a class used, identify who authorized it and compare it with what learners later do on their own. [Read the graphical abstract and its sources](space/figures/Graphical-abstract.svg)
+
+**Practical impacts.** Teachers can check which parts of a lesson they may adapt and assess what students learn. Partners can document whose proposals they adopted. Education bureaus can use those records and the costs of upkeep to plan support.
 
 The faculty and student briefings connect the economics of innovation with the history of the open Web. They close with Confucius and John Dewey, whose ideas give each class a reason to pair a fresh task with reflection. [Read the argument and reproduce the four illustrations](briefings/README.md)
 
@@ -21,6 +23,10 @@ The faculty and student briefings connect the economics of innovation with the h
 <video controls playsinline preload="none" width="800" poster="space/media/film-poster.jpg" src="https://cdn.jsdelivr.net/gh/sunshineluyao/OER-SDGs-SoK@v1.2.0/space/media/oer-film.mp4"></video>
 
 Select the preview to watch the film. The live Atlas includes a narrated film with English captions and five chapter controls. Its graphical abstract and world map connect each teaching practice to the evidence behind it. Both the film and the evidence explorer run from the downloaded files.
+
+## Contribute a classroom case
+
+Faculty can propose an open lesson to teach with a colleague in another discipline or country. Students can contribute a local example, a translation or an alternative explanation. In a public GitHub issue, link to the lesson, describe one change and tell us what another learner could try. If you have taught it, share an observation in your own words. [Propose a classroom case](https://github.com/sunshineluyao/OER-SDGs-SoK/issues/new)
 
 ## Reproduce a result
 

@@ -1,6 +1,6 @@
 # Reading the OER study across disciplines
 
-The faculty and student briefings introduce three parts of the review: the historical evolution and organization of the OER ecosystem, the multimedia production and reuse lifecycle, and the open research agenda for education. The questions are listed in the [research matrix](../analysis/question_method_results.csv). One plotting lesson illustrates how each part informs practice. The study follows successive versions through different communities to ask whether innovation in production also changes who can make decisions, sustain the resource or apply what they learn.
+The faculty and student briefings introduce the history of open education, the work of adapting multimedia lessons and the research that could test their value in another classroom. The questions are listed in the [research matrix](../analysis/question_method_results.csv). One plotting lesson illustrates how each part informs practice. The study follows successive versions through different communities to ask whether innovation in production also changes who can make decisions, sustain the resource or apply what they learn.
 
 | Illustration | Why it matters for teaching |
 | --- | --- |
@@ -12,3 +12,5 @@ The faculty and student briefings introduce three parts of the review: the histo
 For faculty, the practical question is what a student can demonstrate unaided and what each partner contributed. For students, the invitation is to trace an open lesson, adapt a part they have permission to change, and explain one choice to someone in another field.
 
 Run `python briefings/make_wisdom.py` from the repository root to regenerate these four original SVGs and the three background panels. Open an SVG in Inkscape to edit the vector paths. The public code and original illustrations in this directory use the repository’s MIT license. The primary sources linked above retain their own terms.
+
+Faculty can propose a paired classroom study. Students can share a local example and invite someone in another class to try it. Both briefings direct readers to the same project. [Contribute a classroom case](https://github.com/sunshineluyao/OER-SDGs-SoK/issues/new)

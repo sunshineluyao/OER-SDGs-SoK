@@ -1,6 +1,6 @@
 # Citation audit · 6 December 2026
 
-The report uses 191 numbered references. The register traces 757 linked citation numbers in the narrative and native tables to their bibliography entries. A group such as [1, 2] counts as two occurrences. Figure captions set in Word are included. Links to materials and licenses in the credit notices are documented in the separate, component-level rights register.
+The report uses 191 numbered references. The register traces 767 linked citation numbers in the narrative and native tables to their bibliography entries. A group such as [1, 2] counts as two occurrences. Figure captions set in Word are included. Links to materials and licenses in the credit notices are documented in the separate, component-level rights register.
 
 [Download the citation register](citation-audit.csv) · [View the publication edits](copyedit-changes.csv) · [Inspect component credits](../data/asset_credits.csv)
 

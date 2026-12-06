@@ -1,5 +1,7 @@
 # Trace the three research questions
 
+How can communities draw on the history of open education to share, adapt and sustain resources that support learning across disciplines and countries in the age of generative AI? The historical comparison identifies what people shared. The production study follows those materials into a lesson. The evidence map asks what we still need to learn from the next classroom.
+
 Table 1 in the report corresponds to question_method_results.csv. The method_sources.csv register identifies the published sources behind the historical analysis, multimedia synthesis, evidence map and prospective study designs.
 
 | Question | Unit of analysis | Files and interpretation |

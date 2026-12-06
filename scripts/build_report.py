@@ -30,8 +30,8 @@ def update_cell(cell,value):
             run(para,"]")
 
 def add_graphical_abstract_links(pdf, figure_path):
-    """Preserve the SVG method citations when Writer exports the vector illustration."""
-    sources = E.parse(str(figure_path)).xpath("//*[local-name()='a' and @data-method-ref]")
+    """Preserve the SVG literature and method citations when Writer exports the vector illustration."""
+    sources = E.parse(str(figure_path)).xpath("//*[local-name()='a' and (@data-method-ref or @data-literature-ref)]")
     if not sources:
         return
     source_page = next(page for page in pdf if page.get_text().lstrip().startswith("Graphical abstract  "))
@@ -43,7 +43,7 @@ def add_graphical_abstract_links(pdf, figure_path):
         label = "".join(source.itertext()).strip()
         places = source_page.search_for(label)
         if len(places) != 1:
-            raise ValueError(f"Cannot locate method citation in the graphical abstract: {label}")
+            raise ValueError(f"Cannot locate source citation in the graphical abstract: {label}")
         source_page.insert_link({"kind": fitz.LINK_URI, "from": places[0], "uri": uri})
 
 def build(out,art):
